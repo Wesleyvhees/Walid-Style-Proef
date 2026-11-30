@@ -3,6 +3,7 @@
 Elke keer dat Wes feedback geeft, komt hier een regel bij (nieuwste bovenaan). Lees dit vóór elke bewerking.
 Formaat: datum · video · wat Wes zei → wat de regel nu is.
 
+- 2026-11-30 · werkwijze · "elke keer verbeteren: na elke video wat ging goed, wat niet, dan verbeter je daar 1% van" → elke oplevering eindigt met een 1%-terugblik (✅/❌/🔧), na "verbeter" doorvoeren en loggen in `verbeterlog.md`. 1% #1: max 2 grote woorden per video (QA meldt het).
 - 2026-11-30 · consistentie · "ik wil dat mijn foto's als uitsneden oppoppen, volledig zichtbaar, op het moment dat ik het zeg" → eigen foto's altijd als `tt.py mini` (uitgeknipt, geen kader) op het exacte woord, groot (size ±640) naast het gezicht; andere personen op de foto wegpoetsen. Geen fotokaartjes met rand.
 - 2026-11-30 · consistentie · eigen check: titel de hele video + impact-woorden botsten (hook liep over twee regels). Bij titel-de-hele-video: hook max 1 regel (size ±62) en impact-woorden op y ±590 (onder de titel, boven het gezicht). QA ziet botsing hook/pop nog niet → zelf in de stills controleren.
 - 2026-11-30 · fit girl afl 1 · "bevriezen mag, maar laat mijn tekst gewoon doorlopen, hoorbaar" → fout gevonden: tijdens `freeze` viel het geluid van de video weg (alleen de gemute bevroren laag werd getoond). Nu speelt er een onzichtbare video met geluid mee. Geen geluid meer zachter zetten onder een freeze als er gesproken wordt.

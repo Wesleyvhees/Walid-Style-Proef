@@ -112,6 +112,9 @@ export function qa(sb) {
   const lost = (sb.words ?? []).filter((w) => hidden.some((h) => w.s >= h.start && w.s < h.end)).map((w) => w.w);
   if (lost.length) report.push(`ondertitels verborgen bij: "${lost.join(" ")}" (door ${hidden.map((h) => h.type).join(", ")})`);
   for (const w of sb.words ?? []) if (/^(één|eén|éen)\b/i.test(w.w)) report.push(`'${w.w}' @${w.s}s wordt 'een' in de ondertitels`);
+  // 1%-verbetering 2026-11-30 (Wes: "elke keer 1% beter"): max 2 grote woorden per video, anders wordt het voorspelbaar
+  const big = sb.beats.filter((b) => (b.type === "pop" && (b.look === "impact" || b.look === "big")) || b.type === "kinetic" || (b.type === "flyin" && b.text));
+  if (big.length > 2 && sb.maxBig !== false) report.push(`${big.length} grote woorden (${big.map((b) => `'${b.text ?? (b.words ?? []).join(" ")}'`).join(", ")}) — regel is max 2; laat de rest dragen door je acties/knippen`);
   console.log(report.length ? "QA:\n  " + report.join("\n  ") : "QA: alles vrij (gezicht, ondertitels, randen, TikTok-knoppen)");
   return report;
 }

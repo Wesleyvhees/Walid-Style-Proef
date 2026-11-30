@@ -71,6 +71,13 @@ Per video 5–7 van deze momenten, nooit twee tegelijk. Referentie: Slimmer dag 
   top-creators nu editen (nieuwe trends, wat uitgekauwd raakt). Werk `onderzoek.md` bij met bronnen en
   vertaal nieuwe inzichten naar concrete regels of code. Vermeld wat er veranderd is.
 - Probeer per video minstens één ding beter te doen dan de vorige keer en noem dat bij de oplevering.
+- **1%-terugblik (Wes 2026-11-30: "elke keer verbeteren; na elke video wat ging goed, wat niet, en dan verbeter je daar 1% van")**:
+  sluit elke oplevering af met een korte terugblik — ✅ 2 dingen die goed gingen, ❌ 2 dingen die niet goed gingen
+  (eerlijk, ook eigen fouten), 🔧 **één** concreet 1%-voorstel (klein, meetbaar, liefst in code/QA zodat het blijft).
+  Zegt Wes "verbeter" → doorvoeren, in `kennis/verbeterlog.md` zetten (nummer, datum, video, wat, waar in het systeem),
+  commit en push. Bij de volgende video controleren of de vorige 1% gelukt is en dat in de terugblik melden.
+- **Max 2 grote woorden per video** (1% #1): `pop` impact/big, `kinetic` en tekst-`flyin` tellen mee; QA meldt het als het er
+  meer zijn. De rest van het tempo komt uit Wes' acties, snelle knippen en bewijs; boem-geluid alleen bij die 2.
 
 ## Werkwijze
 

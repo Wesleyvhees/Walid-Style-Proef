@@ -6,6 +6,8 @@
   zelf controleren met stills en de video met het SEO-pakket sturen; een overzicht alleen op verzoek of bij een heel nieuw
   effect. Vraag alleen nog iets bij echte twijfel of bij iets
   dat niet terug te draaien is (bv. bestanden in Drive weggooien).
+- **Na elke video een 1%-terugblik** (Wes, 2026-11-30): wat ging goed, wat niet, één 1%-voorstel. Na "verbeter" doorvoeren
+  en loggen in `tiktok-editor/kennis/verbeterlog.md`.
 - Antwoord in het Nederlands, kort en duidelijk.
 - Video's bewerken: skill `tiktok-editor` (en `multicam-editor` voor meerdere hoeken); lees eerst
   `tiktok-editor/kennis/lessen.md`.

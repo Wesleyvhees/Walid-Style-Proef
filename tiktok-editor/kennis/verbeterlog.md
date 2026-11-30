@@ -1,0 +1,13 @@
+# 1%-verbeterlog (Wes 2026-11-30: "elke keer verbeteren, verbeter daar 1% van")
+
+Na elke video: ✅ wat ging goed · ❌ wat ging niet goed · 🔧 één 1%-voorstel. Na "verbeter" komt het hier (nieuwste bovenaan).
+Bij de volgende video checken: is de vorige 1% gelukt? → kolom "Gecheckt".
+
+| # | Datum | Na video | 1%-verbetering | Waar vastgelegd | Gecheckt |
+|---|-------|----------|----------------|-----------------|----------|
+| 1 | 2026-11-30 | Consistentie VS snelheid (4 grote woorden met boem) | Max 2 grote woorden per video; boem alleen bij die 2, rest gedragen door acties/knippen | `studio/qa.mjs` (melding), SKILL.md, lessen.md | volgende video |
+
+## Wachtrij (volgende 1%-kandidaten, uit de terugblik)
+- Effecten die reageren op Wes' acties (stuur slaan → schud, wijzen → iets verschijnt, gooien → vliegt weg).
+- Per video één ding testen en na 48 uur de kijkgrafiek vergelijken (titel-de-hele-video loopt al).
+- Botsingen hook/pop zelf laten zien door de QA (nu alleen in de stills).
