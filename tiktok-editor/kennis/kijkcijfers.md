@@ -72,3 +72,5 @@ Experiment 2 weken (meten na 48 uur: weergaven, gem. kijktijd, % afgekeken, afha
 4. Einde met een reageer-vraag die makkelijk is (één woord: "Ja of nee?").
 5. Elke dag 1 post, wisselend 12:00 en 19:00 om het beste uur te vinden.
 6. Bio/profiel aanpassen (keuze A/B/C staat nog open).
+
+- 2026-11-30 · Test "titel de hele video": losse video "Consistentie VS snelheid" (14 s, kleur) heeft de titel de hele video bovenin. Vergelijken met Van nul naar grip 19/20 (hook alleen in het begin) na 48 uur.
