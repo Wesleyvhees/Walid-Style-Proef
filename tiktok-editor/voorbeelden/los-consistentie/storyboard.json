@@ -58,30 +58,6 @@
    "sfx": "boom"
   },
   {
-   "type": "image",
-   "start": 7.656,
-   "end": 10.248,
-   "src": "assets/nu1.jpg",
-   "x": 285,
-   "y": 420,
-   "w": 460,
-   "rotate": -4,
-   "sfx": "whoosh",
-   "toestaan": true
-  },
-  {
-   "type": "image",
-   "start": 8.625,
-   "end": 10.248,
-   "src": "assets/nu2.jpg",
-   "x": 795,
-   "y": 440,
-   "w": 460,
-   "rotate": 4,
-   "sfx": "boom",
-   "toestaan": true
-  },
-  {
    "type": "pop",
    "look": "impact",
    "start": 10.782,
@@ -100,6 +76,30 @@
    "size": 130,
    "y": 590,
    "sfx": "boom"
+  },
+  {
+   "type": "emoji",
+   "start": 1.016,
+   "end": 3.286,
+   "src": "assets/mini_spiegel_flex_kleedkamer.png",
+   "x": 790,
+   "y": 960,
+   "size": 640,
+   "sfx": "pop",
+   "toestaan": true,
+   "note": "Snel van start: spiegelfoto"
+  },
+  {
+   "type": "emoji",
+   "start": 5.19,
+   "end": 7.1530000000000005,
+   "src": "assets/mini_gym_voorkant_nu.png",
+   "x": 790,
+   "y": 960,
+   "size": 640,
+   "sfx": "pop",
+   "toestaan": true,
+   "note": "Consistentie verslaat snelheid: jij nu"
   }
  ]
 }
