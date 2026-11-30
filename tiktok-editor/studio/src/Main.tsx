@@ -123,6 +123,8 @@ export const Main: React.FC<Storyboard> = (sb) => {
               <Freeze frame={Math.round(frz.start * fps)}>
                 <OffthreadVideo src={staticFile(`p/${sb.video}`)} muted style={{ ...videoStyle, transform: undefined, filter: `${s.filter} grayscale(1) contrast(1.18)` }} />
               </Freeze>
+              {/* geluid loopt door terwijl het beeld stilstaat (Wes 2026-11-30: "mijn tekst gewoon door laten lopen") */}
+              <OffthreadVideo src={staticFile(`p/${sb.video}`)} style={{ position: "absolute", width: 2, height: 2, opacity: 0 }} />
             </AbsoluteFill>
           );
         }
