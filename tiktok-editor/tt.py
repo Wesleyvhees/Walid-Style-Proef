@@ -1006,7 +1006,7 @@ def cmd_cover(a):
             else:
                 cur = test
         lines.append(cur)
-        if len(lines) <= 3:
+        if len(lines) <= 3 and all(d.textlength(l, font=F) <= W - 140 for l in lines):  # ook een lang los woord moet passen
             break
         size -= 8
     d = ImageDraw.Draw(img)
