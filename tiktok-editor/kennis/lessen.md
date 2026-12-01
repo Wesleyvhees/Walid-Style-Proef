@@ -3,6 +3,7 @@
 Elke keer dat Wes feedback geeft, komt hier een regel bij (nieuwste bovenaan). Lees dit vóór elke bewerking.
 Formaat: datum · video · wat Wes zei → wat de regel nu is.
 
+- 2026-12-01 · gymbro afl 3 · "die laatste zin klopt niet, dan staat er 2 keer 'zeg nooit'" → loop-zin moet vloeiend overlopen in de hook zonder woorden te herhalen: "Dus onthoud:" → "Zeg nooit tegen een gymbro…". Bij elke loop de slotzin + hook hardop achter elkaar lezen.
 - 2026-12-01 · kijkcijfers 9 video's · "verbeter" → 1% #2: seconde 0–1 = één korte tekst (max 5 woorden) + voorwerp/actie in beeld; serie-pil pas na 1,1 s; onderwerp = alledaags probleem of bekende mythe van de kijker. QA meldt het.
 - 2026-11-30 · werkwijze · "elke keer verbeteren: na elke video wat ging goed, wat niet, dan verbeter je daar 1% van" → elke oplevering eindigt met een 1%-terugblik (✅/❌/🔧), na "verbeter" doorvoeren en loggen in `verbeterlog.md`. 1% #1: max 2 grote woorden per video (QA meldt het).
 - 2026-11-30 · consistentie · "ik wil dat mijn foto's als uitsneden oppoppen, volledig zichtbaar, op het moment dat ik het zeg" → eigen foto's altijd als `tt.py mini` (uitgeknipt, geen kader) op het exacte woord, groot (size ±640) naast het gezicht; andere personen op de foto wegpoetsen. Geen fotokaartjes met rand.

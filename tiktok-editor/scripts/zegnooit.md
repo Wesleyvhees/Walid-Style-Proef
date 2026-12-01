@@ -11,9 +11,9 @@ Zeg nooit tegen een gymbro:
 ▶ ACTIE: knijp langzaam een leeg blikje kapot, strak in de lens kijken (stilte, ±1 s)
 Je slaat je grootste spieren over.
 En dan vraag je je af waarom je niet sterker wordt.
-Dus zeg het nooit meer:
+Dus onthoud:
 ```
-Loop: "Dus zeg het nooit meer: zeg nooit tegen een gymbro…" · Feiten: beenspieren (quadriceps, bilspieren, hamstrings) zijn de grootste spiergroepen.
+Loop: "Dus onthoud: zeg nooit tegen een gymbro…" · Feiten: beenspieren (quadriceps, bilspieren, hamstrings) zijn de grootste spiergroepen.
 
 ## Afl. 2 · Fit girl · "jij hebt makkelijk praten"
 ```
@@ -22,9 +22,9 @@ Zeg nooit tegen een fit girl:
 ▶ ACTIE: draai je lege koffiebeker om en kijk ongelovig in de lens
 Wat jij ziet is het resultaat.
 Niet de jaren ervoor.
-Dus zeg het nooit meer:
+Dus onthoud:
 ```
-Loop: "Dus zeg het nooit meer: zeg nooit tegen een fit girl…" · Feiten: geen claim over een specifiek persoon; past bij Wes' eigen les over vergelijken (level 10 vs 1).
+Loop: "Dus onthoud: zeg nooit tegen een fit girl…" · Feiten: geen claim over een specifiek persoon; past bij Wes' eigen les over vergelijken (level 10 vs 1).
 
 ## Afl. 3 · Iemand die afvalt · "een stukje kan toch wel?"
 ```
@@ -33,9 +33,9 @@ Zeg nooit tegen iemand die afvalt:
 ▶ ACTIE: pak een rijstwafel, houd hem omhoog alsof iemand je iets aanbiedt, en leg hem demonstratief weg
 Een stukje kan best.
 Maar laat hem dat zelf kiezen.
-Dus zeg het nooit meer:
+Dus onthoud:
 ```
-Loop: "Dus zeg het nooit meer: zeg nooit tegen iemand die afvalt…" · Feiten: 80/20 als vuistregel; de les is respect voor iemands keuze.
+Loop: "Dus onthoud: zeg nooit tegen iemand die afvalt…" · Feiten: 80/20 als vuistregel; de les is respect voor iemands keuze.
 
 Meer afleveringen: beginner in de gym, je PT, iemand die stopt met drinken, iemand die vroeg traint, je moeder ("eet nou nog een bord").
 
@@ -53,7 +53,7 @@ een blikje kapot,
 strak in de lens (±1 s)
 Je slaat je grootste
 spieren over.
-Dus zeg het nooit meer:
+Dus onthoud:
 ```
 Feiten: bil- en beenspieren zijn de grootste spiergroepen.
 
@@ -69,7 +69,7 @@ ongelovig in de lens
 Dat is vocht
 in je spieren.
 Geen vet.
-Dus zeg het nooit meer:
+Dus onthoud:
 ```
 Feiten: Kreider e.a. 2017 (ISSN): gewichtstoename door creatine = vocht in de spier, geen vet.
 
@@ -83,7 +83,7 @@ om strak te worden."
 uit je hand vallen
 Zonder krachttraining
 verlies je ook spieren.
-Dus zeg het nooit meer:
+Dus onthoud:
 ```
 FYP-veilig (2026-11-24): "om strak te worden" i.p.v. "om af te vallen". Feiten: krachttraining tijdens afvallen helpt spiermassa te behouden (o.a. Cava e.a. 2017, review); "ook spieren" = niet alleen vet.
 
@@ -98,7 +98,7 @@ om strak te worden."
 kapot (krak), strak in de lens
 Zonder krachttraining
 verlies je ook spieren.
-Dus zeg het nooit meer:
+Dus onthoud:
 ```
 ±22 woorden, ±9 s. Grijpen: 0 s klap zonneklep → 1,5 s verboden zin → 4 s krak → 6 s waarheid → 8 s loop.
 Eerste seconde: alleen "Never tell a [GYMBRO]" (pil "Aflevering 3" komt na 1,1 s). Grote woorden (max 2): "ALLEEN CARDIO?" bij de quote, "OOK SPIEREN" bij de waarheid.
