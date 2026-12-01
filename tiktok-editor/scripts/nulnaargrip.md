@@ -270,7 +270,7 @@ Eerste seconde: alleen hook "Gisteren [te veel] gegeten?" Grote woorden (max 2):
 Covers: "Gisteren te veel gegeten?" / "Doe dit niet na een eetdag" / "Vandaag niks overslaan"
 Feiten: Wes' eigen woorden (wes-ervaringen IF 2026-11-18: "meteen 's ochtends eten… daar presteer ik veel beter op"). Compenseren door maaltijden over te slaan houdt de cyclus streng-eten → eetbui in stand (restraint-theorie, Polivy & Herman). FYP-veilig.
 
-## Dag 21 · Al ga je maar 2 minuten · klaar (2026-12-01, ochtend, script-upgrade: Wes' eigen woorden)
+## Dag 21 · Al ga je maar 2 minuten · opgenomen (bewerkt 2026-12-01, 12,8 s, effecten zelf gekozen, ochtend, script-upgrade: Wes' eigen woorden)
 Trefwoord: motivatie
 ```
 ▶ ACTIE (0 s, vóór je praat):

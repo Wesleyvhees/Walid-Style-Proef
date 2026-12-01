@@ -275,6 +275,8 @@ export const Main: React.FC<Storyboard> = (sb) => {
             ? b.items.filter((it) => it.at > b.start + 0.05).map((it) => ({ fx: (b.itemSfx ?? "ding") as string, start: it.at }))
             : []),
         ])
+        // losse geluiden op een actie van Wes (bv. gordel-klik), los van een beat: "sfx": [{"fx": "click", "at": 1.5}]
+        .concat((((sb as any).sfx ?? []) as { fx: string; at: number }[]).map((x) => ({ fx: x.fx, start: x.at })))
         .map(({ fx, start }, i) => (
           // whoosh iets vóór de beweging; riser piekt precies op het moment zelf
           <Sequence

@@ -49,7 +49,8 @@ export const PopText: React.FC<{ beat: PopBeat; style: StylePreset }> = ({ beat,
       whiteSpace: "nowrap",
     };
     return (
-      <div style={{ position: "absolute", left: x, top: y, transform: `translate(calc(-50% + ${jit}px),-50%) scale(${out})`, opacity: vis * out }}>
+      // shrink: het woord krimpt na de klap (bv. KLEIN), 2026-12-01
+      <div style={{ position: "absolute", left: x, top: y, transform: `translate(calc(-50% + ${jit}px),-50%) scale(${out * (beat.shrink ? interpolate(t, [0.3, 0.75], [1, beat.shrink], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: (v) => v * v * (3 - 2 * v) }) : 1)})`, opacity: vis * out }}>
         {/* holle echo */}
         <div
           style={{

@@ -999,6 +999,12 @@ def cmd_cover(a):
             except Exception:
                 pass
         lines, cur = [], ""
+        if "|" in title:  # eigen regelafbreking: "GEEN ZIN?|DOE DIT" (2026-12-01, geen losse woorden op een regel)
+            lines = [l.strip() for l in title.split("|")]
+            if all(d.textlength(l, font=F) <= W - 140 for l in lines):
+                break
+            size -= 8
+            continue
         for w_ in title.split():
             test = (cur + " " + w_).strip()
             if d.textlength(test, font=F) > W - 140 and cur:
