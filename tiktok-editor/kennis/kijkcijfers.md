@@ -6,10 +6,31 @@ Let op: onder ±1000 weergaven zijn dit aanwijzingen, geen harde conclusies.
 
 | Video | Template | Lengte | Gemeten na | Weergaven | Gem. kijktijd | Deel bekeken | Uitgekeken | Grootste afhaakmoment | Wat er toen in beeld was | Voor jou | Likes / reacties / deelt / opgeslagen | Nieuwe volgers |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Never tell a FIT GIRL afl 1 | `gymbro` | 9,5 s | ±20 u | 286 | 3,8 s | 40% | 10,2% | 0:01 | Hook "Jij bent gewoon fit?" buiten, muts | – | 7 / 0 / 2 / 0 | 0 |
+| Van nul naar grip dag 20 | `nulnaargrip` | 14,9 s | 4 d | 363 | 4,1 s | 27% | 6,9% | 0:02 | "Geen vibe?" + serie-pil, wijzende vinger, zwart-wit | – | 9 / 0 / 0 / 1 | 0 |
+| Van nul naar grip dag 19 | `nulnaargrip` | 16,1 s | 5 d | 361 | 4,7 s | 29% | 6,5% | 0:01 | "Je stopt te snel" zwart-wit, donker | 86,1% | 9 / 2 / 0 / 2 | 1 |
+| 75 kilo blauwdruk dag 13 | `blauwdruk75` | 15,9 s | 7 d | 349 | 4,8 s | 31% | 9,2% | 0:01 | "Ineens een kilo zwaarder?" + flesjes water in beeld (FYP-blokkade) | 83,8% | 9 / 0 / 0 / 1 | 1 |
+| Never tell a GYMBRO afl 2 | `gymbro` | 10,9 s | 9 d | 399 | 4,1 s | 38% | 10,7% | 0:01 | "Creatine maakt je dik?" in de auto, zonnebril | – | 11 / 0 / 4 / 0 | 1 |
+| Van nul naar grip dag 18 | `nulnaargrip` | 22,7 s | 10 d | 359 | 4,3 s | 19% | 5,1% | 0:01 | "Daarom sta je nog op nul", vinger tegen slaap, zwart-wit | – | 14 / 5 / 1 / 0 | 1 |
+| Slimmer 2.0 dag 25 | `slimmer20` | 19,5 s | 11 d | 421 | 6,3 s | 32% | 13,2% | 0:02 | "Waarom je blijft snacken" + rijstwafels in beeld | – | 20 / 1 / 1 / 1 | 3 |
+| Slimmer 2.0 dag 26 | `slimmer20` | 26,6 s | 12 d | 295 | 5,2 s | 20% | 8,1% | 0:02 | "Vasten = magisch?" + duim | 80,3% | 10 / 0 / 3 / 2 | 0 |
 | Consistentie VS snelheid | `los` | 14,1 s | ±17 u | 291 | 3,1 s | 22% | 3,5% | 0:01 | Titel "Consistentie VS snelheid" + sticker "Snel gestart, snel gestopt?" tegelijk + opgestoken hand | 93,0% | 3 / 0 / 3 / 0 | 0 |
 | Slimmer 2.0 dag 22 | `slimmer20` | 28,8 s | 2 u | 101 | 5,8 s | 20% | 4,6% | 0:02 | Serienaam "Slimmer eten drinken en trainen" bovenin + MYTHE-stempel; zin "Waarom een enkel meetmoment…" | 95,5% | 3 / 2 / 2 / 0 | 0 |
 | Van nul naar grip dag 10 | `nulnaargrip` | 12,2 s | 11 u | 236 | 9,5 s | 78% | 11,4% | 0:02 | Serienaam "Van nul naar grip" + "Dag 10" bovenin | 94,7% | 8 / 0 / 3 / 0 | 0 |
 | Cardio maakt je niet strak | `blauwdruk75` | 34,1 s | 23 u | 258 | 7,5 s | 22% | 3,7% | 0:01 | Hook "Cardio maakt je niet strak" + MYTHE-stempel | 90,7% | 7 / 1 / 2 / 1 | 0 |
+
+## 2026-12-01 · Vergelijking 9 video's (18–30 nov)
+
+- **Alle 9 blijven steken op 286–421 weergaven** en verliezen de meeste kijkers op 0:01–0:02. TikTok geeft elke video een
+  testgroep van ±300 vreemden (80–93% Voor jou) en geen enkele komt door naar de volgende ronde. Het knelpunt is overal hetzelfde: de eerste 1–2 s.
+- **Gemiddelde kijktijd 3,1–6,3 s, ongeacht lengte.** Korte video's (9–11 s) halen 38–40% van de video, lange (22–27 s) 19–20%.
+- **Beste: Slimmer 25 "Waarom je blijft snacken"** (421, 6,3 s, 13% uitgekeken, 20 likes, 3 volgers) → herkenbaar alledaags
+  probleem van de kijker + een voorwerp in beeld vanaf frame 1 (rijstwafels). Daarna gymbro "Creatine maakt je dik?" (bekende
+  mythe, 4 keer gedeeld) en fit girl (kort, 40%).
+- **Zwakst: abstract of algemene motivatie**: Consistentie VS snelheid (3,1 s), dag 18 (19%), vasten (20%, te lang). Van nul naar grip
+  krijgt wel de meeste reacties (dag 18: 5) maar de laagste kijktijd.
+- Ter vergelijking: dag 10 (12 s, rustiger bewerkt) haalde 9,5 s / 78%. Zwaarder bewerken heeft de kijktijd niet verhoogd.
+- Conclusie: winst zit niet in meer effecten maar in seconde 0–2: concreet alledaags onderwerp + voorwerp/actie in beeld + één korte tekst, en 10–15 s.
 
 ## 2026-12-01 · Consistentie VS snelheid (test: titel de hele video)
 
