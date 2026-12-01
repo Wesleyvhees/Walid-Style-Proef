@@ -263,3 +263,21 @@ Feiten: Gezondheidsraad 2015 (30–40 g/dag); RIVM Voedselconsumptiepeiling 2012
 Pieken: herkenning (0 s) → Getal 30–40 g (±3 s) → Contrast 'wij halen 20' (±5 s) → Contrast volkoren vs wit (±13 s).  
 Montage: staafgrafiek 20 g vs 30–40 g; opstapelende labels Bonen / Volkoren / Groente.
 
+
+## Dag 27 · Na het eten op de bank · WACHT OP WES' OPLOSSING (2026-12-01, probleem oplossen, avond)
+Trefwoord: snaaien 's avonds
+```
+▶ ACTIE (0 s): grijp een rijstwafel,
+stop halverwege,
+leg hem hard terug
+Na het eten op de bank?
+Dat is nog steeds
+mijn moeilijkste moment.
+Dan wil ik een snoepje.
+Of iets uit de kelderkast.
+▶ ACTIE: wijs in de lens
+[WES' OPLOSSING, 1 zin]
+Dus de volgende keer:
+```
+Loop: "…Dus de volgende keer: na het eten op de bank?" Hook in beeld: "Na het eten [op de bank]?"
+Probleem = letterlijk Wes (2026-12-01). Oplossing nog niet van Wes → niet verzinnen; opties om voor te leggen: tanden poetsen na het eten · thee/water klaarzetten · kelderkast niet vullen (niet in huis = niet pakken) · avondeten met genoeg eiwit/volume.

@@ -243,7 +243,7 @@ Eerste seconde: alleen hook "Weer op [snooze] gedrukt?" (serie-pil na 1,1 s). Gr
 Covers: "Weer op snooze gedrukt?" / "Je eerste nee van de dag" / "Lig je nu te scrollen?"
 Feiten: geen claim over Wes zelf (niet bekend of hij snoozet) → alleen "jij". FYP-veilig.
 
-## Dag 21 v2 · Gisteren te veel gegeten · klaar (2026-12-01, ochtend, motivatie vanuit gewichtsconsulent)
+## Reserve (v2 dag 21, niet gekozen: script-upgrade 2026-12-01) · Gisteren te veel gegeten (2026-12-01, ochtend, motivatie vanuit gewichtsconsulent)
 Trefwoord: eetbui
 ```
 ▶ ACTIE (0 s, vóór je praat):
@@ -269,3 +269,50 @@ Grijpen: 0 s klap + herkenbare vraag → 2 s tegendraads "sla niks over" → 4 s
 Eerste seconde: alleen hook "Gisteren [te veel] gegeten?" Grote woorden (max 2): GEEN STRAF · STOPPEN WEL.
 Covers: "Gisteren te veel gegeten?" / "Doe dit niet na een eetdag" / "Vandaag niks overslaan"
 Feiten: Wes' eigen woorden (wes-ervaringen IF 2026-11-18: "meteen 's ochtends eten… daar presteer ik veel beter op"). Compenseren door maaltijden over te slaan houdt de cyclus streng-eten → eetbui in stand (restraint-theorie, Polivy & Herman). FYP-veilig.
+
+## Dag 21 · Al ga je maar 2 minuten · klaar (2026-12-01, ochtend, script-upgrade: Wes' eigen woorden)
+Trefwoord: motivatie
+```
+▶ ACTIE (0 s, vóór je praat):
+gordel met een klik vast
+Echt geen zin vandaag?
+Dan sta ik gewoon op.
+En begin ik met
+mijn vaste structuur.
+
+▶ ACTIE: tik met je vinger
+tegen je hoofd
+Ik zeg tegen mezelf:
+al ga je maar 2 minuten.
+Zo maak je het klein
+voor je hersenen.
+En dan doe je het gewoon.
+Dus als je denkt:
+```
+±38 woorden, ±12 s. Loop: "…Dus als je denkt: echt geen zin vandaag?"
+Hook in beeld (enige tekst in seconde 0–1): "Al ga je maar [2 minuten]". Grote woorden (max 2): 2 MINUTEN · KLEIN.
+Poort: eigen ervaring ✓ (letterlijk 2026-12-01) · consulent ✓ (drempel verlagen, gewoontes) · oplossing in 1 zin ✓ · klinkt als Wes ✓.
+Covers: "Al ga je maar 2 minuten" / "Geen zin? Doe dit" / "Zo begin ik zonder zin"
+
+## Dag 22 · Geen vooruitgang · klaar (2026-12-01, voor morgenochtend)
+Trefwoord: geen resultaat
+```
+▶ ACTIE (0 s): telefoon hard
+op het dashboard (klap)
+Geen vooruitgang?
+Dit zeg ik altijd
+tegen mijn cliënten:
+Kijk eens terug
+naar je centimeters.
+▶ ACTIE: pak je telefoon op,
+scherm naar de lens
+Kijk naar je oude foto's.
+Kijk van waar je komt
+en zie waar je nu bent.
+Dus denk jij ook:
+```
+±34 woorden, ±11 s. Loop: "…Dus denk jij ook: geen vooruitgang?"
+Hook in beeld: "Geen [vooruitgang]?". Grote woorden (max 2): OUDE FOTO'S · WAAR JE NU BENT.
+FYP-veilig: "je gewicht" uit zijn citaat weggelaten (gewicht niet uitspreken/in beeld); geen echte voor/na-foto's in beeld.
+Poort: zijn woorden als consulent ✓ · consulent ✓ (vooruitgang naast de weegschaal) · oplossing in 1 zin ✓ · klinkt als Wes ✓.
+Covers: "Geen vooruitgang?" / "Dit zeg ik tegen cliënten" / "Kijk eens terug"
