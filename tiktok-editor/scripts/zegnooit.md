@@ -86,3 +86,20 @@ verlies je ook spieren.
 Dus zeg het nooit meer:
 ```
 FYP-veilig (2026-11-24): "om strak te worden" i.p.v. "om af te vallen". Feiten: krachttraining tijdens afvallen helpt spiermassa te behouden (o.a. Cava e.a. 2017, review); "ook spieren" = niet alleen vet.
+
+### Afl. 3 · Alleen cardio · v2 volgens 1% #1 + #2 (2026-12-01, script voor de ochtend)
+```
+▶ ACTIE frame 1 (vóór je praat): zonneklep
+hard omlaag klappen, meteen in de lens
+Zeg nooit tegen een gymbro:
+"Ik doe alleen cardio
+om strak te worden."
+▶ ACTIE: knijp een leeg flesje
+kapot (krak), strak in de lens
+Zonder krachttraining
+verlies je ook spieren.
+Dus zeg het nooit meer:
+```
+±22 woorden, ±9 s. Grijpen: 0 s klap zonneklep → 1,5 s verboden zin → 4 s krak → 6 s waarheid → 8 s loop.
+Eerste seconde: alleen "Never tell a [GYMBRO]" (pil "Aflevering 3" komt na 1,1 s). Grote woorden (max 2): "ALLEEN CARDIO?" bij de quote, "OOK SPIEREN" bij de waarheid.
+Cover: "Alleen cardio?" · FYP-veilig: geen afvallen/kilo's.
