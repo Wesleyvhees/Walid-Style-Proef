@@ -218,3 +218,27 @@ Grijpmomenten: 0 s klap + "Prima." (onverwacht) → 2 s ik-bewijs → 4 s wijzen
 In beeld: hook "Geen [vibe]?" · impact-woorden: PRIMA. / STOP NIET / WEGBLIJVEN WEL / KOM TERUG
 Loop: "Dus zeg gewoon: geen vibe vandaag? Prima."
 Feiten: Wes' eigen woorden (2026-11-25). FYP-veilig. ±30 woorden, ±10 s.
+
+## Dag 21 · Snooze · klaar (2026-12-01, ochtendvideo voor vroege kijkers, volgens 1% #1 + #2)
+Trefwoord: discipline
+```
+▶ ACTIE (0 s, vóór je praat):
+telefoon naar de lens,
+dan hard omgedraaid
+op het dashboard (klap)
+Weer op snooze gedrukt?
+Dat is je eerste nee
+van vandaag.
+
+Jij ligt nu te scrollen.
+Dan ben je ook wakker.
+
+▶ ACTIE: wijs in de lens
+Sta op. Nu.
+Of morgen ook:
+```
+±24 woorden, ±9 s. Loop-check hardop: "…Sta op. Nu. Of morgen ook: weer op snooze gedrukt?" (geen dubbel woord).
+Grijpen: 0 s telefoon + klap (wekkergeluid eronder in de montage) → 2,5 s "eerste nee" → 5 s betrapt ("je ligt nu te scrollen") → 8 s wijzen + bevel.
+Eerste seconde: alleen hook "Weer op [snooze] gedrukt?" (serie-pil na 1,1 s). Grote woorden (max 2): EERSTE NEE · STA OP.
+Covers: "Weer op snooze gedrukt?" / "Je eerste nee van de dag" / "Lig je nu te scrollen?"
+Feiten: geen claim over Wes zelf (niet bekend of hij snoozet) → alleen "jij". FYP-veilig.
