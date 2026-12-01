@@ -2,8 +2,8 @@
 
 - **Geen toestemming meer vragen** (Wes, 2026-11-05: "je hoeft me geen toestemming meer te vragen"). Voer de stappen gewoon uit
   en meld kort wat je doet. Werkwijze sinds 2026-11-11 (Wes: "eerst een keuzemenu voordat je überhaupt verder gaat met effecten toepassen, voortaan weer"):
-  **altijd eerst het keuzemenu** met de effecten per moment, pas na "keuzes klaar" renderen. Geen apart montage-overzicht meer (Wes, 2026-11-05): na het keuzemenu direct renderen,
-  zelf controleren met stills en de video met het SEO-pakket sturen; een overzicht alleen op verzoek of bij een heel nieuw
+  ~~altijd eerst het keuzemenu~~ **VERVALLEN 2026-12-01** (Wes: "jij weet precies welke goed werken en welke niet, dan hoef ik de keuze
+  niet meer te maken"): **Claude kiest zelf de effecten** op basis van kijkcijfers, lessen en 1%-regels, rendert direct, zelf controleren met stills en de video met het SEO-pakket sturen; een overzicht alleen op verzoek of bij een heel nieuw
   effect. Vraag alleen nog iets bij echte twijfel of bij iets
   dat niet terug te draaien is (bv. bestanden in Drive weggooien).
 - **Na elke video een 1%-terugblik** (Wes, 2026-11-30): wat ging goed, wat niet, één 1%-voorstel. Na "verbeter" doorvoeren

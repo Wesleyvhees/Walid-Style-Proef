@@ -8,6 +8,12 @@ description: Bewerkt ruwe TikTok/Reels-video's automatisch op basis van wat er g
 Systeem in `tiktok-editor/` (Python-pipeline `tt.py` + Remotion-renderer in `studio/`).
 Lees `tiktok-editor/README.md` voor het volledige storyboard-formaat.
 
+## Zelf kiezen, geen keuzemenu meer (Wes 2026-12-01) — gaat vóór alle keuzemenu-regels hieronder
+Wes: "met alle informatie die je hebt de effecten uit laten kiezen, dan hoef ik de keuze niet meer te maken; jij weet welke goed werken".
+Dus: prepare → tekst zelf verbeteren (afwijkingen melden in het opleverbericht) → effecten kiezen op basis van `kennis/kijkcijfers.md`,
+`lessen.md` en de 1%-regels → storyboard → stills zelf controleren → renderen → video + covers + SEO-pakket + 1%-terugblik, met een
+korte tabel "tijd → wat ik koos → waarom". Geen keuzemenu, geen vragenlijst (alleen bij echte twijfel). Het keuzemenu blijft bestaan als Wes er zelf om vraagt.
+
 ## Werkwijze zonder toestemming (sinds 2026-11-05)
 
 Wes: "je hoeft me geen toestemming meer te vragen". Voer de stappen direct uit en meld kort wat je doet. Vaste keuzemomenten
