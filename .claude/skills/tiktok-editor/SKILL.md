@@ -103,6 +103,7 @@ algemeen (snooze). Topper (wandelen, ±7.000 views) = zijn eigen verhaal + simpe
    (met getal als het kan) → loop.
 4. **Poort vóór versturen** (alle 4 ja, anders niet sturen): echte ervaring of mening van Wes? · zou een gewichtsconsulent dit zo
    adviseren? · één makkelijke oplossing in 1 zin? · klinkt het hardop als Wes (`kennis/wes-woorden.md`)? Daarna pas de 1%-regels.
+   Plus (1% #3): hook in beeld max 5 woorden → na het opslaan in de scriptbank altijd `python3 tt.py hookcheck` draaien.
 
 ## Werkwijze
 

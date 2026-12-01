@@ -287,6 +287,6 @@ Of een timer zetten.
 Dus de volgende keer:
 ```
 ±37 woorden, ±12 s. Loop: "…Dus de volgende keer: na het eten op de bank?"
-Hook in beeld (enige tekst in seconde 0–1): "Na het eten [op de bank]?". Grote woorden (max 2): SITUATIE · TIMER. Rondje lopen / douchen / timer als kleine labels (stack) die oppoppen op het woord.
+Hook in beeld (enige tekst in seconde 0–1, min 3 s): "[Trek] na het eten?". Grote woorden (max 2): SITUATIE · TIMER. Rondje lopen / douchen / timer als kleine labels (stack) die oppoppen op het woord.
 Poort: probleem + oplossing letterlijk Wes ✓ · consulent ✓ (omgeving/situatie veranderen bij trek) · oplossing in 1 zin ✓ · klinkt als Wes ✓. FYP-veilig.
-Covers: "Na het eten op de bank?" / "Zo stop ik met snaaien 's avonds" / "Trek op de bank? Doe dit"
+Covers: "Trek na het eten?" / "Zo stop ik met snaaien 's avonds" / "Trek op de bank? Doe dit"

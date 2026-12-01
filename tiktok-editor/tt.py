@@ -940,6 +940,24 @@ def cmd_scriptcheck(a):
         print({"replace": f"  script '{sc}' → gezegd '{sa}'", "delete": f"  niet gezegd: '{sc}'", "insert": f"  extra gezegd: '{sa}'"}[op])
 
 
+def cmd_hookcheck(a):
+    """1% #3 (2026-12-01): controleer in de scriptbank of elke hook in beeld max 5 woorden heeft (vóór Wes opneemt)."""
+    files = a.files or sorted(glob.glob(os.path.join(HERE, "scripts", "*.md")))
+    bad = 0
+    for f in files:
+        txt = open(f).read()
+        kop = ""
+        for line in txt.splitlines():
+            if line.startswith("#"):
+                kop = line.strip("# ").strip()
+            for m in re.finditer(r'[Hh]ook(?: in beeld)?[^"\n]*?"([^"]+)"', line):
+                n = len(re.sub(r"[\[\]*]", "", m.group(1)).split())
+                if n > 5 and "opgenomen" not in kop and "AFGEKEURD" not in kop and "geplaatst" not in kop and "vervallen" not in kop:
+                    bad += 1
+                    print(f"{os.path.basename(f)} · {kop[:60]} · hook \"{m.group(1)}\" = {n} woorden (max 5)")
+    print("Hookcheck: alles max 5 woorden" if not bad else f"Hookcheck: {bad} te lang")
+
+
 def cmd_cover(a):
     """Coverbeeld voor het profielraster (Wes 2026-11-10, D1): scherpste frame met gezicht uit de eerste seconden,
     titel groot in het midden (TikTok-raster toont het midden 3:4), serie + dag in een pil. -> <project>/cover.jpg"""
@@ -1488,6 +1506,7 @@ def main():
     c = sub.add_parser("mini", help="eigen foto's -> uitgeknipte figuurtjes (assets/mini_*.png)"); c.add_argument("project"); c.add_argument("fotos", nargs="+"); c.add_argument("--zwartwit", action="store_true"); c.set_defaults(fn=cmd_mini)
     c = sub.add_parser("hashtags", help="hashtags/trefwoorden normaliseren (accenten, spaties)"); c.add_argument("tags", nargs="+"); c.set_defaults(fn=cmd_hashtags)
     c = sub.add_parser("scriptcheck", help="gesproken tekst vs scriptbank"); c.add_argument("project"); c.add_argument("serie"); c.add_argument("dag", type=int); c.set_defaults(fn=cmd_scriptcheck)
+    c = sub.add_parser("hookcheck", help="hooks in de scriptbank max 5 woorden"); c.add_argument("files", nargs="*"); c.set_defaults(fn=cmd_hookcheck)
     c = sub.add_parser("cover", help="coverbeeld voor het profiel"); c.add_argument("project"); c.add_argument("--title", required=True); c.add_argument("--sub"); c.add_argument("--font"); c.add_argument("--zwartwit", action="store_true"); c.add_argument("--at", type=float, help="tijd in ruw.mp4"); c.set_defaults(fn=cmd_cover)
     c = sub.add_parser("facelock", help="virtuele camera die je gezicht rustig volgt (wandel/uit de hand)"); c.add_argument("project"); c.add_argument("--zoom", type=float, default=1.18); c.add_argument("--smooth", type=float, default=1.2); c.add_argument("--x", type=float, default=540); c.add_argument("--y", type=float, default=760); c.set_defaults(fn=cmd_facelock)
     c = sub.add_parser("storyboard"); c.add_argument("project"); c.set_defaults(fn=cmd_storyboard)
