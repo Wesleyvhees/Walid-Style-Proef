@@ -6,9 +6,16 @@ Let op: onder ±1000 weergaven zijn dit aanwijzingen, geen harde conclusies.
 
 | Video | Template | Lengte | Gemeten na | Weergaven | Gem. kijktijd | Deel bekeken | Uitgekeken | Grootste afhaakmoment | Wat er toen in beeld was | Voor jou | Likes / reacties / deelt / opgeslagen | Nieuwe volgers |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Consistentie VS snelheid | `los` | 14,1 s | ±17 u | 291 | 3,1 s | 22% | 3,5% | 0:01 | Titel "Consistentie VS snelheid" + sticker "Snel gestart, snel gestopt?" tegelijk + opgestoken hand | 93,0% | 3 / 0 / 3 / 0 | 0 |
 | Slimmer 2.0 dag 22 | `slimmer20` | 28,8 s | 2 u | 101 | 5,8 s | 20% | 4,6% | 0:02 | Serienaam "Slimmer eten drinken en trainen" bovenin + MYTHE-stempel; zin "Waarom een enkel meetmoment…" | 95,5% | 3 / 2 / 2 / 0 | 0 |
 | Van nul naar grip dag 10 | `nulnaargrip` | 12,2 s | 11 u | 236 | 9,5 s | 78% | 11,4% | 0:02 | Serienaam "Van nul naar grip" + "Dag 10" bovenin | 94,7% | 8 / 0 / 3 / 0 | 0 |
 | Cardio maakt je niet strak | `blauwdruk75` | 34,1 s | 23 u | 258 | 7,5 s | 22% | 3,7% | 0:01 | Hook "Cardio maakt je niet strak" + MYTHE-stempel | 90,7% | 7 / 1 / 2 / 1 | 0 |
+
+## 2026-12-01 · Consistentie VS snelheid (test: titel de hele video)
+
+- Weer afhaken op 0:01, gem. 3,1 s van 14 s. TikTok gaf hem wel aan vreemden (93% Voor jou, piek in de eerste uren), maar door de lage kijktijd stopte de verspreiding na ±6 u.
+- Titel-de-hele-video helpt niet als de titel abstract is: "Consistentie VS snelheid" is een begrip, geen prikkel. Toppers hadden iets concreets (30 min lopen, cake, eten na 20:00).
+- In de eerste seconde stonden 2 teksten + een handgebaar: te veel om in 1 s te lezen.
 
 ## Grote analyse (2026-11-06: gegevensdownload 175 video's + TikTok Studio 60 dagen)
 
