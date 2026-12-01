@@ -23,3 +23,9 @@
 - **Gewicht (2026-11-25):** 35 kilo afgevallen, van 110 naar 75 kg; inmiddels weer 78,5 kg. Zeg dus nooit "ik weeg 75" in het heden. Eet de hele week hetzelfde, menu verandert een keer per week. Gewichtsgetallen alleen in de beschrijving (FYP-veilig), niet in hook/cover/beeld.
 
 - **Trainingsvolgorde (2026-11-25):** trainde nooit eerst armen; altijd de zwaarste oefeningen eerst en later de isolatieoefeningen, vanaf het begin goed gedaan.
+
+- **Cliënt met een inzinking (2026-12-01):** tegen een cliënt die al een paar weken bezig is en een inzinking heeft (niet snel genoeg, geen vooruitgang zien) zegt hij altijd: "Kijk eens even terug naar je centimeters, kijk eens even terug naar je gewicht, kijk eens terug naar je oude foto's en vergelijk dit eens met deze foto's. Kijk van waar je komt en zie waar je nu bent."
+
+- **Moeilijkste moment (2026-12-01):** "Voor mij was het moeilijkste moment van de dag om niet te eten. En dat is nog steeds 's avonds na het eten op de bank. Dat zijn momenten dat ik het vaak lastig krijg om geen snoepje te pakken of iets uit de kelderkast te pakken."
+
+- **Ochtend zonder zin (2026-12-01):** "Op een ochtend dat ik echt geen zin heb, sta ik gewoon op. Ga ik gewoon beginnen met mijn vaste structuur. En zeg ik tegen mezelf: al ga je maar 2 minuten. Zo maak je het voor je hersenen kleiner. En zo maak je de stap voor jezelf heel klein, waardoor je door je structuur en consistentie het gewoon gaat doen."
