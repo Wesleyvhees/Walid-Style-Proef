@@ -121,6 +121,7 @@ export function qa(sb) {
       if (txt) early.push(`hook '${txt}'`);
       if (b.sub && (b.subAt ?? b.start + 1.1) < 1.0) early.push(`serie-pil '${b.sub}'`);
       const n = String(txt).replace(/[\[\]*]/g, "").trim().split(/\s+/).filter(Boolean).length;
+      if (b.end - b.start < 3) report.push(`hook '${txt}' staat maar ${(b.end - b.start).toFixed(1)} s in beeld — min 3 s (onderwerp moet blijven staan tot voorbij het afhaakmoment)`);
       if (n > 5) report.push(`hook '${txt}' heeft ${n} woorden — max 5, in 1 s te lezen`);
     } else if (txt && !["emoji", "mini"].includes(b.type)) early.push(`${b.type} '${txt}'`);
   }

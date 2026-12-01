@@ -86,7 +86,8 @@ Per video 5–7 van deze momenten, nooit twee tegelijk. Referentie: Slimmer dag 
   maar **één korte tekst** (hook, max 5 woorden) in de eerste seconde; serie-pil komt automatisch pas na 1,1 s (`subAt`), stickers/pops
   pas na 1 s. In beeld vanaf frame 1 een **voorwerp of snelle actie** (rijstwafels, flesje, beker, klap). Onderwerp = **alledaags
   probleem of bekende mythe van de kijker** (snacken, creatine), geen begrip ("consistentie") of algemene motivatie. QA meldt
-  meer dan 1 tekst in seconde 0–1 en een hook van meer dan 5 woorden. Geldt ook voor scripts: eerste regel + ▶ ACTIE met voorwerp.
+  meer dan 1 tekst in seconde 0–1 en een hook van meer dan 5 woorden. **Hook (het onderwerp) blijft minstens 3 s staan** (Wes 2026-12-01),
+  liefst tot ±3,5–4 s (kijkers haken af rond 3–4 s), en geen impact-woord of sticker eroverheen in die tijd; QA meldt een kortere hook. Geldt ook voor scripts: eerste regel + ▶ ACTIE met voorwerp.
 - **Max 2 grote woorden per video** (1% #1): `pop` impact/big, `kinetic` en tekst-`flyin` tellen mee; QA meldt het als het er
   meer zijn. De rest van het tempo komt uit Wes' acties, snelle knippen en bewijs; boem-geluid alleen bij die 2.
 
