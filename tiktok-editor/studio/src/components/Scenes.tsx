@@ -206,7 +206,8 @@ export const HookTitle: React.FC<{ beat: HookBeat; style: StylePreset }> = ({ be
             padding: "0.35em 0.8em",
             borderRadius: 999,
             fontWeight: 700,
-            opacity: enter(frame, beat.start + 0.35, fps),
+            // 1% #2 (2026-12-01): serie-pil pas na de eerste seconde, zodat er in seconde 0–1 maar één tekst staat
+            opacity: enter(frame, (beat as any).subAt ?? beat.start + 1.1, fps),
             textTransform: "uppercase",
           }}
         >

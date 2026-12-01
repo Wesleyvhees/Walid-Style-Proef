@@ -3,6 +3,7 @@
 Elke keer dat Wes feedback geeft, komt hier een regel bij (nieuwste bovenaan). Lees dit vóór elke bewerking.
 Formaat: datum · video · wat Wes zei → wat de regel nu is.
 
+- 2026-12-01 · kijkcijfers 9 video's · "verbeter" → 1% #2: seconde 0–1 = één korte tekst (max 5 woorden) + voorwerp/actie in beeld; serie-pil pas na 1,1 s; onderwerp = alledaags probleem of bekende mythe van de kijker. QA meldt het.
 - 2026-11-30 · werkwijze · "elke keer verbeteren: na elke video wat ging goed, wat niet, dan verbeter je daar 1% van" → elke oplevering eindigt met een 1%-terugblik (✅/❌/🔧), na "verbeter" doorvoeren en loggen in `verbeterlog.md`. 1% #1: max 2 grote woorden per video (QA meldt het).
 - 2026-11-30 · consistentie · "ik wil dat mijn foto's als uitsneden oppoppen, volledig zichtbaar, op het moment dat ik het zeg" → eigen foto's altijd als `tt.py mini` (uitgeknipt, geen kader) op het exacte woord, groot (size ±640) naast het gezicht; andere personen op de foto wegpoetsen. Geen fotokaartjes met rand.
 - 2026-11-30 · consistentie · eigen check: titel de hele video + impact-woorden botsten (hook liep over twee regels). Bij titel-de-hele-video: hook max 1 regel (size ±62) en impact-woorden op y ±590 (onder de titel, boven het gezicht). QA ziet botsing hook/pop nog niet → zelf in de stills controleren.

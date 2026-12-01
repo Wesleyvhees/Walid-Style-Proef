@@ -112,6 +112,19 @@ export function qa(sb) {
   const lost = (sb.words ?? []).filter((w) => hidden.some((h) => w.s >= h.start && w.s < h.end)).map((w) => w.w);
   if (lost.length) report.push(`ondertitels verborgen bij: "${lost.join(" ")}" (door ${hidden.map((h) => h.type).join(", ")})`);
   for (const w of sb.words ?? []) if (/^(één|eén|éen)\b/i.test(w.w)) report.push(`'${w.w}' @${w.s}s wordt 'een' in de ondertitels`);
+  // 1% #2 (2026-12-01, kijkcijfers 9 video's: iedereen haakt af op 0:01): in seconde 0–1 maar één korte tekst
+  const early = [];
+  for (const b of sb.beats) {
+    if (b.start >= 1.0 || b.end <= 0) continue;
+    const txt = b.text ?? (b.words ?? []).join(" ");
+    if (b.type === "hook") {
+      if (txt) early.push(`hook '${txt}'`);
+      if (b.sub && (b.subAt ?? b.start + 1.1) < 1.0) early.push(`serie-pil '${b.sub}'`);
+      const n = String(txt).replace(/[\[\]*]/g, "").trim().split(/\s+/).filter(Boolean).length;
+      if (n > 5) report.push(`hook '${txt}' heeft ${n} woorden — max 5, in 1 s te lezen`);
+    } else if (txt && !["emoji", "mini"].includes(b.type)) early.push(`${b.type} '${txt}'`);
+  }
+  if (early.length > 1) report.push(`${early.length} teksten in de eerste seconde (${early.join(", ")}) — max 1: laat de rest na 1 s komen`);
   // 1%-verbetering 2026-11-30 (Wes: "elke keer 1% beter"): max 2 grote woorden per video, anders wordt het voorspelbaar
   const big = sb.beats.filter((b) => (b.type === "pop" && (b.look === "impact" || b.look === "big")) || b.type === "kinetic" || (b.type === "flyin" && b.text));
   if (big.length > 2 && sb.maxBig !== false) report.push(`${big.length} grote woorden (${big.map((b) => `'${b.text ?? (b.words ?? []).join(" ")}'`).join(", ")}) — regel is max 2; laat de rest dragen door je acties/knippen`);

@@ -76,6 +76,11 @@ Per video 5–7 van deze momenten, nooit twee tegelijk. Referentie: Slimmer dag 
   (eerlijk, ook eigen fouten), 🔧 **één** concreet 1%-voorstel (klein, meetbaar, liefst in code/QA zodat het blijft).
   Zegt Wes "verbeter" → doorvoeren, in `kennis/verbeterlog.md` zetten (nummer, datum, video, wat, waar in het systeem),
   commit en push. Bij de volgende video controleren of de vorige 1% gelukt is en dat in de terugblik melden.
+- **Seconde 0–1 (1% #2, kijkcijfers 9 video's: alle 9 verliezen de meeste kijkers op 0:01–0:02; beste = "Waarom je blijft snacken")**:
+  maar **één korte tekst** (hook, max 5 woorden) in de eerste seconde; serie-pil komt automatisch pas na 1,1 s (`subAt`), stickers/pops
+  pas na 1 s. In beeld vanaf frame 1 een **voorwerp of snelle actie** (rijstwafels, flesje, beker, klap). Onderwerp = **alledaags
+  probleem of bekende mythe van de kijker** (snacken, creatine), geen begrip ("consistentie") of algemene motivatie. QA meldt
+  meer dan 1 tekst in seconde 0–1 en een hook van meer dan 5 woorden. Geldt ook voor scripts: eerste regel + ▶ ACTIE met voorwerp.
 - **Max 2 grote woorden per video** (1% #1): `pop` impact/big, `kinetic` en tekst-`flyin` tellen mee; QA meldt het als het er
   meer zijn. De rest van het tempo komt uit Wes' acties, snelle knippen en bewijs; boem-geluid alleen bij die 2.
 

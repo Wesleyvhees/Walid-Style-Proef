@@ -5,6 +5,7 @@ Bij de volgende video checken: is de vorige 1% gelukt? → kolom "Gecheckt".
 
 | # | Datum | Na video | 1%-verbetering | Waar vastgelegd | Gecheckt |
 |---|-------|----------|----------------|-----------------|----------|
+| 2 | 2026-12-01 | Kijkcijfers 9 video's (alle afhaken op 0:01–0:02; beste = snacken met rijstwafels in beeld) | Seconde 0–1: één korte tekst (max 5 woorden) + voorwerp/actie in beeld; serie-pil pas na 1,1 s; alledaags probleem/bekende mythe als onderwerp | `studio/qa.mjs`, `Scenes.tsx` (subAt), SKILL.md, lessen.md | volgende video + kijkcijfers 48 u |
 | 1 | 2026-11-30 | Consistentie VS snelheid (4 grote woorden met boem) | Max 2 grote woorden per video; boem alleen bij die 2, rest gedragen door acties/knippen | `studio/qa.mjs` (melding), SKILL.md, lessen.md | volgende video |
 
 ## Wachtrij (volgende 1%-kandidaten, uit de terugblik)
