@@ -84,6 +84,19 @@ Per video 5–7 van deze momenten, nooit twee tegelijk. Referentie: Slimmer dag 
 - **Max 2 grote woorden per video** (1% #1): `pop` impact/big, `kinetic` en tekst-`flyin` tellen mee; QA meldt het als het er
   meer zijn. De rest van het tempo komt uit Wes' acties, snelle knippen en bewijs; boem-geluid alleen bij die 2.
 
+## Script-upgrade (Wes 2026-12-01: "onze scripts hebben een upgrade nodig… of moet ik het weer zelf verzinnen?") — gaat vóór oudere scriptregels
+
+Oorzaak: ik begon bij de formule (hook, actie, loop) en plakte er een ervaring van Wes in; toen zijn ervaringen op waren, werd het
+algemeen (snooze). Topper (wandelen, ±7.000 views) = zijn eigen verhaal + simpele oplossing met getal. Nieuwe volgorde:
+1. **Grondstof eerst, van Wes**: hij verzint niets, hij vertelt (spraakmemo ±1 min of 3 korte interviewvragen van mij): wat liep hij
+   tegen aan, wat vroeg een cliënt, wat dacht hij vroeger. Nieuwe ervaringen letterlijk in `kennis/wes-ervaringen.md`.
+   Geen nieuw verhaal beschikbaar → geen script verzinnen, maar eerst vragen.
+2. **Eerst 3 invalshoeken in één regel** (hook + welke ervaring), Wes kiest, dan pas het volledige script.
+3. **Vorm van de topper**: herkenbaar probleem van de kijker → "ik dacht ook…/ik deed…" (zijn woorden) → één makkelijke oplossing
+   (met getal als het kan) → loop.
+4. **Poort vóór versturen** (alle 4 ja, anders niet sturen): echte ervaring of mening van Wes? · zou een gewichtsconsulent dit zo
+   adviseren? · één makkelijke oplossing in 1 zin? · klinkt het hardop als Wes (`kennis/wes-woorden.md`)? Daarna pas de 1%-regels.
+
 ## Werkwijze
 
 1. **Klaarzetten** (eenmalig per sessie):

@@ -3,6 +3,7 @@
 Elke keer dat Wes feedback geeft, komt hier een regel bij (nieuwste bovenaan). Lees dit vóór elke bewerking.
 Formaat: datum · video · wat Wes zei → wat de regel nu is.
 
+- 2026-12-01 · scripts · "onze scripts hebben een upgrade nodig, of moet ik het weer zelf verzinnen?" (2 scripts achter elkaar afgekeurd) → script-upgrade in SKILL.md: eerst grondstof van Wes (vertellen, niet verzinnen), dan 3 invalshoeken, dan script; poort van 4 vragen vóór versturen. Geen script meer zonder echte ervaring of mening van Wes.
 - 2026-12-01 · dag 21 snooze · "past dit wel bij mijn visie als gewichtsconsulent?" → nee: algemene hustle-motivatie (vroeg opstaan, slaap afkeuren) botst met gezondheid (slaaptekort = meer honger). Ook motivatie altijd vanuit zijn vak: eten, gewoontes, terugval, bewegen, met een gezonde, haalbare boodschap. Check bij elk script: zou een gewichtsconsulent dit zo adviseren?
 - 2026-12-01 · contentplan · "'s ochtends motivatie voor de vroege kijkers, tussendoor een grapje, dagelijkse problemen oplossen met de juiste makkelijke oplossing, en tips & tricks" → vaste dagmix in `kennis/contentplan.md`; bij "script" eerst kijken welk moment van de dag het is.
 - 2026-12-01 · gymbro afl 3 · "die laatste zin klopt niet, dan staat er 2 keer 'zeg nooit'" → loop-zin moet vloeiend overlopen in de hook zonder woorden te herhalen: "Dus onthoud:" → "Zeg nooit tegen een gymbro…". Bij elke loop de slotzin + hook hardop achter elkaar lezen.
