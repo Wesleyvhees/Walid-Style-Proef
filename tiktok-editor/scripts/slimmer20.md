@@ -264,10 +264,11 @@ Pieken: herkenning (0 s) → Getal 30–40 g (±3 s) → Contrast 'wij halen 20'
 Montage: staafgrafiek 20 g vs 30–40 g; opstapelende labels Bonen / Volkoren / Groente.
 
 
-## Dag 27 · Na het eten op de bank · WACHT OP WES' OPLOSSING (2026-12-01, probleem oplossen, avond)
+## Dag 27 · Na het eten op de bank · klaar (2026-12-01, probleem oplossen, avond)
 Trefwoord: snaaien 's avonds
 ```
-▶ ACTIE (0 s): grijp een rijstwafel,
+▶ ACTIE (0 s, vóór je praat):
+grijp een rijstwafel,
 stop halverwege,
 leg hem hard terug
 Na het eten op de bank?
@@ -275,9 +276,17 @@ Dat is nog steeds
 mijn moeilijkste moment.
 Dan wil ik een snoepje.
 Of iets uit de kelderkast.
-▶ ACTIE: wijs in de lens
-[WES' OPLOSSING, 1 zin]
+
+▶ ACTIE: gooi de busdeur
+met een ruk open
+Dus verander ik even
+de situatie.
+Rondje lopen.
+Douchen.
+Of een timer zetten.
 Dus de volgende keer:
 ```
-Loop: "…Dus de volgende keer: na het eten op de bank?" Hook in beeld: "Na het eten [op de bank]?"
-Probleem = letterlijk Wes (2026-12-01). Oplossing nog niet van Wes → niet verzinnen; opties om voor te leggen: tanden poetsen na het eten · thee/water klaarzetten · kelderkast niet vullen (niet in huis = niet pakken) · avondeten met genoeg eiwit/volume.
+±37 woorden, ±12 s. Loop: "…Dus de volgende keer: na het eten op de bank?"
+Hook in beeld (enige tekst in seconde 0–1): "Na het eten [op de bank]?". Grote woorden (max 2): SITUATIE · TIMER. Rondje lopen / douchen / timer als kleine labels (stack) die oppoppen op het woord.
+Poort: probleem + oplossing letterlijk Wes ✓ · consulent ✓ (omgeving/situatie veranderen bij trek) · oplossing in 1 zin ✓ · klinkt als Wes ✓. FYP-veilig.
+Covers: "Na het eten op de bank?" / "Zo stop ik met snaaien 's avonds" / "Trek op de bank? Doe dit"

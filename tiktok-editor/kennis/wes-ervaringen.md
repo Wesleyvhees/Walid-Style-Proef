@@ -29,3 +29,5 @@
 - **Moeilijkste moment (2026-12-01):** "Voor mij was het moeilijkste moment van de dag om niet te eten. En dat is nog steeds 's avonds na het eten op de bank. Dat zijn momenten dat ik het vaak lastig krijg om geen snoepje te pakken of iets uit de kelderkast te pakken."
 
 - **Ochtend zonder zin (2026-12-01):** "Op een ochtend dat ik echt geen zin heb, sta ik gewoon op. Ga ik gewoon beginnen met mijn vaste structuur. En zeg ik tegen mezelf: al ga je maar 2 minuten. Zo maak je het voor je hersenen kleiner. En zo maak je de stap voor jezelf heel klein, waardoor je door je structuur en consistentie het gewoon gaat doen."
+
+- **Oplossing avond op de bank (2026-12-01):** "Even de situatie veranderen, bijvoorbeeld rondje lopen of douche of een timer zetten."
