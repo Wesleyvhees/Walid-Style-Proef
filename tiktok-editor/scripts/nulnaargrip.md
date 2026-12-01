@@ -219,7 +219,7 @@ In beeld: hook "Geen [vibe]?" · impact-woorden: PRIMA. / STOP NIET / WEGBLIJVEN
 Loop: "Dus zeg gewoon: geen vibe vandaag? Prima."
 Feiten: Wes' eigen woorden (2026-11-25). FYP-veilig. ±30 woorden, ±10 s.
 
-## Dag 21 · Snooze · klaar (2026-12-01, ochtendvideo voor vroege kijkers, volgens 1% #1 + #2)
+## Dag 21 (v1, AFGEKEURD: past niet bij gewichtsconsulent; slaap is juist belangrijk) · Snooze (2026-12-01, ochtendvideo voor vroege kijkers, volgens 1% #1 + #2)
 Trefwoord: discipline
 ```
 ▶ ACTIE (0 s, vóór je praat):
@@ -242,3 +242,30 @@ Grijpen: 0 s telefoon + klap (wekkergeluid eronder in de montage) → 2,5 s "eer
 Eerste seconde: alleen hook "Weer op [snooze] gedrukt?" (serie-pil na 1,1 s). Grote woorden (max 2): EERSTE NEE · STA OP.
 Covers: "Weer op snooze gedrukt?" / "Je eerste nee van de dag" / "Lig je nu te scrollen?"
 Feiten: geen claim over Wes zelf (niet bekend of hij snoozet) → alleen "jij". FYP-veilig.
+
+## Dag 21 v2 · Gisteren te veel gegeten · klaar (2026-12-01, ochtend, motivatie vanuit gewichtsconsulent)
+Trefwoord: eetbui
+```
+▶ ACTIE (0 s, vóór je praat):
+lege koffiebeker hard
+op het dashboard (klap)
+Gisteren te veel gegeten?
+Sla vandaag niks over.
+Geen straf.
+
+▶ ACTIE: wijs naar jezelf
+Ik eet gewoon meteen
+'s ochtends.
+Daar presteer ik
+veel beter op.
+
+Eén dag maakt niks kapot.
+Stoppen wel.
+Dus gewoon door.
+Ook als je denkt:
+```
+±33 woorden, ±11 s. Loop-check: "…Dus gewoon door. Ook als je denkt: gisteren te veel gegeten?" (geen dubbel woord).
+Grijpen: 0 s klap + herkenbare vraag → 2 s tegendraads "sla niks over" → 4 s ik-bewijs → 8 s klap "Stoppen wel."
+Eerste seconde: alleen hook "Gisteren [te veel] gegeten?" Grote woorden (max 2): GEEN STRAF · STOPPEN WEL.
+Covers: "Gisteren te veel gegeten?" / "Doe dit niet na een eetdag" / "Vandaag niks overslaan"
+Feiten: Wes' eigen woorden (wes-ervaringen IF 2026-11-18: "meteen 's ochtends eten… daar presteer ik veel beter op"). Compenseren door maaltijden over te slaan houdt de cyclus streng-eten → eetbui in stand (restraint-theorie, Polivy & Herman). FYP-veilig.
