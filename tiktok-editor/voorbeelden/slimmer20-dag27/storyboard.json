@@ -1,0 +1,77 @@
+{
+ "title": "Slimmer 2.0 dag 27",
+ "template": "slimmer20",
+ "video": "cut.mp4",
+ "captions": {
+  "highlight": [
+   "gezond",
+   "saai",
+   "ochtend",
+   "middag",
+   "bami",
+   "chocola",
+   "gewoon"
+  ],
+  "maxChars": 15,
+  "marker": true
+ },
+ "zooms": [
+  {
+   "start": 5.2,
+   "end": 6.0,
+   "to": 1.08,
+   "ease": "punch",
+   "note": "ontbijt komt in beeld"
+  }
+ ],
+ "beats": [
+  {
+   "type": "hook",
+   "start": 0.0,
+   "end": 4.0,
+   "text": "Dit eet ik [elke ochtend]",
+   "sub": "Slimmer eten, drinken en trainen 2.0 dag 27",
+   "size": 92,
+   "sfx": "whoosh",
+   "note": "Ik-bewijs (topper-vorm 'Dit eet ik elke ochtend'), open lus: wat dan? Antwoord op 5,2 s"
+  },
+  {
+   "type": "image",
+   "start": 9.0,
+   "end": 10.3,
+   "query": "fried noodles bami",
+   "label": "middag: bami",
+   "x": 290,
+   "y": 190,
+   "w": 440,
+   "sfx": "pop",
+   "rotate": -6,
+   "pick": 1,
+   "src": "assets/kandidaten/fried_noodles_bami/1.jpg"
+  },
+  {
+   "type": "image",
+   "start": 10.4,
+   "end": 11.3,
+   "query": "dark chocolate pieces",
+   "label": "avond: stukje chocola",
+   "x": 790,
+   "y": 190,
+   "w": 440,
+   "sfx": "pop",
+   "rotate": 6,
+   "pick": 0,
+   "src": "assets/kandidaten/dark_chocolate_pieces/0.jpg"
+  },
+  {
+   "type": "kinetic",
+   "start": 11.36,
+   "end": 12.2,
+   "text": "Dat kan gewoon",
+   "size": 170,
+   "y": 560,
+   "sfx": "boom",
+   "note": "Punchline, enige grote woord"
+  }
+ ]
+}

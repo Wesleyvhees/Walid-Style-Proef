@@ -264,7 +264,7 @@ Pieken: herkenning (0 s) → Getal 30–40 g (±3 s) → Contrast 'wij halen 20'
 Montage: staafgrafiek 20 g vs 30–40 g; opstapelende labels Bonen / Volkoren / Groente.
 
 
-## Dag 27 · Na het eten op de bank · klaar (2026-12-01, probleem oplossen, avond)
+## Dag 28 · Na het eten op de bank · klaar (2026-12-01, probleem oplossen, avond)
 Trefwoord: snaaien 's avonds
 ```
 ▶ ACTIE (0 s, vóór je praat):
@@ -290,3 +290,15 @@ Dus de volgende keer:
 Hook in beeld (enige tekst in seconde 0–1, min 3 s): "[Trek] na het eten?". Grote woorden (max 2): SITUATIE · TIMER. Rondje lopen / douchen / timer als kleine labels (stack) die oppoppen op het woord.
 Poort: probleem + oplossing letterlijk Wes ✓ · consulent ✓ (omgeving/situatie veranderen bij trek) · oplossing in 1 zin ✓ · klinkt als Wes ✓. FYP-veilig.
 Covers: "Trek na het eten?" / "Zo stop ik met snaaien 's avonds" / "Trek op de bank? Doe dit"
+
+## Dag 27 · Dit eet ik elke ochtend · opgenomen (bewerkt 2026-12-02, 12,3 s, eigen tekst van Wes, bestand heette "dag 26")
+```
+Het moment waarop jij gaat beseffen
+dat een gezond voedingspatroon
+eigenlijk helemaal niet saai hoeft te zijn:
+dit eet ik elke ochtend.
+Kijk, in de middag bami,
+'s avonds een stukje chocola.
+Dat kan gewoon.
+```
+Hook in beeld: "Dit eet ik [elke ochtend]" (topper-vorm). Mislukte start ("eet smaak mom") eruit.

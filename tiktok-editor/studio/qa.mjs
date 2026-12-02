@@ -22,6 +22,10 @@ function box(b) {
     const x = b.x ?? 540, y = b.y ?? (look === "big" || look === "impact" ? 1040 : 1120);
     return { x0: x - w / 2, x1: x + w / 2, y0: y - h / 2, y1: y + h / 2, center: true };
   }
+  if (b.type === "kinetic") { // 2026-12-01: schermbreed woord kon rechts buiten beeld vallen (Slimmer 27)
+    const s = sz ?? 200, w = len(b.text) * s * 0.5 + 40, y = b.y ?? 560;
+    return { x0: 540 - w / 2, x1: 540 + w / 2, y0: y - s * 0.55, y1: y + s * 0.55, center: true };
+  }
   if (b.type === "stack") {
     const s = sz ?? 44, n = (b.items ?? []).length;
     const w = Math.max(...(b.items ?? [{ text: "" }]).map((i) => len(i.text))) * s * 0.62 + 52;
@@ -64,7 +68,7 @@ export function qa(sb) {
     const t = (b.start + b.end) / 2;
     const tag = `${b.type}${b.text ? ` '${b.text}'` : b.name ? ` '${b.name}'` : ""} @${b.start}s`;
     // 1a. te breed voor het beeld (gecentreerde tekst): kleiner maken i.p.v. verschuiven
-    if (b.type === "pop" && bx.x1 - bx.x0 > W - 32) {
+    if ((b.type === "pop" || b.type === "kinetic") && bx.x1 - bx.x0 > W - 32) {
       const k = (W - 40) / (bx.x1 - bx.x0), old = b.size ?? 170;
       b.size = Math.floor(old * k); b.x = 540;
       report.push(`${tag}: te breed → letter ${old} → ${b.size}`); bx = box(b);

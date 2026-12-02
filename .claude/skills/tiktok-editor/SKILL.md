@@ -60,7 +60,7 @@ Per video 5–7 van deze momenten, nooit twee tegelijk. Referentie: Slimmer dag 
   (zwart-wit + Barlow voor Van nul naar grip) en stuur `cover.jpg` mee: Wes kiest hem bij het posten als omslag.
 - **Hashtags (G2):** altijd door `tt.py hashtags …` (kleine letters, geen accenten: #calorieenindrinken).
 - **Post-checklist (D3/B4)** onder elk SEO-pakket: HD-upload aan · TikTok-ondertitels uit (anders dubbel) · cover.jpg als omslag ·
-  trending TikTok-geluid toevoegen op 1–5% (geen muziek in de video zelf) · zelf de eerste reactie plaatsen en vastpinnen ·
+  trending TikTok-geluid toevoegen op 1–5% (geen muziek in de video zelf) · locatie = de stad waar Wes is (nooit een exacte plek; Wes 2026-12-01) · bij Creator Search Insights: #CreatorSearchInsights laten staan en een NEDERLANDSE zoekterm kiezen · zelf de eerste reactie plaatsen en vastpinnen ·
   na 2 dagen screenshot van de kijkgrafiek sturen.
 - **Kijkcijfers (D2):** elke screenshot die Wes stuurt in `kennis/kijkcijfers.md` zetten: per video de seconde waar kijkers afhaken +
   wat er op dat moment in beeld/tekst gebeurde; na elke 3 video's de regels bijstellen en melden wat er verandert.
