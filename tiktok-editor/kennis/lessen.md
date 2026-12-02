@@ -3,6 +3,7 @@
 Elke keer dat Wes feedback geeft, komt hier een regel bij (nieuwste bovenaan). Lees dit vóór elke bewerking.
 Formaat: datum · video · wat Wes zei → wat de regel nu is.
 
+- 2026-12-02 · Slimmer 27 v2 · "start de video met het hoogtepunt, daarna de uitleg; dit heb je goed gemaakt, complimenten" → bij elke video het sterkste moment naar 0 s (`tt.py hookfirst`), hooktekst erop afgestemd; in scripts het hoogtepunt als eerste zin.
 - 2026-12-02 · Slimmer 27 · "verbeter" → 1% #4: bij eet-video's het eten vanaf frame 1 in de hand voor de lens en de kern in de eerste zin; anders koude opening overwegen.
 - 2026-12-01 · dag 21 · "de eerste 3 seconden de tekst waar de video over gaat in beeld laten staan" → hook min 3 s (liefst 3,5–4 s), niets eroverheen; QA meldt het. Dag 21 had dit al (0–3,7 s).
 - 2026-12-01 · werkwijze · "laat jou met alle informatie de effecten kiezen, dan hoef ik de keuze niet meer te maken" → geen keuzemenu meer: zelf kiezen op data, direct renderen, bij oplevering kort uitleggen wat en waarom.

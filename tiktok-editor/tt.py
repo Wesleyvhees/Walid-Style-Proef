@@ -940,6 +940,58 @@ def cmd_scriptcheck(a):
         print({"replace": f"  script '{sc}' → gezegd '{sa}'", "delete": f"  niet gezegd: '{sc}'", "insert": f"  extra gezegd: '{sa}'"}[op])
 
 
+def cmd_hookfirst(a):
+    """1% #5 (Wes 2026-12-02: "start de video met het hoogtepunt, daarna de uitleg"): knip het stuk [start, end] uit cut.mp4
+    naar het begin (koude opening). Woorden, knippen en gezicht (layout.json) schuiven mee. Origineel blijft als *_voor_hookfirst."""
+    P = a.project
+    cut = os.path.join(P, "cut.mp4"); D = duration(cut)
+    s0, s1 = a.start, a.end
+    segs = [(s0, s1)] + [(x, y) for x, y in ((0.0, s0), (s1, D)) if y - x > 0.05]
+    for f in ("cut.mp4", "words.json", "cuts.json", "layout.json"):
+        if os.path.exists(os.path.join(P, f)):
+            shutil.copy(os.path.join(P, f), os.path.join(P, f.replace(".", "_voor_hookfirst.", 1)))
+    fc = []
+    for i, (x, y) in enumerate(segs):
+        L = y - x
+        fc.append(f"[0:v]trim={x}:{y},setpts=PTS-STARTPTS[v{i}]")
+        fc.append(f"[0:a]atrim={x}:{y},asetpts=PTS-STARTPTS,afade=t=in:d=0.012,afade=t=out:st={max(0, L - 0.015):.3f}:d=0.015[a{i}]")
+    fc.append("".join(f"[v{i}][a{i}]" for i in range(len(segs))) + f"concat=n={len(segs)}:v=1:a=1[v][a]")
+    src = os.path.join(P, "cut_voor_hookfirst.mp4")
+    run(["ffmpeg", "-y", "-v", "error", "-i", src, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]",
+         "-c:v", "libx264", "-crf", "12", "-preset", "fast", "-r", str(FPS), "-c:a", "aac", "-b:a", "256k", cut])
+    offs, o = [], 0.0
+    for x, y in segs:
+        offs.append(o); o += y - x
+    W = json.load(open(os.path.join(P, "words_voor_hookfirst.json"))); nw = []
+    for (x, y), off in zip(segs, offs):
+        for w in W:
+            if x <= (w["s"] + w["e"]) / 2 < y:
+                nw.append({"w": w["w"], "s": round(max(w["s"], x) - x + off, 3), "e": round(min(w["e"], y) - x + off, 3)})
+    if nw:
+        nw[0]["w"] = nw[0]["w"][:1].upper() + nw[0]["w"][1:]
+    json.dump(nw, open(os.path.join(P, "words.json"), "w"), ensure_ascii=False, indent=0)
+    cf = os.path.join(P, "cuts_voor_hookfirst.json")
+    nc = {round(v, 3) for v in offs[1:]}
+    if os.path.exists(cf):
+        for c in json.load(open(cf))["cuts"]:
+            for (x, y), off in zip(segs, offs):
+                if x < c < y and all(abs(c - x + off - v) > 0.3 for v in nc):
+                    nc.add(round(c - x + off, 3))
+    json.dump({"cuts": sorted(v for v in nc if v > 0.1)}, open(os.path.join(P, "cuts.json"), "w"))
+    lf = os.path.join(P, "layout_voor_hookfirst.json")
+    if os.path.exists(lf):
+        L = json.load(open(lf)); f, lfps = L["faces"], L.get("fps", 4); nf, k = [], 0
+        while k / lfps < o:
+            t = k / lfps
+            for (x, y), off in zip(segs, offs):
+                if off <= t < off + (y - x):
+                    src_t = x + t - off; break
+            nf.append(f[min(len(f) - 1, int(round(src_t * lfps)))] if f else None); k += 1
+        L["faces"] = nf; json.dump(L, open(os.path.join(P, "layout.json"), "w"))
+    print(f"Hoogtepunt {s0:.2f}-{s1:.2f} s naar voren; nieuwe volgorde (bron-s): {segs}; tijdsverschuiving per stuk: {[round(v, 2) for v in offs]}")
+    print("Let op: beat-tijden in storyboard.json zelf omrekenen (stuk 2 schuift +lengte hoogtepunt, stuk 3 blijft).")
+
+
 def cmd_hookcheck(a):
     """1% #3 (2026-12-01): controleer in de scriptbank of elke hook in beeld max 5 woorden heeft (vóór Wes opneemt)."""
     files = a.files or sorted(glob.glob(os.path.join(HERE, "scripts", "*.md")))
@@ -1506,6 +1558,7 @@ def main():
     c = sub.add_parser("mini", help="eigen foto's -> uitgeknipte figuurtjes (assets/mini_*.png)"); c.add_argument("project"); c.add_argument("fotos", nargs="+"); c.add_argument("--zwartwit", action="store_true"); c.set_defaults(fn=cmd_mini)
     c = sub.add_parser("hashtags", help="hashtags/trefwoorden normaliseren (accenten, spaties)"); c.add_argument("tags", nargs="+"); c.set_defaults(fn=cmd_hashtags)
     c = sub.add_parser("scriptcheck", help="gesproken tekst vs scriptbank"); c.add_argument("project"); c.add_argument("serie"); c.add_argument("dag", type=int); c.set_defaults(fn=cmd_scriptcheck)
+    c = sub.add_parser("hookfirst", help="hoogtepunt naar het begin knippen (koude opening)"); c.add_argument("project"); c.add_argument("start", type=float); c.add_argument("end", type=float); c.set_defaults(fn=cmd_hookfirst)
     c = sub.add_parser("hookcheck", help="hooks in de scriptbank max 5 woorden"); c.add_argument("files", nargs="*"); c.set_defaults(fn=cmd_hookcheck)
     c = sub.add_parser("cover", help="coverbeeld voor het profiel"); c.add_argument("project"); c.add_argument("--title", required=True); c.add_argument("--sub"); c.add_argument("--font"); c.add_argument("--zwartwit", action="store_true"); c.add_argument("--at", type=float, help="tijd in ruw.mp4"); c.set_defaults(fn=cmd_cover)
     c = sub.add_parser("facelock", help="virtuele camera die je gezicht rustig volgt (wandel/uit de hand)"); c.add_argument("project"); c.add_argument("--zoom", type=float, default=1.18); c.add_argument("--smooth", type=float, default=1.2); c.add_argument("--x", type=float, default=540); c.add_argument("--y", type=float, default=760); c.set_defaults(fn=cmd_facelock)
