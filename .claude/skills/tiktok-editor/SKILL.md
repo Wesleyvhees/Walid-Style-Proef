@@ -88,6 +88,10 @@ Per video 5–7 van deze momenten, nooit twee tegelijk. Referentie: Slimmer dag 
   probleem of bekende mythe van de kijker** (snacken, creatine), geen begrip ("consistentie") of algemene motivatie. QA meldt
   meer dan 1 tekst in seconde 0–1 en een hook van meer dan 5 woorden. **Hook (het onderwerp) blijft minstens 3 s staan** (Wes 2026-12-01),
   liefst tot ±3,5–4 s (kijkers haken af rond 3–4 s), en geen impact-woord of sticker eroverheen in die tijd; QA meldt een kortere hook. Geldt ook voor scripts: eerste regel + ▶ ACTIE met voorwerp.
+- **Eet-/voorwerp-video's (1% #4, Slimmer 27: ontbijt pas op 5 s, kern pas na 6 s)**: Wes heeft het eten/voorwerp **al in zijn hand voor de lens
+  vanaf frame 1** en zegt de kern in de eerste zin ("Dit eet ik elke ochtend."); uitleg ("gezond hoeft niet saai") komt daarna. In elk script
+  met eten: eerste regel `▶ ACTIE: eten al in je hand, voor de lens`. Neemt Wes zonder script op, geef dan vooraf een tip voor zin 1.
+  Bij het bewerken: komt het voorwerp later dan 1 s in beeld, overweeg een koude opening (het voorwerp-shot 0,5–1 s naar voren knippen) en meld het.
 - **Max 2 grote woorden per video** (1% #1): `pop` impact/big, `kinetic` en tekst-`flyin` tellen mee; QA meldt het als het er
   meer zijn. De rest van het tempo komt uit Wes' acties, snelle knippen en bewijs; boem-geluid alleen bij die 2.
 
