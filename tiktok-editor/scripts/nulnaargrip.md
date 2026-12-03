@@ -294,7 +294,7 @@ Hook in beeld (enige tekst in seconde 0–1): "Al ga je maar [2 minuten]". Grote
 Poort: eigen ervaring ✓ (letterlijk 2026-12-01) · consulent ✓ (drempel verlagen, gewoontes) · oplossing in 1 zin ✓ · klinkt als Wes ✓.
 Covers: "Al ga je maar 2 minuten" / "Geen zin? Doe dit" / "Zo begin ik zonder zin"
 
-## Dag 22 · Geen vooruitgang · klaar (2026-12-01, voor morgenochtend)
+## Dag 22 · Geen vooruitgang · klaar (2026-12-01, aangepast 2026-12-03: wijzen + eigen oude/nieuwe foto)
 Trefwoord: geen resultaat
 ```
 ▶ ACTIE (0 s): telefoon hard
@@ -304,8 +304,9 @@ Dit zeg ik altijd
 tegen mijn cliënten:
 Kijk eens terug
 naar je centimeters.
-▶ ACTIE: pak je telefoon op,
-scherm naar de lens
+▶ ACTIE: wijs schuin omhoog
+naast je hoofd, vinger
+±1 s stilhouden
 Kijk naar je oude foto's.
 Kijk van waar je komt
 en zie waar je nu bent.
@@ -313,6 +314,8 @@ Dus denk jij ook:
 ```
 ±34 woorden, ±11 s. Loop: "…Dus denk jij ook: geen vooruitgang?"
 Hook in beeld: "Geen [vooruitgang]?". Grote woorden (max 2): OUDE FOTO'S · WAAR JE NU BENT.
-FYP-veilig: "je gewicht" uit zijn citaat weggelaten (gewicht niet uitspreken/in beeld); geen echte voor/na-foto's in beeld.
+Montage (Wes 2026-12-03): geen telefoonscherm, maar wijzen; op "oude foto's" popt Wes' oude foto (`tt.py mini`, uitgeknipt, groot,
+op de plek van de vinger), op "waar je nu bent" zijn nieuwe foto ernaast. Wijzen boven klap gekozen: frame 1 is al een klap.
+FYP-veilig: "je gewicht" weggelaten; foto's zonder getallen, liefst gekleed/zelfde pose; geen weegschaal.
 Poort: zijn woorden als consulent ✓ · consulent ✓ (vooruitgang naast de weegschaal) · oplossing in 1 zin ✓ · klinkt als Wes ✓.
 Covers: "Geen vooruitgang?" / "Dit zeg ik tegen cliënten" / "Kijk eens terug"
