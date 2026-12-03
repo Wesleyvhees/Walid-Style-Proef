@@ -3,6 +3,7 @@
 Elke keer dat Wes feedback geeft, komt hier een regel bij (nieuwste bovenaan). Lees dit vóór elke bewerking.
 Formaat: datum · video · wat Wes zei → wat de regel nu is.
 
+- 2026-12-03 · dag 22 · "in plaats van mijn telefoonscherm laten zien: een klap of met mijn vinger omhoog wijzen, en dan komt mijn oude foto en daarna mijn nieuwe foto tevoorschijn" → bewijs-moment = wijzen + eigen foto's als `tt.py mini` op het woord (oud op 'oude foto's', nu op 'waar je nu bent', zelfde plek naast het hoofd, labels toen/nu); andere personen op de foto wegpoetsen. Foto's van Wes nooit in git; vraag ze per video (scratchpad wordt per sessie gewist).
 - 2026-12-02 · Slimmer 27 v2 · "start de video met het hoogtepunt, daarna de uitleg; dit heb je goed gemaakt, complimenten" → bij elke video het sterkste moment naar 0 s (`tt.py hookfirst`), hooktekst erop afgestemd; in scripts het hoogtepunt als eerste zin.
 - 2026-12-02 · Slimmer 27 · "verbeter" → 1% #4: bij eet-video's het eten vanaf frame 1 in de hand voor de lens en de kern in de eerste zin; anders koude opening overwegen.
 - 2026-12-01 · dag 21 · "de eerste 3 seconden de tekst waar de video over gaat in beeld laten staan" → hook min 3 s (liefst 3,5–4 s), niets eroverheen; QA meldt het. Dag 21 had dit al (0–3,7 s).

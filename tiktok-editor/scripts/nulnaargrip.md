@@ -294,7 +294,7 @@ Hook in beeld (enige tekst in seconde 0–1): "Al ga je maar [2 minuten]". Grote
 Poort: eigen ervaring ✓ (letterlijk 2026-12-01) · consulent ✓ (drempel verlagen, gewoontes) · oplossing in 1 zin ✓ · klinkt als Wes ✓.
 Covers: "Al ga je maar 2 minuten" / "Geen zin? Doe dit" / "Zo begin ik zonder zin"
 
-## Dag 22 · Geen vooruitgang · klaar (2026-12-01, aangepast 2026-12-03: wijzen + eigen oude/nieuwe foto)
+## Dag 22 · Geen vooruitgang · opgenomen (bewerkt 2026-12-03, 12,3 s, oude/nieuwe foto als uitsnede op het woord) (2026-12-01, aangepast 2026-12-03: wijzen + eigen oude/nieuwe foto)
 Trefwoord: geen resultaat
 ```
 ▶ ACTIE (0 s): telefoon hard
