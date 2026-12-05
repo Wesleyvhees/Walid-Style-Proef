@@ -31,3 +31,6 @@
 - **Ochtend zonder zin (2026-12-01):** "Op een ochtend dat ik echt geen zin heb, sta ik gewoon op. Ga ik gewoon beginnen met mijn vaste structuur. En zeg ik tegen mezelf: al ga je maar 2 minuten. Zo maak je het voor je hersenen kleiner. En zo maak je de stap voor jezelf heel klein, waardoor je door je structuur en consistentie het gewoon gaat doen."
 
 - **Oplossing avond op de bank (2026-12-01):** "Even de situatie veranderen, bijvoorbeeld rondje lopen of douche of een timer zetten."
+
+- **Ochtendwandeling (2026-12-05, tijdens het lopen):** "Ik loop op dit moment omdat dit vaste structuur is. Elke ochtend start ik met een wandeling. Ook in het weekend, ook als het regent, maakt me niet uit." Vroeger lag hij op dit moment nog te slapen (niet als slaap-afkeuren gebruiken).
+- **Geen tijd / geen zin (2026-12-05):** "Als je geen tijd hebt, dan moet je eens even kijken naar hoe lang je Netflix aan het kijken bent. Of hoeveel schermtijd je op je telefoon hebt staan. En als je geen zin hebt, dan moet je gewoon lekker blijven doen wat je wil doen. En dan accepteren dat het is zoals het is."

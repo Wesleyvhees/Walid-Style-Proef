@@ -319,3 +319,35 @@ op de plek van de vinger), op "waar je nu bent" zijn nieuwe foto ernaast. Wijzen
 FYP-veilig: "je gewicht" weggelaten; foto's zonder getallen, liefst gekleed/zelfde pose; geen weegschaal.
 Poort: zijn woorden als consulent ✓ · consulent ✓ (vooruitgang naast de weegschaal) · oplossing in 1 zin ✓ · klinkt als Wes ✓.
 Covers: "Geen vooruitgang?" / "Dit zeg ik tegen cliënten" / "Kijk eens terug"
+
+## Dag 23 · Geen tijd om te bewegen · klaar (2026-12-05, ochtend, lopend gefilmd, Wes' eigen woorden)
+Trefwoord: geen tijd om te bewegen
+```
+▶ ACTIE (0 s): wijs met je
+vrije hand hard naar de lens
+Geen tijd om te bewegen?
+Kijk eens hoe lang
+jij Netflix kijkt.
+Of naar je schermtijd.
+▶ ACTIE: wijs naar de weg
+voor je
+Ik loop elke ochtend.
+Ook in het weekend.
+Ook als het regent.
+Dat is mijn structuur.
+▶ ACTIE: stop met lopen,
+kijk recht in de lens
+Geen zin?
+Blijf dan lekker doen
+wat je doet.
+En accepteer dat het blijft
+zoals het is.
+Dus zeg niet meer:
+```
+±45 woorden, ±13 s. Loop: "…Dus zeg niet meer: geen tijd om te bewegen?" (andere loop-vorm dan dag 21/22 "Dus denk jij").
+Hook in beeld: "Geen tijd om te [bewegen]?". Grote woorden (max 2): SCHERMTIJD · ZOALS HET IS.
+Grijpmomenten: 0 s wijzen · ±4 s wijzen naar de weg · ±8 s stilstaan + "Geen zin?".
+Hoogtepunt eerst: de Netflix/schermtijd-klap staat in zin 2.
+Poort: eigen woorden ✓ (2026-12-05) · consulent ✓ (bewegen, structuur; slaap niet afgekeurd) · oplossing in 1 zin ✓ (tijd zit in je schermtijd) · klinkt als Wes ✓.
+FYP-veilig: geen gewicht/afvallen.
+Covers: "Geen tijd om te bewegen?" / "Check eerst je schermtijd" / "Ook als het regent"
