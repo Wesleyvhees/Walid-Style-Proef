@@ -320,7 +320,7 @@ FYP-veilig: "je gewicht" weggelaten; foto's zonder getallen, liefst gekleed/zelf
 Poort: zijn woorden als consulent ✓ · consulent ✓ (vooruitgang naast de weegschaal) · oplossing in 1 zin ✓ · klinkt als Wes ✓.
 Covers: "Geen vooruitgang?" / "Dit zeg ik tegen cliënten" / "Kijk eens terug"
 
-## Dag 23 · Geen tijd om te bewegen · klaar (2026-12-05, ochtend, lopend gefilmd, Wes' eigen woorden)
+## Dag 23 · Geen tijd om te bewegen · opgenomen (bewerkt 2026-12-05, 15,7 s, lopend, facelock) (2026-12-05, ochtend, lopend gefilmd, Wes' eigen woorden)
 Trefwoord: geen tijd om te bewegen
 ```
 ▶ ACTIE (0 s): wijs met je
