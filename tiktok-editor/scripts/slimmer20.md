@@ -264,7 +264,7 @@ Pieken: herkenning (0 s) → Getal 30–40 g (±3 s) → Contrast 'wij halen 20'
 Montage: staafgrafiek 20 g vs 30–40 g; opstapelende labels Bonen / Volkoren / Groente.
 
 
-## Dag 28 · Na het eten op de bank · klaar (2026-12-01, probleem oplossen, avond)
+## Volgende (dag 29) · Na het eten op de bank · klaar (2026-12-01, probleem oplossen, avond)
 Trefwoord: snaaien 's avonds
 ```
 ▶ ACTIE (0 s, vóór je praat):
@@ -302,3 +302,7 @@ Kijk, in de middag bami,
 Dat kan gewoon.
 ```
 Hook in beeld: "Dit eet ik [elke ochtend]" (topper-vorm). Mislukte start ("eet smaak mom") eruit.
+
+## Dag 28 · Dit eet ik regelmatig (bami) · opgenomen (bewerkt 2026-12-06, 8,0 s, eigen tekst van Wes, 5 clips VID_20261206_*, take 2 gebruikt)
+Gesproken (na hookfirst): "Dit eet ik regelmatig. Het moment waarop jij beseft dat een gezond voedingspatroon niet saai hoeft te zijn. Heerlijke bami."
+Montage: hookfirst (bami in de hand vanaf frame 1), "Ook" eruit, search "gezond eten saai", kinetic NIET SAAI. Hooks met "35 kilo afgevallen" (clip 3–5) niet gebruikt: FYP-veilig.
