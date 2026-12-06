@@ -305,4 +305,4 @@ Hook in beeld: "Dit eet ik [elke ochtend]" (topper-vorm). Mislukte start ("eet s
 
 ## Dag 28 · Dit eet ik regelmatig (bami) · opgenomen (bewerkt 2026-12-06, 8,0 s, eigen tekst van Wes, 5 clips VID_20261206_*, take 2 gebruikt)
 Gesproken (na hookfirst): "Dit eet ik regelmatig. Het moment waarop jij beseft dat een gezond voedingspatroon niet saai hoeft te zijn. Heerlijke bami."
-Montage: hookfirst (bami in de hand vanaf frame 1), "Ook" eruit, search "gezond eten saai", kinetic NIET SAAI. Hooks met "35 kilo afgevallen" (clip 3–5) niet gebruikt: FYP-veilig.
+Montage: hookfirst (bami in de hand vanaf frame 1), "Ook" eruit, search "gezond eten saai", kinetic NIET SAAI. Hooks met kilo's niet in de hoofdversie (FYP). Op verzoek ook een 33 kilo-versie: clip 5 "Ruim 33 kilo afgevallen" ervoor, ondertitels 0–2 s uit, getal niet in beeld (10,1 s).

@@ -89,3 +89,5 @@ de knoppen. Effecten blijven daarbinnen; ondertitels staan standaard op y=1290.
 
 `tt.py assets` schrijft de herkomst van elke foto naar `credits.json`. Alleen CC0 en
 publiek domein worden gebruikt, dus naamsvermelding is niet verplicht.
+
+- **Ondertitels tijdelijk uit** (2026-12-06): `"captions": {"hide": [{"start": 0, "end": 2.05}]}` in storyboard.json, bv. om een gesproken getal niet in beeld te tonen (FYP-veilig).
