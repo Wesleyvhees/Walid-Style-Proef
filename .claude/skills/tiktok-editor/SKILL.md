@@ -100,6 +100,19 @@ Per video 5–7 van deze momenten, nooit twee tegelijk. Referentie: Slimmer dag 
 - **Max 2 grote woorden per video** (1% #1): `pop` impact/big, `kinetic` en tekst-`flyin` tellen mee; QA meldt het als het er
   meer zijn. De rest van het tempo komt uit Wes' acties, snelle knippen en bewijs; boem-geluid alleen bij die 2.
 
+## Interview eerst (Wes 2026-12-07: "ik wil dat je me voortaan interviewt voordat je een filmpje ontwerpt") — gaat vóór alle scriptregels
+Nooit meer een script of filmplan zonder interview. Vaste werkwijze (bewezen bij Van nul naar grip dag 23: vaak opgeslagen, gedeeld, geliket):
+1. **Interview: 3 korte vragen** over zijn eigen ervaring, passend bij het moment van de dag (contentplan) en waar hij nu is (lopen, auto, keuken):
+   - Wat doe jij hier/nu en waarom? (zijn gewoonte = ik-bewijs)
+   - Hoe was dat vroeger / wat ging toen mis? (contrast, zonder slaap of rust af te keuren)
+   - Wat zeg je tegen iemand die het excuus "…" heeft? (zijn harde, eerlijke oplossing)
+   Spraak mag; geen nieuwe vragen verzinnen als de antwoorden al genoeg zijn. Antwoorden letterlijk in `kennis/wes-ervaringen.md`.
+2. **Formule die werkt (dag 23)**: hook = herkenbaar excuus van de kijker als vraag (max 5 woorden) → meteen een confronterende maar
+   haalbare klap in zijn woorden → ik-bewijs (zijn gewoonte, "ook als het regent") → harde, eerlijke keuze als afsluiter
+   ("accepteer hoe het is") → loop. ±12–15 s, één actie per 2–3 s (wijzen, stilstaan, voorwerp), 2 grote woorden + kleine labels.
+3. Script meteen terugsturen (telefoonbreed), daarna de normale poort (consulent? FYP-veilig? klinkt als Wes?).
+Bij eigen opnames zonder script (zoals de bami-video): vóór het bewerken 1–2 vragen stellen als de boodschap of het bewijs onduidelijk is.
+
 ## Script-upgrade (Wes 2026-12-01: "onze scripts hebben een upgrade nodig… of moet ik het weer zelf verzinnen?") — gaat vóór oudere scriptregels
 
 Oorzaak: ik begon bij de formule (hook, actie, loop) en plakte er een ervaring van Wes in; toen zijn ervaringen op waren, werd het

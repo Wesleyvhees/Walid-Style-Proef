@@ -10,6 +10,9 @@
   en loggen in `tiktok-editor/kennis/verbeterlog.md`.
 - **Dagmix** (Wes, 2026-12-01): ochtend motivatie (Van nul naar grip), tussendoor een grapje (Never tell…), dagelijkse problemen
   oplossen (afvallen/aankomen/voeding) en tips & tricks. Zie `tiktok-editor/kennis/contentplan.md`.
+- **Eerst interviewen, dan pas een filmpje ontwerpen** (Wes 2026-12-07): vóór elk script altijd een kort interview over zijn eigen
+  ervaring (3 vragen, spraak mag), antwoorden letterlijk in `kennis/wes-ervaringen.md`, pas dan het script. Vasthouden wat werkt:
+  de formule van Van nul naar grip dag 23 (vaak opgeslagen, gedeeld en geliket), zie SKILL.md "Interview eerst".
 - Antwoord in het Nederlands, kort en duidelijk.
 - Video's bewerken: skill `tiktok-editor` (en `multicam-editor` voor meerdere hoeken); lees eerst
   `tiktok-editor/kennis/lessen.md`.
