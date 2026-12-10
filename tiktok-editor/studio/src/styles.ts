@@ -11,10 +11,11 @@ export const PRESETS: Record<string, StylePreset> = {
     accent: "#FFFFFF",
     card: "#FFFFFF",
     cardInk: "#111111",
-    // harde look (Wes, dag 11): bijna zwart-wit, veel contrast, donkere rand, filmkorrel
-    filter: "grayscale(0.85) contrast(1.22) brightness(0.98)",
-    vignette: 0.55,
-    grain: 0.06,
+    // kleur (Wes 2026-12-10: "voortaan in kleur, ziet er leuker uit"), wel hard: extra contrast, donkere rand, lichte korrel.
+    // Oude zwart-wit look (dag 11-24): "grayscale(0.85) contrast(1.22) brightness(0.98)", vignette 0.55, grain 0.06
+    filter: "saturate(1.05) contrast(1.14) brightness(0.98)",
+    vignette: 0.45,
+    grain: 0.04,
     captionFont: "sans",
     captionSize: 78,
     captionUpper: false,
