@@ -13,6 +13,8 @@
 - **Eerst interviewen, dan pas een filmpje ontwerpen** (Wes 2026-12-07): vóór elk script altijd een kort interview over zijn eigen
   ervaring (3 vragen, spraak mag), antwoorden letterlijk in `kennis/wes-ervaringen.md`, pas dan het script. Vasthouden wat werkt:
   de formule van Van nul naar grip dag 23 (vaak opgeslagen, gedeeld en geliket), zie SKILL.md "Interview eerst".
+  Rolverdeling (Wes 2026-12-10): "jij komt met de ideeën, ik kom met de input van hoe het bij mij is gegaan" — Claude bedenkt
+  het onderwerp en de vragen, Wes vertelt wat hij echt meemaakte; video's alleen uit zijn eigen ervaring.
 - Antwoord in het Nederlands, kort en duidelijk.
 - Video's bewerken: skill `tiktok-editor` (en `multicam-editor` voor meerdere hoeken); lees eerst
   `tiktok-editor/kennis/lessen.md`.
