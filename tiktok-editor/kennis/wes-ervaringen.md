@@ -44,3 +44,4 @@
 - **Alles geprobeerd:** "De kleinste stap: cola veranderen in cola zero of water. Tot shakes, crashdiëten, weinig eten, vasten, keto, alleen salades. Op de harde manier geleerd wat werkt. Er zijn meerdere wegen naar Rome. Ik had het misschien op een andere manier moeten doen." Training en uitvoering zelf geleerd met video's.
 - **Crisis is kans:** "Zoals ze altijd zeggen: crisis is kans. En als er een kans is, moet je hem aangrijpen."
 - **Als begeleider:** bij mensen die te weinig eten het eten iets ophogen → meer energie, betere stemming; iemand ruim 10 cm buikomvang kwijt. "Kleine stapjes die ik begeleid maken hun grote stappen vooruit." (Cliënten nooit herkenbaar; geen ziektes van cliënten in video's.)
+- **Twee dagen geen video (2026-12-10):** "Ik ben ook alweer twee dagen uit de roulatie. Ik moet mijn video's gewoon netjes een keer per dag doen. Soms denk ik: die informatie is nutteloos, want ik krijg weinig views. Maar ik moet het gewoon doorpakken."

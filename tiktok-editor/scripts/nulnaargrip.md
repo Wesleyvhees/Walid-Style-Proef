@@ -351,3 +351,32 @@ Hoogtepunt eerst: de Netflix/schermtijd-klap staat in zin 2.
 Poort: eigen woorden ✓ (2026-12-05) · consulent ✓ (bewegen, structuur; slaap niet afgekeurd) · oplossing in 1 zin ✓ (tijd zit in je schermtijd) · klinkt als Wes ✓.
 FYP-veilig: geen gewicht/afvallen.
 Covers: "Geen tijd om te bewegen?" / "Check eerst je schermtijd" / "Ook als het regent"
+
+## Dag 24 · Twee dagen overgeslagen · klaar (2026-12-10, interview 2026-12-10, dag 23-formule)
+Trefwoord: gewoonte volhouden
+```
+▶ ACTIE (0 s): steek hard
+twee vingers op naar de lens
+Twee dagen overgeslagen?
+Een dag missen kan.
+Mis je een tweede dag,
+dan bouw je een nieuwe
+gewoonte op:
+▶ ACTIE: klap in je handen
+skippen.
+Ik ken het.
+Ik heb vaak zat opgegeven.
+Wekenlang weg geweest.
+Deze week?
+Twee dagen geen video.
+▶ ACTIE: wijs naar de lens
+Dus vandaag pak ik het op.
+Vandaag. Niet maandag.
+En jij?
+```
+±45 woorden, ±14 s. Loop: "…En jij? Twee dagen overgeslagen?" (vraag-loop, anders dan dag 22/23).
+Hook in beeld: "Twee dagen [overgeslagen]?". Grote woorden (max 2): SKIPPEN · VANDAAG.
+Grijpmomenten: 0 s twee vingers · ±4 s klap op "skippen" · ±10 s wijzen + "Vandaag. Niet maandag."
+Formule dag 23: excuus als hook → klap (tweede dag = nieuwe gewoonte) → ik-bewijs (vaak opgegeven, nu 2 dagen geen video) → harde keuze (vandaag, niet maandag) → loop.
+Poort: eigen woorden ✓ (interview + 2026-12-10) · consulent ✓ (gewoontes, geen straf) · oplossing in 1 zin ✓ (pak het vandaag op) · klinkt als Wes ✓. FYP-veilig ✓.
+Covers: "Twee dagen overgeslagen?" / "Mis nooit twee dagen" / "Vandaag, niet maandag"
