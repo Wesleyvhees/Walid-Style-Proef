@@ -45,3 +45,5 @@
 - **Crisis is kans:** "Zoals ze altijd zeggen: crisis is kans. En als er een kans is, moet je hem aangrijpen."
 - **Als begeleider:** bij mensen die te weinig eten het eten iets ophogen → meer energie, betere stemming; iemand ruim 10 cm buikomvang kwijt. "Kleine stapjes die ik begeleid maken hun grote stappen vooruit." (Cliënten nooit herkenbaar; geen ziektes van cliënten in video's.)
 - **Twee dagen geen video (2026-12-10):** "Ik ben ook alweer twee dagen uit de roulatie. Ik moet mijn video's gewoon netjes een keer per dag doen. Soms denk ik: die informatie is nutteloos, want ik krijg weinig views. Maar ik moet het gewoon doorpakken."
+- **Vroeger 's avonds op de bank (2026-12-10):** "Wat ik vroeger op de bank pakte 's avonds, dat maakte eigenlijk niet uit. Suikerpinda's, chocoladepinda's, koekjes, snoepjes. Zoveel mogelijk en zo zoet mogelijk. Dat ik maar een voldaan gevoel had."
+- **Eerste keer anders (2026-12-10):** "Dat was echt nadat ik bezig ging met sporten, heb ik ook echt alles aangepakt. Kleine stappen: van cola naar cola zero, naar water, naar stukjes lopen, hardlopen. Toen besefte ik echt dat het klaar was."

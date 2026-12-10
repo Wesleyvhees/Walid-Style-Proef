@@ -264,7 +264,7 @@ Pieken: herkenning (0 s) → Getal 30–40 g (±3 s) → Contrast 'wij halen 20'
 Montage: staafgrafiek 20 g vs 30–40 g; opstapelende labels Bonen / Volkoren / Groente.
 
 
-## Volgende (dag 29) · Na het eten op de bank · klaar (2026-12-01, probleem oplossen, avond)
+## Vervangen door dag 29 hieronder · Na het eten op de bank (2026-12-01, probleem oplossen, avond)
 Trefwoord: snaaien 's avonds
 ```
 ▶ ACTIE (0 s, vóór je praat):
@@ -306,3 +306,29 @@ Hook in beeld: "Dit eet ik [elke ochtend]" (topper-vorm). Mislukte start ("eet s
 ## Dag 28 · Dit eet ik regelmatig (bami) · opgenomen (bewerkt 2026-12-06, 8,0 s, eigen tekst van Wes, 5 clips VID_20261206_*, take 2 gebruikt)
 Gesproken (na hookfirst): "Dit eet ik regelmatig. Het moment waarop jij beseft dat een gezond voedingspatroon niet saai hoeft te zijn. Heerlijke bami."
 Montage: hookfirst (bami in de hand vanaf frame 1), "Ook" eruit, search "gezond eten saai", kinetic NIET SAAI. Hooks met kilo's niet in de hoofdversie (FYP). Op verzoek ook een 33 kilo-versie: clip 5 "Ruim 33 kilo afgevallen" ervoor, ondertitels 0–2 s uit, getal niet in beeld (10,1 s).
+
+## Dag 29 · Trek na het eten · klaar (2026-12-10, avond 20:00, interview 2026-12-10 + 2026-12-01, dag 23-formule)
+Trefwoord: trek na het eten
+```
+▶ ACTIE (0 s): sla een kastje
+of snoeppot hard dicht
+Trek na het eten?
+Ik pakte vroeger alles.
+Chocoladepinda's.
+Koekjes. Snoepjes.
+Zo zoet mogelijk.
+▶ ACTIE: sta op van de bank
+Nu verander ik de situatie.
+Rondje lopen.
+Douchen.
+Of een timer zetten.
+Kleine stappen.
+Net als van cola
+naar cola zero.
+Dus heb jij ook
+```
+±40 woorden, ±13 s. Loop: "…Dus heb jij ook trek na het eten?"
+Hook in beeld: "[Trek] na het eten?". Grote woorden (max 2): ZO ZOET MOGELIJK · SITUATIE.
+Grijpmomenten: 0 s klap kastje · ±5 s opstaan · ±8 s opsomming (snel, elke ±0,7 s een woord in beeld als label).
+Poort: eigen woorden ✓ (2026-12-01 + 2026-12-10) · consulent ✓ (situatie veranderen, geen verbod) · oplossing in 1 zin ✓ · klinkt als Wes ✓. FYP-veilig ✓.
+Covers: "Trek na het eten?" / "Dit doe ik in plaats van snoepen" / "Zo stop ik met snoepen op de bank"
