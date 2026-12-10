@@ -352,7 +352,7 @@ Poort: eigen woorden ✓ (2026-12-05) · consulent ✓ (bewegen, structuur; slaa
 FYP-veilig: geen gewicht/afvallen.
 Covers: "Geen tijd om te bewegen?" / "Check eerst je schermtijd" / "Ook als het regent"
 
-## Dag 24 · Twee dagen overgeslagen · klaar (2026-12-10, interview 2026-12-10, dag 23-formule)
+## Dag 24 · Twee dagen overgeslagen · opgenomen & bewerkt (2026-12-10, in kleur; "skippen" niet gezegd → groot woord NIEUWE GEWOONTE, interview 2026-12-10, dag 23-formule)
 Trefwoord: gewoonte volhouden
 ```
 ▶ ACTIE (0 s): steek hard
