@@ -59,6 +59,7 @@ Per video 5–7 van deze momenten, nooit twee tegelijk. Referentie: Slimmer dag 
 - **Cover (D1):** `tt.py cover <project> --title "<hook kort>" --sub "<serie> · dag X" (altijd de VOLLEDIGE serietitel, bv. "Slimmer eten, drinken en trainen 2.0 · dag 26"; Wes 2026-11-18) --font <Inter-Variable.ttf | BarlowCondensed-BlackItalic.ttf> [--zwartwit]`
   (Barlow voor Van nul naar grip, in kleur sinds 2026-12-10; `--zwartwit` alleen op verzoek) en stuur `cover.jpg` mee: Wes kiest hem bij het posten als omslag.
 - **Hashtags (G2):** altijd door `tt.py hashtags …` (kleine letters, geen accenten: #calorieenindrinken).
+- **SEO-pakket = kopieerformaat (Wes 2026-12-10, vast):** Beschrijving (1 codeblok) · Trefwoorden (elk een codeblok + alles in één) · Verborgen woorden (±10, elk een codeblok + alles in één) · Hashtags (1 codeblok, 3 tags) · post-checklist op één regel. Nooit als lopende tekst.
 - **Post-checklist (D3/B4)** onder elk SEO-pakket: HD-upload aan · TikTok-ondertitels uit (anders dubbel) · cover.jpg als omslag ·
   trending TikTok-geluid toevoegen op 1–5% (geen muziek in de video zelf) · locatie = de stad waar Wes is (nooit een exacte plek; Wes 2026-12-01) · bij Creator Search Insights: #CreatorSearchInsights laten staan en een NEDERLANDSE zoekterm kiezen · zelf de eerste reactie plaatsen en vastpinnen ·
   na 2 dagen screenshot van de kijkgrafiek sturen.
