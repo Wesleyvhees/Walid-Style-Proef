@@ -47,3 +47,8 @@ FYP-veilig formuleren: geen kilo's/"afvallen" in hook/cover/hashtags.
 18. Hoe hou ik het vol tijdens de feestdagen?
 19. Hoe begin ik als ik helemaal niks doe (van de bank af)?
 20. Hoe weet ik of ik echt honger heb of gewoon trek?
+
+## 15 zoektermen (schatting, nog niet gemeten; echte cijfers via TikTok Creator Search Insights)
+Seizoen nu (dec/jan): gezond door de feestdagen · goede voornemens volhouden · opnieuw beginnen januari · eiwitrijk ontbijt
+Altijd: gezonde snacks · snel gezond avondeten · eiwitrijke recepten · minder suiker eten · motivatie om te sporten ·
+wandelen voor beginners · stappen per dag · cola zero gezond · trek in zoet 's avonds · gezond eten met weinig geld · mealprep voor de week
