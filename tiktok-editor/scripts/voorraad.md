@@ -349,3 +349,222 @@ Grote woorden: KLAAR MET MEZELF · VANDAAG. Posten: deze of volgende week (zoekt
 1. Merk je het aan je eten als je slecht geslapen hebt?
 2. Hoe lang slaap je nu, en wat doe je om op tijd te slapen?
 3. Wat at je vroeger na een korte nacht?
+
+---------------------------------------------------------------------
+## K · Kerstreeks "Grip op kerst" (Wes 2026-12-11: elke dag tot kerst een video)
+---------------------------------------------------------------------
+Elke dag 1 video, 12 t/m 25 dec. Werkwijze: script voorstellen → 3 vragen → aanpassen met jouw woorden.
+`[WES: …]` = plek voor jouw eigen ervaring (komt uit het interview). Toon: geen verboden eten, wel keuzes
+(consulent: "niks mag niet, je kiest"). FYP-veilig: geen kilo's/afvallen in beeld. Sub in beeld: "Grip op kerst · nog X dagen".
+Trefwoorden: gezond door de feestdagen · kerst eten · kerstdiner gezond · feestdagen volhouden.
+
+### K1 · 12 dec · nog 13 dagen · Kerst begint nu al
+```
+▶ ACTIE (0 s): wijs naar een
+kerstboom/lichtjes achter je
+Kerst is pas over 13 dagen?
+Nee. Kerst begint nu.
+Kerstkransjes. Borrels.
+Chocolade op het werk.
+[WES: wat at je vroeger in december]
+▶ ACTIE: tel op je vingers
+Twee kerstdagen zijn het
+probleem niet.
+De 13 dagen ervoor wel.
+Kerst begint nu.
+```
+Vragen: 1. Hoe zag december er vroeger bij jou uit? 2. Wanneer begon het "snoepen" toen? 3. Wat is dit jaar anders?
+
+### K2 · 13 dec · nog 12 dagen · Mijn kerstplan in 3 regels
+```
+▶ ACTIE (0 s): steek 3 vingers op
+Mijn kerstplan.
+Drie regels.
+Eén: [WES]
+Twee: [WES]
+Drie: [WES]
+▶ ACTIE: wijs naar de lens
+Geen dieet. Een plan.
+Wat is die van jou?
+```
+Vragen: 1. Wat zijn jouw 3 vaste regels voor kerst? 2. Welke regel is het moeilijkst? 3. Waarom werkt een plan beter dan "ik let wel op"?
+
+### K3 · 14 dec · nog 11 dagen · Kerstborrel op het werk
+```
+▶ ACTIE (0 s): hef een glas
+(water) naar de lens
+Kerstborrel?
+Je hoeft niet nee te zeggen.
+Je kiest wat je pakt.
+[WES: wat pak jij op een borrel]
+▶ ACTIE: zet het glas neer
+Eén ding kiezen.
+Niet alles.
+Kerstborrel?
+```
+Vragen: 1. Ga je naar een kerstborrel dit jaar? 2. Wat pakte je vroeger op een borrel? 3. Wat pak je nu?
+
+### K4 · 15 dec · nog 10 dagen · Wat ik WEL eet met kerst
+```
+▶ ACTIE (0 s): houd een bord op
+Wat mag ik wel eten
+met kerst?
+Alles.
+Maar dit kies ik eerst:
+[WES: eiwit/groente op je bord]
+▶ ACTIE: wijs naar het bord
+Eerst vullen met dit.
+Dan pas de rest.
+Wat mag ik wel eten?
+```
+Vragen: 1. Wat staat er bij jou op kerst op tafel? 2. Wat schep je als eerste op? 3. Wat is je favoriete kerstgerecht?
+
+### K5 · 16 dec · nog 9 dagen · Wat ik laat staan
+```
+▶ ACTIE (0 s): schuif iets
+weg van je af
+Wat kan ik niet eten
+met kerst?
+Eerlijk? Alles kan.
+Maar dit laat ik staan:
+[WES]
+Niet omdat het niet mag.
+Omdat ik het niet mis.
+▶ ACTIE: wijs naar je hoofd
+Kies wat je echt lekker vindt.
+Wat kan ik niet eten?
+```
+Vragen: 1. Wat laat jij staan met kerst, en waarom? 2. Wat at je vroeger "omdat het er stond"? 3. Wat neem je wél, bewust?
+
+### K6 · 17 dec · nog 8 dagen · Kerstboodschappen
+```
+▶ ACTIE (0 s): houd een
+boodschappentas/lijstje op
+Kerstboodschappen?
+Wat in huis ligt, eet je op.
+[WES: kelderkast / wat je niet meer koopt]
+▶ ACTIE: streep iets door op je lijst
+Koop voor de dag.
+Niet voor de hele maand.
+Kerstboodschappen?
+```
+Vragen: 1. Wat kocht je vroeger in december extra in? 2. Wat koop je nu niet meer? 3. Wat ligt er in je kelderkast?
+
+### K7 · 18 dec · nog 7 dagen · Bewegen in de kerstweek
+```
+▶ ACTIE (0 s): loop het beeld in
+Kerstvakantie = stilzitten?
+Niet bij mij.
+Elke ochtend mijn wandeling.
+Ook met kerst.
+[WES: wat doe je de kerstdagen qua sport]
+▶ ACTIE: wijs naar buiten
+Een rondje na het diner.
+Samen. Gezellig.
+Kerst = stilzitten?
+```
+Vragen: 1. Loop je ook op eerste kerstdag? 2. Sport je in de kerstweek? 3. Doe je een rondje na het diner, met wie?
+
+### K8 · 19 dec · nog 6 dagen · "Neem nou nog een stukje"
+```
+▶ ACTIE (0 s): schud nee,
+hand omhoog
+"Neem nou nog een stukje."
+Wat zeg jij dan?
+Ik zeg: [WES]
+▶ ACTIE: glimlach naar de lens
+Vriendelijk. Kort.
+Je hoeft niks uit te leggen.
+"Neem nou nog een stukje."
+```
+Vragen: 1. Wie zegt dat bij jou altijd? (geen namen in beeld) 2. Wat zeg jij terug? 3. Hoe reageren ze?
+
+### K9 · 20 dec · nog 5 dagen · Niet hongerig naar het diner
+```
+▶ ACTIE (0 s): wrijf over je buik
+Overdag niks eten
+voor het kerstdiner?
+Grootste fout.
+Dan eet je straks voor twee.
+[WES: wat eet jij op kerstochtend]
+▶ ACTIE: wijs naar de lens
+Gewoon ontbijten.
+Gewoon lunchen.
+Overdag niks eten?
+```
+Vragen: 1. Sloeg je vroeger maaltijden over voor een feest? 2. Wat eet je op kerstochtend? 3. Wat gebeurde er als je hongerig aankwam?
+
+### K10 · 21 dec · nog 4 dagen · Drinken met kerst
+```
+▶ ACTIE (0 s): houd twee glazen op
+Met kerst drink je
+je calorieën.
+Frisdrank. Wijn. Advocaat.
+Ik ging van cola naar cola zero.
+Naar water.
+[WES: wat drink jij met kerst]
+▶ ACTIE: zet één glas weg
+Eén glas water
+tussen elk drankje.
+Met kerst drink je…
+```
+Vragen: 1. Wat drink je met kerst? 2. Drink je alcohol (mag ook nee)? 3. Wat dronk je vroeger op feestjes?
+
+### K11 · 22 dec · nog 3 dagen · Mijn kerstbord
+```
+▶ ACTIE (0 s): bouw je bord op
+in beeld (of foto)
+Zo vul ik mijn kerstbord.
+Half groente.
+Kwart vlees of vis.
+Kwart [WES].
+▶ ACTIE: zet er een toetje naast
+En ja, ook een toetje.
+Maar één.
+Zo vul ik mijn kerstbord.
+```
+Vragen: 1. Wat eten jullie dit jaar met kerst? 2. Hoe schep jij op? 3. Neem je een toetje?
+
+### K12 · 23 dec · nog 2 dagen · Te veel gegeten? Dit doe ik de dag erna
+```
+▶ ACTIE (0 s): rek je uit
+alsof je net wakker bent
+Te veel gegeten met kerst?
+Geen straf.
+Geen extra uur sporten.
+Ik doe gewoon mijn
+vaste structuur.
+[WES: je ochtend na een feest]
+▶ ACTIE: wijs naar de lens
+Eén avond is geen maand.
+Te veel gegeten?
+```
+Vragen: 1. Wat deed je vroeger de dag na een feest (straffen/opgeven)? 2. Wat doe je nu de ochtend erna? 3. Hoe voel je je dan?
+
+### K13 · 24 dec · morgen kerst · Ik ben er niet bang voor
+```
+▶ ACTIE (0 s): zet je
+kerstmuts op / lichtjes
+Morgen kerst.
+Vroeger was ik er bang voor.
+[WES: hoe voelde december vroeger]
+Nu?
+▶ ACTIE: grijns naar de lens
+Ik heb een plan.
+Ik geniet.
+En overmorgen ga ik door.
+Morgen kerst.
+```
+Vragen: 1. Was je vroeger bang voor de feestdagen (eten, foto's)? 2. Hoe voel je je nu? 3. Waar kijk je het meest naar uit?
+
+### K14 · 25 dec · eerste kerstdag · Fijne kerst (kort, 8–10 s)
+```
+▶ ACTIE (0 s): proost met water
+Fijne kerst.
+Geniet vandaag.
+Echt.
+Morgen gewoon weer
+je structuur.
+Fijne kerst.
+```
+Vragen: 1. Waar ben je met kerst (alleen de stad, geen adres)? 2. Wil je je vriendin in beeld (ja/nee)? 3. Iets wat je je volgers wilt zeggen?
