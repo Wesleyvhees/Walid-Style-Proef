@@ -18,6 +18,8 @@
   Volgorde sinds 2026-12-11 (Wes: "elke keer als je een script voorstelt, interview je me daarna over mijn eigen ervaring,
   waardoor je het script goed kan aanpassen"): **script voorstellen → interview (3 vragen) → script aanpassen** → opnemen.
   Voorraad: `tiktok-editor/scripts/voorraad.md` (bron `kennis/vragenbank.md`).
+  **Pas uitschrijven als Wes erom vraagt** (2026-12-11: "we gaan niet alles nu in één keer uitschrijven"): na een script
+  niet zelf doorgaan met het volgende script of interview; wachten tot hij om een volgend onderwerp vraagt.
 - Antwoord in het Nederlands, kort en duidelijk.
 - Video's bewerken: skill `tiktok-editor` (en `multicam-editor` voor meerdere hoeken); lees eerst
   `tiktok-editor/kennis/lessen.md`.
