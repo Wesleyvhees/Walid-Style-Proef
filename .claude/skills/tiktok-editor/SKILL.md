@@ -102,6 +102,7 @@ Per video 5–7 van deze momenten, nooit twee tegelijk. Referentie: Slimmer dag 
   meer zijn. De rest van het tempo komt uit Wes' acties, snelle knippen en bewijs; boem-geluid alleen bij die 2.
 
 ## Interview eerst (Wes 2026-12-07: "ik wil dat je me voortaan interviewt voordat je een filmpje ontwerpt") — gaat vóór alle scriptregels
+**Sinds 2026-12-11:** eerst een script VOORSTELLEN (uit `scripts/voorraad.md` of nieuw), dán 3 interviewvragen over zijn ervaring met precies dat onderwerp, dán het script aanpassen met zijn letterlijke woorden. Voorraadscripts zijn voorstellen, nooit definitief zonder interview.
 Nooit meer een script of filmplan zonder interview. Vaste werkwijze (bewezen bij Van nul naar grip dag 23: vaak opgeslagen, gedeeld, geliket):
 1. **Interview: 3 korte vragen** over zijn eigen ervaring, passend bij het moment van de dag (contentplan) en waar hij nu is (lopen, auto, keuken):
    - Wat doe jij hier/nu en waarom? (zijn gewoonte = ik-bewijs)

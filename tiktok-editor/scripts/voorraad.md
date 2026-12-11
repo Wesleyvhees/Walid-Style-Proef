@@ -1,0 +1,351 @@
+# Scriptvoorraad (Wes 2026-12-11: "bij elk probleem of zoekopdracht een aantal videoscripts, zodat we vooruit kunnen")
+
+Bron: `kennis/vragenbank.md`. Alle scripts volgens de dag 23-formule: herkenbaar excuus/vraag als hook → klap → ik-bewijs →
+harde eerlijke afsluiter → loop. Ik-bewijs ALLEEN uit `kennis/wes-ervaringen.md` (niets verzonnen).
+- **A = klaar om op te nemen** (jouw verhaal is bekend). Even hardop lezen; klinkt iets niet als jij, zeg het in je eigen woorden.
+- **B = wacht op jouw input**: 3 interviewvragen; als je ze beantwoordt (spraak mag), schrijf ik het script.
+FYP-veilig: geen kilo's of "afvallen" in hook/beeld. Status bijwerken als iets wordt opgenomen.
+
+---------------------------------------------------------------------
+## A · klaar om op te nemen
+---------------------------------------------------------------------
+
+### A1 · Maandag beginnen, woensdag gestopt · ochtend (NNG)
+Trefwoord: motivatie volhouden
+```
+▶ ACTIE (0 s): tel op je vingers
+ma, di, wo
+Maandag vol gas.
+Woensdag alweer gestopt?
+Dat is geen zwakte.
+Je begon gewoon te groot.
+Ik deed eerst vijf dagen
+kickboksen. Soms zeven.
+Dat was echt te veel.
+▶ ACTIE: wijs naar de lens
+Motivatie gaat op.
+Structuur blijft.
+Begin kleiner. Hou het vol.
+Maandag vol gas?
+```
+Grote woorden: TE GROOT · STRUCTUUR. Loop: eindigt op de hook.
+Covers: "Woensdag alweer gestopt?" / "Je begon te groot"
+
+### A2 · Alles of niets · ochtend (NNG)
+Trefwoord: gezond leven volhouden
+```
+▶ ACTIE (0 s): veeg met je hand
+alles van tafel (of door beeld)
+Alles of niks?
+Dan wordt het meestal niks.
+Ik heb alles geprobeerd.
+Shakes. Crashdiëten.
+Alleen salades. Keto.
+Op de harde manier geleerd.
+▶ ACTIE: houd 1 vinger op
+Mijn eerste echte stap?
+Cola werd cola zero.
+Meer niet.
+Klein wint van perfect.
+Alles of niks?
+```
+Grote woorden: ALLES GEPROBEERD · KLEIN. Let op: geen kilo's noemen.
+Covers: "Alles of niks?" / "Klein wint van perfect"
+
+### A3 · Je weet niet meer wat klopt · avond (tips)
+Trefwoord: gezond eten tips
+```
+▶ ACTIE (0 s): scroll snel
+op je telefoon, kijk verward
+Iedereen zegt iets anders?
+Ik heb het allemaal gedaan.
+Vasten. Keto. Shakes.
+Er zijn meerdere wegen
+naar Rome.
+▶ ACTIE: telefoon weg, kijk in lens
+Maar ze beginnen allemaal
+bij dezelfde basics:
+eiwit, groente, bewegen,
+slapen.
+Kies er één. Vandaag.
+Iedereen zegt iets anders?
+```
+Grote woorden: ROME · BASICS.
+
+### A4 · Bang voor de sportschool · ochtend (NNG)
+Trefwoord: beginnen met sporten
+```
+▶ ACTIE (0 s): pak je
+sporttas op / rits dicht
+Durf jij de sportschool
+niet in?
+Ik ook niet.
+Twee keer afgezegd.
+Geen smoesjes. Ik was bang.
+▶ ACTIE: wijs naar de lens
+Tot een vriend mij op de lijst
+zette. Ik kon niet meer terug.
+Zoek jouw stok
+achter de deur.
+Durf jij de sportschool niet in?
+```
+Grote woorden: TWEE KEER AFGEZEGD · STOK ACHTER DE DEUR.
+Let op (wes-ervaringen): niet zeggen dat hij gestopt is; hij zegde de inschrijving af.
+
+### A5 · Waarom gaat het bij anderen sneller? · ochtend (NNG)
+Trefwoord: vergelijken met anderen
+```
+▶ ACTIE (0 s): houd je telefoon
+omhoog naar de lens
+Gaat het bij hen
+sneller dan bij jou?
+Logisch.
+Jij vergelijkt jouw level 1
+met hun level 10.
+▶ ACTIE: tik op het scherm
+Ik deed precies hetzelfde.
+Ik wou meteen daar zijn.
+Werkte niet.
+Bewandel je eigen pad.
+Sneller dan bij jou?
+```
+Grote woorden: LEVEL 1 · EIGEN PAD. (Andere invalshoek dan NNG 16 "Vergelijken": nu als vraag.)
+
+### A6 · Hoeveel stappen per dag? · avond (tips)
+Trefwoord: stappen per dag
+```
+▶ ACTIE (0 s): laat je horloge
+of stappenteller zien
+Hoeveel stappen
+heb jij nodig?
+Ik dacht eerst:
+ik moet hardlopen.
+Hoefde niet.
+5.000. Toen 10.000.
+Toen 12.000.
+▶ ACTIE: wijs naar je horloge
+Nu bijna 20.000 per dag.
+Minder honger, beter herstel.
+Doe jouw getal plus 1.000.
+Hoeveel stappen heb jij?
+```
+Grote woorden: 20.000 · PLUS 1.000. (Garmin-screenshot als bewijs mag als foto-uitsnede.)
+
+### A7 · Eerst sporten of eerst eten? · avond (tips)
+Trefwoord: beginnen met afvallen (alleen beschrijving), in beeld: "waar begin ik"
+```
+▶ ACTIE (0 s): houd in elke hand
+iets op: bord en dumbbell/schoen
+Eerst sporten?
+Of eerst je eten?
+Bij mij begon het met sporten.
+En toen ging de rest vanzelf.
+Cola werd water.
+Lopen werd een gewoonte.
+▶ ACTIE: leg één ding weg
+Het maakt niet uit waar je
+begint. Als je begint.
+Eerst sporten of eten?
+```
+Grote woorden: VANZELF · ALS JE BEGINT.
+
+### A8 · Hoe begin ik als ik niks doe? · ochtend (NNG)
+Trefwoord: van de bank af komen
+```
+▶ ACTIE (0 s): sta op van de bank
+of uit bed, in één beweging
+Doe jij nu helemaal niks?
+Begin dan belachelijk klein.
+Zeg tegen jezelf:
+al ga je maar twee minuten.
+▶ ACTIE: houd twee vingers op
+Zo maak je het klein
+voor je hoofd.
+Zo ben ik begonnen.
+Stap voor stap.
+Twee minuten. Nu.
+Doe jij nu niks?
+```
+Let op: overlap met NNG 21 ("Al ga je maar 2 minuten"): pas na 3 weken opnemen, of met nieuwe opening.
+
+### A9 · Wat zeg ik tegen mezelf na een terugval? · ochtend (NNG)
+Trefwoord: terugval
+```
+▶ ACTIE (0 s): teken met je vinger
+een zigzaglijn omhoog
+Teruggevallen?
+Niemand gaat in een
+rechte lijn omhoog.
+Ik ook niet.
+Ik schiet nog steeds
+wel eens uit.
+▶ ACTIE: wijs naar je hoofd
+Maar ik weet waar het
+vandaan komt.
+Een oude gewoonte
+moet slijten.
+Teruggevallen?
+```
+Grote woorden: RECHTE LIJN · SLIJTEN.
+
+### A10 · Snaaien uit verveling · avond (probleem)
+Trefwoord: snaaien stoppen
+```
+▶ ACTIE (0 s): grijp in een zak
+en stop halverwege
+Grijp jij naar snacks?
+Kijk eerst waarom.
+Bij mij is het verveling.
+Of mijn eten ligt niet klaar.
+▶ ACTIE: zet een bakje
+mealprep voor je neer
+Geen plan?
+Dan pak je de zak.
+Wel een plan?
+Dan pak je dit.
+Grijp jij naar snacks?
+```
+Grote woorden: VERVELING · PLAN. (Raakt Slimmer 25, maar nu als avond-probleem met actie.)
+
+### A11 · Geen tijd om te bewegen door werk · avond (probleem)
+Trefwoord: bewegen naast werk
+```
+▶ ACTIE (0 s): houd je telefoon op
+met schermtijd open
+Geen tijd om te bewegen?
+Check je schermtijd.
+Daar zit jouw tijd.
+Ik loop elke ochtend.
+Weekend. Regen.
+Maakt me niet uit.
+▶ ACTIE: wijs naar buiten
+Vroeger lag ik dan nog
+op bed.
+Nu staat het vast.
+Geen tijd?
+```
+Let op: dicht bij NNG 23 ("Geen tijd"): niet binnen 2 weken opnemen; of andere hook "Zit jij de hele dag?".
+
+### A12 · Meer trek sinds je gezond eet? · avond (probleem)
+Trefwoord: veel honger gezond eten
+```
+▶ ACTIE (0 s): pak je buik vast,
+kijk "pfff"
+Meer trek sinds je
+gezond eet?
+Dan eet je waarschijnlijk
+te weinig.
+Ik heb het zelf gedaan.
+Crashdiëten. Weinig eten.
+▶ ACTIE: zet een vol bord neer
+Bij mensen die ik begeleid
+gaat het eten vaak ómhoog.
+Meer energie. Betere zin.
+Meer trek?
+```
+Grote woorden: TE WEINIG · OMHOOG. Consulent-blik ✓; cliënten nooit herkenbaar.
+
+### A13 · Een dag alles verpest · ochtend (NNG)
+Trefwoord: dag verpest
+```
+▶ ACTIE (0 s): gooi een prop
+papier weg
+Gisteren alles verpest?
+Welkom bij de club.
+Ik schiet ook nog uit.
+'s Avonds. Zoet. Te veel.
+▶ ACTIE: wijs naar de lens
+Maar één dag is geen week.
+Vandaag gewoon je
+vaste structuur.
+Geen straf. Geen extra uur.
+Gisteren verpest?
+```
+Grote woorden: GEEN WEEK · GEEN STRAF.
+
+### A14 · Wacht niet op januari · ochtend (NNG, seizoen: nu t/m 31 dec)
+Trefwoord: goede voornemens
+```
+▶ ACTIE (0 s): scheur een
+kalenderblad af / wijs naar je telefoon-agenda
+Wachten tot 1 januari?
+Waarom?
+Ik begon pas toen ik
+100% klaar met mezelf was.
+Niet op een datum.
+▶ ACTIE: wijs naar de lens
+Crisis is kans.
+En een kans pak je aan.
+Vandaag.
+Wachten tot januari?
+```
+Grote woorden: KLAAR MET MEZELF · VANDAAG. Posten: deze of volgende week (zoektrend voornemens).
+
+---------------------------------------------------------------------
+## B · wacht op jouw input (3 vragen, dan schrijf ik het script)
+---------------------------------------------------------------------
+
+### B1 · Feestdagen doorkomen (seizoen! eerst doen) · trefwoord: gezond door de feestdagen
+1. Wat deed je vroeger met kerst en oud en nieuw, qua eten en drinken?
+2. Wat doe je nu anders, wat is jouw vaste regel?
+3. Wat zeg je tegen iemand die bang is dat december alles verpest?
+
+### B2 · Het weekend gooit alles om · trefwoord: weekend gezond eten
+1. Hoe zag jouw weekend er vroeger uit (eten, drinken, afhaal)?
+2. Wat is je weekendregel nu?
+3. Ging het bij jou ook mis in het weekend? Wanneer het laatst?
+
+### B3 · Geen tijd om te koken · trefwoord: snel gezond avondeten
+1. Wat haalde je vroeger als je geen zin had om te koken?
+2. Wat is jouw snelste avondeten nu (hoeveel minuten)?
+3. Hoe pak je je mealprep aan, welke dag?
+
+### B4 · Partner of gezin eet anders · trefwoord: gezond eten met gezin
+1. Eet je vriendin hetzelfde als jij? Hoe regelen jullie dat?
+2. Ligt er snoep in huis (de kelderkast)? Hoe ga je daarmee om?
+3. Wat zou je zeggen tegen iemand wiens partner niet meedoet?
+
+### B5 · Opmerkingen uit je omgeving · trefwoord: reacties omgeving afvallen (alleen beschrijving)
+1. Wat zeiden mensen om je heen toen je anders ging eten?
+2. Welke opmerking raakte je het meest?
+3. Hoe reageer je nu op zo'n opmerking?
+
+### B6 · Emotie-eten na een rotdag · trefwoord: emotioneel eten
+1. Wat at je vroeger na een rotdag?
+2. Wat doe je nu na een rotdag in plaats daarvan?
+3. Lukt dat altijd? Eerlijk.
+
+### B7 · Mag ik nog brood, pasta of rijst? · trefwoord: koolhydraten
+1. Heb je ooit koolhydraten geschrapt (keto)? Hoe was dat?
+2. Wat eet je nu aan brood/pasta/rijst op een dag?
+3. Wat zeg je tegen cliënten die bang zijn voor koolhydraten?
+
+### B8 · Calorieën tellen, moet dat? · trefwoord: calorieën tellen
+1. Heb jij ooit geteld? Met welke app, hoe lang?
+2. Tel je nu nog? Waarom wel/niet?
+3. Wat raad je een beginner aan?
+
+### B9 · Nee zeggen zonder ongezellig te zijn · trefwoord: nee zeggen tegen eten
+1. Wat zeg jij als iemand je taart of een biertje aanbiedt?
+2. Wat was de lastigste situatie ooit?
+3. Wat vonden mensen ervan toen je nee zei?
+
+### B10 · Gezond eten met weinig geld · trefwoord: goedkoop gezond eten
+1. Wat kost jouw boodschappenlijst ongeveer per week?
+2. Wat zijn je 3 goedkoopste vaste producten?
+3. Was gezond eten voor jou duurder dan vroeger?
+
+### B11 · Snackbar/McDonald's onderweg (bus) · trefwoord: gezond onderweg
+1. Kom je onderweg vaak langs de snackbar? Wat haalde je vroeger?
+2. Wat ligt er nu in je bus/tas zodat je niet stopt?
+3. Ben je laatst nog gestopt? Wat haalde je toen?
+
+### B12 · Honger of gewoon trek? · trefwoord: honger of trek
+1. Hoe merk jij het verschil tussen honger en trek?
+2. Wat doe je als je twijfelt?
+3. Wanneer had je het laatst mis?
+
+### B13 · Slecht slapen, de hele dag trek · trefwoord: slaap en trek
+1. Merk je het aan je eten als je slecht geslapen hebt?
+2. Hoe lang slaap je nu, en wat doe je om op tijd te slapen?
+3. Wat at je vroeger na een korte nacht?
