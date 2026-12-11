@@ -14,6 +14,7 @@ import { ChecklistCard, CommentCard, FloatingImages, FollowCard, PromptCard } fr
 import { EmojiPop, PhotoPop, PopText, StackLabels, VolgStempel } from "./components/Pops";
 import { camFx, faceAt, FX_TYPES, FxLayer } from "./components/Fx";
 import type { FxBeat } from "./types";
+import { SeasonLayer } from "./components/Seasonal";
 import { ChartCard, CutawayLayer, HookTitle, MeterGraphic, PersonaLabel, personaTransform, SceneLayer } from "./components/Scenes";
 
 loadFonts();
@@ -194,6 +195,7 @@ export const Main: React.FC<Storyboard> = (sb) => {
         />
       ) : null}
       <Grain amount={s.grain} />
+      <SeasonLayer cfg={(sb as any).season} />
       {front.map((b, i) => (
         <Title key={`f${i}`} beat={b} s={s} />
       ))}
@@ -236,7 +238,7 @@ export const Main: React.FC<Storyboard> = (sb) => {
         return null;
       })}
       {/* hook staat de hele video; hij wijkt zolang iets anders bovenin of over het hele beeld staat */}
-      {now.some((b) => HOOK_YIELD.includes(b.type) || ((b.type === "pop" || b.type === "meter") && ((b as any).y ?? 1120) < 320))
+      {now.some((b) => (HOOK_YIELD.includes(b.type) && !(b as any).keepHook) || ((b.type === "pop" || b.type === "meter") && ((b as any).y ?? 1120) < 320))
         ? null
         : now.map((b, i) => {
             if (b.type !== "hook") return null;

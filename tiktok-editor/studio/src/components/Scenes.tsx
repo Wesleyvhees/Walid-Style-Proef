@@ -173,7 +173,7 @@ export const HookTitle: React.FC<{ beat: HookBeat; style: StylePreset }> = ({ be
           const hot = /\*[^*]+\*/.test(g.text);
           // [woorden] = kernwoorden in een groen blok (Wes 2026-11-10, analyse 'hooks': 'No Longer Works' in een blok)
           const blk: React.CSSProperties = g.block
-            ? { background: GREEN, color: "#0B0B0B", padding: "0.02em 0.18em 0.06em", borderRadius: 10, WebkitTextStroke: "0px transparent", textShadow: "none", boxShadow: "0 10px 26px rgba(0,0,0,0.45)" }
+            ? { background: (beat as any).blockBg ?? GREEN, color: (beat as any).blockInk ?? "#0B0B0B", padding: "0.02em 0.18em 0.06em", borderRadius: 10, WebkitTextStroke: "0px transparent", textShadow: "none", boxShadow: "0 10px 26px rgba(0,0,0,0.45)" }
             : {};
           return (
             <span
