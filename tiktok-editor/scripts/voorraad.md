@@ -358,7 +358,7 @@ Elke dag 1 video, 12 t/m 25 dec. Werkwijze: script voorstellen → 3 vragen → 
 (consulent: "niks mag niet, je kiest"). FYP-veilig: geen kilo's/afvallen in beeld. Sub in beeld: "Grip op kerst · nog X dagen".
 Trefwoorden: gezond door de feestdagen · kerst eten · kerstdiner gezond · feestdagen volhouden.
 
-### K1 · 12 dec · nog 13 dagen · Kerst begint nu al · AANGEPAST na interview 2026-12-11 → klaar om op te nemen
+### K1 · VERVANGEN door Wes' eigen idee "December: de moeilijkste maand" (deel 1, opgenomen lopend 2026-12-11, bewerkt 18,4 s, eindigt met "2: de kerstdagen doorkomen, tot morgen" → K2 = deel 2 kerstdagen doorkomen) · oude tekst hieronder als reserve
 Trefwoord: gezond door de feestdagen
 ```
 ▶ ACTIE (0 s): houd een zakje

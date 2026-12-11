@@ -221,7 +221,8 @@
    "Cardio maakt je niet strak"
   ],
   "chocolate bar": [
-   "Chocolade ei eiwitbrood"
+   "Chocolade ei eiwitbrood",
+   "Grip op kerst deel 1"
   ],
   "egg": [
    "Chocolade ei eiwitbrood",
@@ -240,7 +241,8 @@
    "Chocolade ei eiwitbrood"
   ],
   "bread": [
-   "Chocolade ei eiwitbrood"
+   "Chocolade ei eiwitbrood",
+   "Grip op kerst deel 1"
   ],
   "snowflake": [
    "Chocolade ei eiwitbrood"
@@ -270,7 +272,8 @@
    "Slimmer eten drinken en trainen dag 22"
   ],
   "cookie": [
-   "75 kilo blauwdruk dag 10"
+   "75 kilo blauwdruk dag 10",
+   "Grip op kerst deel 1"
   ],
   "doughnut": [
    "75 kilo blauwdruk dag 10"
@@ -301,6 +304,9 @@
   ],
   "poultry leg": [
    "Slimmer eten, drinken en trainen 2.0 dag 24"
+  ],
+  "mobile phone": [
+   "Grip op kerst deel 1"
   ]
  }
 }
