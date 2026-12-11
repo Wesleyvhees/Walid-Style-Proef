@@ -358,22 +358,33 @@ Elke dag 1 video, 12 t/m 25 dec. Werkwijze: script voorstellen → 3 vragen → 
 (consulent: "niks mag niet, je kiest"). FYP-veilig: geen kilo's/afvallen in beeld. Sub in beeld: "Grip op kerst · nog X dagen".
 Trefwoorden: gezond door de feestdagen · kerst eten · kerstdiner gezond · feestdagen volhouden.
 
-### K1 · 12 dec · nog 13 dagen · Kerst begint nu al
+### K1 · 12 dec · nog 13 dagen · Kerst begint nu al · AANGEPAST na interview 2026-12-11 → klaar om op te nemen
+Trefwoord: gezond door de feestdagen
 ```
-▶ ACTIE (0 s): wijs naar een
-kerstboom/lichtjes achter je
+▶ ACTIE (0 s): houd een zakje
+pepernoten op naar de lens
 Kerst is pas over 13 dagen?
-Nee. Kerst begint nu.
-Kerstkransjes. Borrels.
-Chocolade op het werk.
-[WES: wat at je vroeger in december]
-▶ ACTIE: tel op je vingers
-Twee kerstdagen zijn het
-probleem niet.
-De 13 dagen ervoor wel.
+Bij mij begon het al
+als het in de winkel lag.
+Zakken pepernoten.
+Chocolaatjes gingen erin
+als zoete broodjes.
+Ik keek nergens naar.
+▶ ACTIE: pak je telefoon,
+laat MacroFactor zien
+Dit jaar doe ik het slim.
+Een handje pepernoten
+vóór het sporten.
+Een stukje stol?
+Eerst bijhouden. Dan genieten.
+Zonder dat mijn doel lijdt.
 Kerst begint nu.
 ```
-Vragen: 1. Hoe zag december er vroeger bij jou uit? 2. Wanneer begon het "snoepen" toen? 3. Wat is dit jaar anders?
+±55 woorden, ±16 s. Loop: "Kerst begint nu… Kerst is pas over 13 dagen?"
+Hook in beeld: "Kerst begint [nu al]" · sub "Grip op kerst · nog 13 dagen". Grote woorden (max 2): ZOETE BROODJES · EERST BIJHOUDEN.
+Grijpmomenten: 0 s zakje pepernoten · ±8 s telefoon met MacroFactor (scherm kort in beeld, geen gewicht zichtbaar!) · eind wijzen.
+FYP: Wes zei "kilo's pepernoten" → in het script "zakken pepernoten" (geen kilo-woord in beeld/ondertitel). Zeg je toch "kilo's", dan laat ik het in de ondertitel weg.
+Covers: "Kerst begint nu al" / "Eerst bijhouden, dan genieten"
 
 ### K2 · 13 dec · nog 12 dagen · Mijn kerstplan in 3 regels
 ```
