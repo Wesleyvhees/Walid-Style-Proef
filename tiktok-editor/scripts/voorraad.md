@@ -580,7 +580,7 @@ Fijne kerst.
 ```
 Vragen: 1. Waar ben je met kerst (alleen de stad, geen adres)? 2. Wil je je vriendin in beeld (ja/nee)? 3. Iets wat je je volgers wilt zeggen?
 
-### K2 · Grip op kerst deel 2 · De kerstdagen doorkomen · klaar (interview 2026-12-12, Wes' eigen woorden)
+### K2 · Grip op kerst deel 2 · De kerstdagen doorkomen · opgenomen & bewerkt 2026-12-12 (19,5 s, binnen, geen sneeuw op verzoek) (interview 2026-12-12, Wes' eigen woorden)
 ```
 ▶ ACTIE (0 s): steek 2 vingers op
 Deel 2:
