@@ -579,3 +579,24 @@ je structuur.
 Fijne kerst.
 ```
 Vragen: 1. Waar ben je met kerst (alleen de stad, geen adres)? 2. Wil je je vriendin in beeld (ja/nee)? 3. Iets wat je je volgers wilt zeggen?
+
+### K2 · Grip op kerst deel 2 · De kerstdagen doorkomen · klaar (interview 2026-12-12, Wes' eigen woorden)
+```
+▶ ACTIE (0 s): steek 2 vingers op
+Deel 2:
+de kerstdagen doorkomen.
+Gourmetten. Uit eten.
+Normaal ging ik helemaal los.
+▶ ACTIE: telefoon/foodtracker
+naar de lens
+Dit jaar track ik vooraf.
+Ik hou ruimte om te genieten.
+▶ ACTIE: wijs naar de lens
+Want je wordt niet dik
+van twee maaltijden.
+Het gaat om de dag erna.
+Dan pakken we de structuur
+keihard op.
+```
+±45 woorden, ±15 s. Hook in beeld: "De kerstdagen [doorkomen]" · sub "Grip op kerst · deel 2". Grote woorden: TWEE MAALTIJDEN · DE DAG ERNA.
+Foto's (echt, uitgeknipt): gourmetstel bij "gourmetten". Kerstlook: sneeuw + lichtjes, rood blok, goud accent.
