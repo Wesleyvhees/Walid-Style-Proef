@@ -162,9 +162,10 @@ export const PopText: React.FC<{ beat: PopBeat; style: StylePreset }> = ({ beat,
       </div>
     );
   }
-  if (look === "label" && (beat as any).pill) {
+  // Wes 2026-12-12 koos "glas" als vaste pilstijl; oude witte pil alleen nog met "pill": "oud"
+  if (look === "label" && (beat as any).pill !== "oud") {
     // mooiere tekstpillen (Wes 2026-12-12: "die tekst pil mag veel mooier"): kerst / glas / goud
-    const kind = (beat as any).pill as string;
+    const kind = ((beat as any).pill as string) ?? "glas";
     const fs = Math.round((beat.size ?? 46) * 1.3);
     const since = frame / fps - beat.start;
     const sweep = ((since * 0.9) % 1.6) - 0.3; // glimlicht dat over de pil schuift
@@ -179,7 +180,7 @@ export const PopText: React.FC<{ beat: PopBeat; style: StylePreset }> = ({ beat,
       goud: { background: "linear-gradient(180deg, #FFE69A 0%, #F7BE1E 55%, #C88A00 100%)", color: "#1B1300", border: "2px solid rgba(255,255,255,0.65)", borderRadius: 20, boxShadow: "0 14px 34px rgba(0,0,0,0.5), inset 0 -4px 0 rgba(0,0,0,0.18)" },
     };
     return (
-      <div style={{ ...base, ...fontCss(kind === "glas" ? "sans" : "barlow"), fontSize: kind === "glas" ? Math.round(fs * 0.82) : fs, lineHeight: 1, textTransform: "uppercase", letterSpacing: kind === "glas" ? "0.01em" : "0.02em", padding: kind === "glas" ? "20px 34px 20px 28px" : "14px 36px 16px", ...(skins[kind] ?? skins.kerst) }}>
+      <div style={{ ...base, ...fontCss(kind === "glas" ? "sans" : "barlow"), fontSize: kind === "glas" ? Math.round(fs * 0.82) : fs, lineHeight: 1, textTransform: "uppercase", letterSpacing: kind === "glas" ? "0.01em" : "0.02em", padding: kind === "glas" ? "20px 34px 20px 28px" : "14px 36px 16px", ...(skins[kind] ?? skins.glas) }}>
         {kind === "kerst" ? <span style={{ color: "#FFC94A", marginRight: 16 }}>★</span> : null}
         {beat.text}
         {kind !== "glas" ? shine : null}
