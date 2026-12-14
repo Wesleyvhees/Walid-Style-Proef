@@ -606,9 +606,9 @@ Foto's (echt, uitgeknipt): gourmetstel bij "gourmetten". Kerstlook: sneeuw + lic
 ▶ ACTIE (0 s): hand omhoog naar de lens,
 hoofd schudden
 "Neem nou nog een stukje."
-Zegt lieve oma of opa.
-Of je lieve tante of oom.
-Iedereen kent het.
+Wie zegt dit in jouw familie?
+Je lieve oma? Opa?
+Je lieve tante of oom?
 Vroeger at ik het gewoon op.
 Ik had toch geen rem.
 ▶ ACTIE: hand op je buik, glimlach
