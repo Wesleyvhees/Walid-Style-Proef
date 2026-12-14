@@ -600,3 +600,24 @@ keihard op.
 ```
 ±45 woorden, ±15 s. Hook in beeld: "De kerstdagen [doorkomen]" · sub "Grip op kerst · deel 2". Grote woorden: TWEE MAALTIJDEN · DE DAG ERNA.
 Foto's (echt, uitgeknipt): gourmetstel bij "gourmetten". Kerstlook: sneeuw + lichtjes, rood blok, goud accent.
+
+### K3 · Grip op kerst deel 3 · "Neem nou nog een stukje" · klaar (interview 2026-12-14, Wes' eigen woorden)
+```
+▶ ACTIE (0 s): hand omhoog naar de lens,
+hoofd schudden
+"Neem nou nog een stukje."
+Lieve oma. Lieve tante.
+Iedereen kent het.
+Vroeger at ik het gewoon op.
+Ik had toch geen rem.
+▶ ACTIE: hand op je buik, glimlach
+Nu zeg ik:
+"Nee bedankt.
+Het heeft heerlijk gesmaakt,
+maar ik ben voldaan."
+▶ ACTIE: wijs naar de lens
+Vriendelijk. Kort. Klaar.
+Deel 4 morgen.
+```
+±40 woorden, ±14 s. Hook in beeld: "Neem nou nog een [stukje]" · sub "Grip op kerst · deel 3". Grote woorden: GEEN REM · VOLDAAN.
+Beelden (letterlijk): taartpunt/schep eten bij "nog een stukje". Labels in glas-pil.
