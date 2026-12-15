@@ -629,3 +629,4 @@ Beelden (letterlijk): taartpunt/schep eten bij "nog een stukje". Labels in glas-
 - C3 "Zonder shirt op vakantie": pas bij terugkijken zag hij het.
 - C4 "Thuis werd nooit iets afgewogen": gewone kost (bami, spaghetti, stamppot), niemand keek naar betere keuzes. Geen schuld bij ouders, gewoon niet geleerd.
 - C5 "Striën en huidscheuren": het lichaam gaf het signaal eerder dan het hoofd.
+- C6 "Wat ik at op 110 kilo": croissantjes met dik belegde kaas, broodjes dikke filet americain, tonijnsalade, zakken snoep — "als het maar lekker was". Echte foto's per product. Kan als dag-van-toen vs dag-van-nu.
