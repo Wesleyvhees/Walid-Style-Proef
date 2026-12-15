@@ -622,3 +622,10 @@ Deel 4 morgen.
 ```
 ±40 woorden, ±14 s. Hook in beeld: "Neem nou nog een [stukje]" · sub "Grip op kerst · deel 3". Grote woorden: GEEN REM · VOLDAAN.
 Beelden (letterlijk): taartpunt/schep eten bij "nog een stukje". Labels in glas-pil.
+
+## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
+- C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).
+- C2 "Strakke shirts": hield van strakke kleding, tot hij het niet meer aan wou.
+- C3 "Zonder shirt op vakantie": pas bij terugkijken zag hij het.
+- C4 "Thuis werd nooit iets afgewogen": gewone kost (bami, spaghetti, stamppot), niemand keek naar betere keuzes. Geen schuld bij ouders, gewoon niet geleerd.
+- C5 "Striën en huidscheuren": het lichaam gaf het signaal eerder dan het hoofd.
