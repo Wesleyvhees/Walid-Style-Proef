@@ -59,3 +59,4 @@
 
 ## Interview serie "Hoe het echt ging" (2026-12-15)
 - **Het moment (ronde 1, vraag 1):** "Ik denk dat het moment was dat ik in de spiegel keek en dat ik echt besefte dat ik veel te zwaar was. Dat ik er echt mezelf niet fijn uit zag zien. En het moment dat ik echt ook wat meer moeite kreeg met ademhaling tijdens gewoon traplopen en standaard dingen."
+- **Eerste week anders (ronde 1, vraag 2):** "Het allereerste wat ik die week anders deed, is mijn broodjes in het weekend gewoon verminderen. Dus wat minder broodjes nemen. En mijn anderhalve liter cola inruilen voor cola zero of gewoon water."
