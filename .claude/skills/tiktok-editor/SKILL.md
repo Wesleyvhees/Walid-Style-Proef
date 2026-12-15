@@ -26,6 +26,7 @@ TikTok haalt video's van de For You-pagina bij (mogelijk) schadelijk gewichtsman
 tekst in beeld, ondertitels, gesproken tekst en hashtags. Dus: geen kilo's/gewichtsgetallen of "afvallen" in hook, cover of grote tekst in beeld; geen
 weegschaal in beeld; voor/na-lichaamsfoto's niet als hoofdboodschap en nooit met getallen; framing = gezondheid, energie, kracht, gewoontes, progressie.
 Geen #afvallen/#gewichtsverlies. Scripts: check elk script hierop vóór je het stuurt.
+**1% #6 (2026-12-15):** QA meldt `FYP-risico` bij een kilogetal of afvallen in de ondertitels; leg dat vóór het renderen aan Wes voor (weghalen of bewust laten staan).
 
 ## Stijl "Donker Bewijs" — vaste stijl voor Slimmer 2.0 en 75 kilo blauwdruk vanaf 2026-11-10 (Wes: "maak een stijl die we vanaf nu gaan gebruiken")
 

@@ -5,6 +5,7 @@ Bij de volgende video checken: is de vorige 1% gelukt? → kolom "Gecheckt".
 
 | # | Datum | Na video | 1%-verbetering | Waar vastgelegd | Gecheckt |
 |---|-------|----------|----------------|-----------------|----------|
+| 6 | 2026-12-15 | Grip op kerst deel 3 ("110 kilo" stond ongemerkt in de ondertitels) | QA meldt kilogetallen en afvallen/gewichtsverlies in de ondertitels als FYP-risico; vóór het renderen aan Wes voorleggen (weghalen of bewust laten staan) | `studio/qa.mjs`, SKILL.md (FYP-veilig) | volgende video |
 | 5 | 2026-12-02 | Slimmer 2.0 dag 27 v2 (Wes: "complimenten") | Elke video start met het hoogtepunt (koude opening), uitleg daarna; nieuw commando `tt.py hookfirst` | `tt.py hookfirst`, SKILL.md | volgende video |
 | 4 | 2026-12-02 | Slimmer 2.0 dag 27 (ontbijt pas op 5 s in beeld, kern pas na 6 s) | Eet-video's: eten vanaf frame 1 in de hand voor de lens + kern in zin 1; anders koude opening overwegen; tip vooraf bij opnames zonder script | SKILL.md (1%-regels), scripts (▶ ACTIE-regel) | volgende eet-video |
 | 3 | 2026-12-01 | Van nul naar grip dag 21 (hook in script had 6 woorden, pas QA ving het) | Hook in beeld max 5 woorden al in het script: `tt.py hookcheck` controleert de hele scriptbank; Slimmer 27-hook ingekort naar "[Trek] na het eten?" | `tt.py hookcheck`, SKILL.md (poort) | volgende script |

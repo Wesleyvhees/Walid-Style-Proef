@@ -116,6 +116,15 @@ export function qa(sb) {
   const lost = (sb.words ?? []).filter((w) => hidden.some((h) => w.s >= h.start && w.s < h.end)).map((w) => w.w);
   if (lost.length) report.push(`ondertitels verborgen bij: "${lost.join(" ")}" (door ${hidden.map((h) => h.type).join(", ")})`);
   for (const w of sb.words ?? []) if (/^(één|eén|éen)\b/i.test(w.w)) report.push(`'${w.w}' @${w.s}s wordt 'een' in de ondertitels`);
+  // 1% (2026-12-15, kerst deel 3): kilogetal in de ondertitels = FYP-risico (TikTok leest ondertitels mee)
+  {
+    const ws = sb.words ?? [];
+    for (let i = 0; i < ws.length; i++) {
+      const a = (ws[i].w ?? "").toLowerCase(), b = (ws[i + 1]?.w ?? "").toLowerCase();
+      if (/\d+\s*(kg|kilo)/.test(a) || (/^\d+[.,]?$/.test(a.replace(/[.,]$/, "")) && /^(kg|kilo|kilo's)/.test(b)) || /^(afvallen|afgevallen|gewichtsverlies)/.test(a))
+        report.push(`FYP-risico: '${ws[i].w}${/^(kg|kilo)/.test(b) ? " " + ws[i + 1].w : ""}' @${ws[i].s}s staat in de ondertitels — leg aan Wes voor (weghalen of bewust laten staan)`);
+    }
+  }
   // 1% #2 (2026-12-01, kijkcijfers 9 video's: iedereen haakt af op 0:01): in seconde 0–1 maar één korte tekst
   const early = [];
   for (const b of sb.beats) {
