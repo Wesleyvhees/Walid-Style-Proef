@@ -601,7 +601,7 @@ keihard op.
 ±45 woorden, ±15 s. Hook in beeld: "De kerstdagen [doorkomen]" · sub "Grip op kerst · deel 2". Grote woorden: TWEE MAALTIJDEN · DE DAG ERNA.
 Foto's (echt, uitgeknipt): gourmetstel bij "gourmetten". Kerstlook: sneeuw + lichtjes, rood blok, goud accent.
 
-### K3 · Grip op kerst deel 3 · "Neem nou nog een stukje" · klaar (interview 2026-12-14, Wes' eigen woorden)
+### K3 · Grip op kerst deel 3 · "Neem nou nog een stukje" · opgenomen & bewerkt 2026-12-15 (interview 2026-12-14, Wes' eigen woorden)
 ```
 ▶ ACTIE (0 s): hand omhoog naar de lens,
 hoofd schudden
