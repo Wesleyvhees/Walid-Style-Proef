@@ -20,6 +20,12 @@ Kijkers volgen of hij het volhoudt; elke video is een stukje van dat verhaal.
    6. Van motivatie naar structuur
    7. Nu: ik heb nog steeds last van trek
    8. Crisis is kans
+   Aanvulling na interview 2026-12-15 (wes-ervaringen.md, "Interview serie Hoe het echt ging"):
+   - 1 opent met de spiegel + hijgen op de trap; slot = "wat ik tegen mezelf zou zeggen" ("het is tijd voor verandering… je gaat er komen")
+   - nieuw: eerste week = minder broodjes in het weekend, 1,5 liter cola → cola zero/water
+   - nieuw: "Mijn grootste fout: ik ging rennen" (gewrichten) → later wandelen
+   - nieuw: van 2x naar 5-6x kickboksen/bokszak; "ik ga van 0 naar 100"; na een paar weken meer energie, losse broeken
+   - slot/mini-reeks: "consistentie wint altijd van snelheid" + de vier musketiers (motivatie, structuur, consistentie, discipline)
    Gevoelige hoofdstukken (privé document in Drive) alleen als Wes daar zelf voor kiest; let op: TikTok beperkt ook
    video's over drugs, dus dan zonder details en met de focus op herstel.
 3. **Doorlopende draad "nu"**: opleiding, begeleiding (anoniem), wat hij deze week zelf lastig vond.
