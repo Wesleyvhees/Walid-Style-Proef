@@ -25,6 +25,11 @@ Kijkers volgen of hij het volhoudt; elke video is een stukje van dat verhaal.
    - nieuw: eerste week = minder broodjes in het weekend, 1,5 liter cola → cola zero/water
    - nieuw: "Mijn grootste fout: ik ging rennen" (gewrichten) → later wandelen
    - nieuw: van 2x naar 5-6x kickboksen/bokszak; "ik ga van 0 naar 100"; na een paar weken meer energie, losse broeken
+   - Wes 2026-12-15: "dit verhaal is veel groter". Nog te interviewen (Wes' eigen lijst):
+     a. alle manieren waarop hij probeerde af te vallen (diëten, shakes, keto, vasten…)
+     b. de schommelingen: erin en eruit, af en toe afwijken van de sportschool en dan een mega drempel voelen, "ook al kwam je daar heel vaak"
+     c. blessures tijdens het kickboksen → de keuze voor fitness
+     d. fitnessopbouw: hoe begon hij, waarom fitness, hoe voelt hij zich bij fitness
    - slot/mini-reeks: "consistentie wint altijd van snelheid" + de vier musketiers (motivatie, structuur, consistentie, discipline)
    Gevoelige hoofdstukken (privé document in Drive) alleen als Wes daar zelf voor kiest; let op: TikTok beperkt ook
    video's over drugs, dus dan zonder details en met de focus op herstel.
