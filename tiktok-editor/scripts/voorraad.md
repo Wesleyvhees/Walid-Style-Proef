@@ -630,3 +630,5 @@ Beelden (letterlijk): taartpunt/schep eten bij "nog een stukje". Labels in glas-
 - C4 "Thuis werd nooit iets afgewogen": gewone kost (bami, spaghetti, stamppot), niemand keek naar betere keuzes. Geen schuld bij ouders, gewoon niet geleerd.
 - C5 "Striën en huidscheuren": het lichaam gaf het signaal eerder dan het hoofd.
 - C6 "Wat ik at op 110 kilo": croissantjes met dik belegde kaas, broodjes dikke filet americain, tonijnsalade, zakken snoep — "als het maar lekker was". Echte foto's per product. Kan als dag-van-toen vs dag-van-nu.
+- C7 "Ik heb álles geprobeerd": keto, shakes, vasten, intermittent fasting, low fat, low carb — "alles wat je op het internet maar kon vinden". Twist: naar eiwit keek hij nooit, dat kwam pas later. Snelle montage, per dieet een kruis; eind: eiwit ✓.
+- C8 "Het dieet dat niemand je noemt": eiwit + bijhouden in plaats van weer een trend (vervolg op C7).
