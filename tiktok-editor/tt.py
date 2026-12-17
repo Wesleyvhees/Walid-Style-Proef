@@ -940,6 +940,42 @@ def cmd_scriptcheck(a):
         print({"replace": f"  script '{sc}' → gezegd '{sa}'", "delete": f"  niet gezegd: '{sc}'", "insert": f"  extra gezegd: '{sa}'"}[op])
 
 
+def cmd_voorraadcheck(a):
+    """1% #7 (Wes 2026-12-17): vergelijk wat Wes zei met het script uit scripts/voorraad.md (bv. K4, A3, C1).
+    Meldt per afwijking wat er anders is, met tijd en seconden, zodat meteen duidelijk is wat eruit kan."""
+    import difflib
+    md = open(os.path.join(HERE, "scripts", "voorraad.md")).read()
+    secs = [m for m in re.finditer(r"^### " + re.escape(a.code) + r" ·.*$", md, re.M)]
+    blok = None
+    for m in reversed(secs):  # nieuwste versie met een codeblok wint
+        nxt = re.search(r"^#{2,3} ", md[m.end():], re.M)
+        body = md[m.end(): m.end() + nxt.start()] if nxt else md[m.end():]
+        cb = re.search(r"```\n(.*?)```", body, re.S)
+        if cb:
+            blok = (m.group(0), cb.group(1)); break
+    if not blok:
+        sys.exit(f"{a.code} met script niet gevonden in scripts/voorraad.md")
+    lines = [l for l in blok[1].splitlines() if l.strip() and not l.strip().startswith("▶")]
+    key = lambda w: re.sub(r"[^\wéëèïö']", "", w.lower())
+    script = [key(w) for w in " ".join(lines).split() if key(w)]
+    W = [w for w in json.load(open(os.path.join(a.project, "words.json"))) if key(w["w"])]
+    said = [key(w["w"]) for w in W]
+    sm = difflib.SequenceMatcher(a=script, b=said, autojunk=False)
+    print(f"Voorraad-check {blok[0][4:]}\n  {round(sm.ratio() * 100)}% gelijk · script {len(script)} woorden, gezegd {len(said)}")
+    extra = 0.0
+    for op, i1, i2, j1, j2 in sm.get_opcodes():
+        if op == "equal":
+            continue
+        sc, sa = " ".join(script[i1:i2]), " ".join(said[j1:j2])
+        t = f"@{W[j1]['s']:.1f}s, {W[j2 - 1]['e'] - W[j1]['s']:.1f}s" if j2 > j1 else ""
+        if op in ("insert", "replace") and j2 > j1:
+            extra += W[j2 - 1]["e"] - W[j1]["s"]
+        print({"replace": f"  anders: script '{sc}' → gezegd '{sa}' ({t})", "delete": f"  niet gezegd: '{sc}'",
+               "insert": f"  extra gezegd: '{sa}' ({t}) → kandidaat om te knippen"}[op])
+    if W:
+        print(f"  lengte gesproken {W[-1]['e']:.1f}s, waarvan {extra:.1f}s afwijkend/extra")
+
+
 def cmd_hookfirst(a):
     """1% #5 (Wes 2026-12-02: "start de video met het hoogtepunt, daarna de uitleg"): knip het stuk [start, end] uit cut.mp4
     naar het begin (koude opening). Woorden, knippen en gezicht (layout.json) schuiven mee. Origineel blijft als *_voor_hookfirst."""
@@ -1558,6 +1594,7 @@ def main():
     c = sub.add_parser("mini", help="eigen foto's -> uitgeknipte figuurtjes (assets/mini_*.png)"); c.add_argument("project"); c.add_argument("fotos", nargs="+"); c.add_argument("--zwartwit", action="store_true"); c.set_defaults(fn=cmd_mini)
     c = sub.add_parser("hashtags", help="hashtags/trefwoorden normaliseren (accenten, spaties)"); c.add_argument("tags", nargs="+"); c.set_defaults(fn=cmd_hashtags)
     c = sub.add_parser("scriptcheck", help="gesproken tekst vs scriptbank"); c.add_argument("project"); c.add_argument("serie"); c.add_argument("dag", type=int); c.set_defaults(fn=cmd_scriptcheck)
+    c = sub.add_parser("voorraadcheck", help="gesproken tekst vs script in scripts/voorraad.md (bv. K4)"); c.add_argument("project"); c.add_argument("code"); c.set_defaults(fn=cmd_voorraadcheck)
     c = sub.add_parser("hookfirst", help="hoogtepunt naar het begin knippen (koude opening)"); c.add_argument("project"); c.add_argument("start", type=float); c.add_argument("end", type=float); c.set_defaults(fn=cmd_hookfirst)
     c = sub.add_parser("hookcheck", help="hooks in de scriptbank max 5 woorden"); c.add_argument("files", nargs="*"); c.set_defaults(fn=cmd_hookcheck)
     c = sub.add_parser("cover", help="coverbeeld voor het profiel"); c.add_argument("project"); c.add_argument("--title", required=True); c.add_argument("--sub"); c.add_argument("--font"); c.add_argument("--zwartwit", action="store_true"); c.add_argument("--at", type=float, help="tijd in ruw.mp4"); c.set_defaults(fn=cmd_cover)
