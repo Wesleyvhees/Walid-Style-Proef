@@ -623,7 +623,7 @@ Deel 4 morgen.
 ±40 woorden, ±14 s. Hook in beeld: "Neem nou nog een [stukje]" · sub "Grip op kerst · deel 3". Grote woorden: GEEN REM · VOLDAAN.
 Beelden (letterlijk): taartpunt/schep eten bij "nog een stukje". Labels in glas-pil.
 
-### K4 · Grip op kerst deel 4 · Hongerig naar het kerstdiner · klaar (interview 2026-12-16, Wes' eigen woorden)
+### K4 · Grip op kerst deel 4 · Hongerig naar het kerstdiner · opgenomen & bewerkt 2026-12-17 (Wes sprak de oude K9-opening in: "Overdag niks eten voor jouw kerstdiner") (interview 2026-12-16, Wes' eigen woorden)
 ```
 ▶ ACTIE (0 s): wrijf over je buik
 Hongerig naar het kerstdiner?
