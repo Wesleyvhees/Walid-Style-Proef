@@ -623,6 +623,29 @@ Deel 4 morgen.
 ±40 woorden, ±14 s. Hook in beeld: "Neem nou nog een [stukje]" · sub "Grip op kerst · deel 3". Grote woorden: GEEN REM · VOLDAAN.
 Beelden (letterlijk): taartpunt/schep eten bij "nog een stukje". Labels in glas-pil.
 
+### K4 · Grip op kerst deel 4 · Hongerig naar het kerstdiner · klaar (interview 2026-12-16, Wes' eigen woorden)
+```
+▶ ACTIE (0 s): wrijf over je buik
+Hongerig naar het kerstdiner?
+Grootste fout.
+Dan heb je geen rem.
+Dan ga je aan één stuk door.
+Vroeger keek ik nergens naar.
+Overdag at ik wat ik wou,
+en dan nog een zwaar diner.
+▶ ACTIE: wijs naar de lens
+Nu eet ik met kerst
+een eiwitrijke lunch.
+Lekker verzadigd.
+En de hele week ervoor
+spaar ik een beetje calorieën.
+Deel 5 morgen.
+```
+±50 woorden, ±15 s. Hook in beeld: "Hongerig naar het [kerstdiner]?" · sub "Grip op kerst · deel 4". Grote woorden: GROOTSTE FOUT · SPAREN.
+Beelden (letterlijk): volle kersttafel/diner bij "zwaar diner" (nieuwe foto, niet die van deel 2), eiwitrijke lunch bij "eiwitrijke lunch". Labels glas-pil: "aan één stuk door", "verzadigd".
+
+- Losse tip-video (geen kerst): "Calorieën op, trek in zoet" — Wes' eigen moment 2026-12-15 (MacroFactor 3303/3329). Nog interviewen: wat deed hij ermee, wat pakte hij vroeger, vast trucje.
+
 ## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
 - C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).
 - C2 "Strakke shirts": hield van strakke kleding, tot hij het niet meer aan wou.
