@@ -646,6 +646,30 @@ Beelden (letterlijk): volle kersttafel/diner bij "zwaar diner" (nieuwe foto, nie
 
 - Losse tip-video (geen kerst): "Calorieën op, trek in zoet" — Wes' eigen moment 2026-12-15 (MacroFactor 3303/3329). Nog interviewen: wat deed hij ermee, wat pakte hij vroeger, vast trucje.
 
+### C9 · Van nul naar grip dag 25 · "Waarvoor doe je het allemaal?" (tweegesprek met de oude gewoonte) · klaar (interview 2026-12-18, Wes' eigen woorden)
+```
+▶ links, lui achterover
+Waarvoor doe je het
+allemaal?
+Je bent toch goed
+bezig geweest.
+▶ rechts, rechtop
+Ja. En dat wil ik blijven.
+▶ links
+Eén dagje overslaan
+kan best.
+▶ rechts
+Dat zei je gisteren ook.
+▶ wijs naar de lens
+Die stem komt als je
+even afwijkt.
+Ik kijk dan zo'n filmpje
+als dit.
+Net als jij nu.
+```
+±45 woorden, ±14 s. Hook in beeld: "Waarvoor doe je het [allemaal]?" · sub "Van nul naar grip dag 25". Loop: "…Net als jij nu. / Waarvoor doe je het allemaal?"
+Montage: links = gewoonte (grijze tint/label "oude ik"), rechts = Wes (kleur/label "ik"). Grote woorden: GISTEREN OOK · JIJ NU.
+
 ## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
 - C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).
 - C2 "Strakke shirts": hield van strakke kleding, tot hij het niet meer aan wou.
