@@ -99,7 +99,9 @@ export const Main: React.FC<Storyboard> = (sb) => {
     width: "100%",
     height: "100%",
     objectFit: "cover",
-    filter: s.filter + (pers?.filter ?? "") + (cf.blur ? ` blur(${cf.blur.toFixed(1)}px)` : ""),
+    filter: s.filter + (pers?.filter ?? "") + (cf.blur ? ` blur(${cf.blur.toFixed(1)}px)` : "") +
+      // grade: per tijdvak een extra filter, bv. de "oude ik" grauw in een tweegesprek
+      (((sb as any).grade ?? []).find((g: any) => t >= g.start && t < g.end)?.filter ? " " + ((sb as any).grade.find((g: any) => t >= g.start && t < g.end).filter) : ""),
     transform: `translateY(${jolt}px) scale(${z * (pers?.scale ?? 1) * (lv?.scale ?? 1) * cf.scale * (jolt ? 1.02 : 1)}) rotate(${pers?.rotate ?? 0}deg)`,
     transformOrigin: cf.origin ?? (lv ? `${lv.ox}px ${lv.oy}px` : "50% 42%"),
   };
