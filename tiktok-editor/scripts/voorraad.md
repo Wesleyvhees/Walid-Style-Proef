@@ -670,6 +670,30 @@ Net als jij nu.
 ±45 woorden, ±14 s. Hook in beeld: "Waarvoor doe je het [allemaal]?" · sub "Van nul naar grip dag 25". Loop: "…Net als jij nu. / Waarvoor doe je het allemaal?"
 Montage: links = gewoonte (grijze tint/label "oude ik"), rechts = Wes (kleur/label "ik"). Grote woorden: GISTEREN OOK · JIJ NU.
 
+### A15 · "Wéér die bami" · elke dag dezelfde bamibak · klaar (interview 2026-12-18, Wes' eigen woorden)
+```
+▶ ACTIE: bamibak al in
+  je hand, voor de lens
+Daar zit hij weer
+met zijn bamibak.
+De zoveelste week
+achter elkaar.
+Ik heb geprobeerd
+af te wisselen.
+Dat werkte wel.
+Maar elke keer nadenken
+wat je wil eten?
+Te veel hoofdpijn.
+▶ ACTIE: tik op de bak
+Saai, zeg je?
+Grow up.
+Consistentie is key.
+Pakken, meal preppen,
+aanpakken.
+▶ ACTIE: deksel eraf, hap
+```
+±42 woorden, ±14 s. Hook in beeld: "Wéér die [bami]" · sub "Slimmer 2.0" of los (vervolg op de bami-video). Grote woorden: HOOFDPIJN · GROW UP. Loop: "…aanpakken. / Daar zit hij weer met zijn bamibak."
+
 ## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
 - C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).
 - C2 "Strakke shirts": hield van strakke kleding, tot hij het niet meer aan wou.
