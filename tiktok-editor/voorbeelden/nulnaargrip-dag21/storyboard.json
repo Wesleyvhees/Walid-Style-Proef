@@ -1,0 +1,17 @@
+{
+ "title": "Van nul naar grip dag 21",
+ "template": "nulnaargrip",
+ "video": "cut.mp4",
+ "captions": {"highlight": ["zin", "structuur", "twee", "minuten", "klein", "gewoon"], "maxChars": 15},
+ "sfx": [{"fx": "click", "at": 1.5}],
+ "zooms": [
+  {"start": 2.78, "end": 3.55, "to": 1.10, "ease": "punch"},
+  {"start": 10.57, "end": 12.25, "to": 1.06, "ease": "in"}
+ ],
+ "beats": [
+  {"type": "hook", "start": 0.0, "end": 3.7, "text": "Ga maar [2 minuten]", "sub": "Van nul naar grip dag 21", "size": 104, "sfx": "whoosh", "note": "Enige tekst in seconde 0-1 (1% #2); pill komt na 1,1 s"},
+  {"type": "pop", "look": "impact", "start": 5.916, "end": 6.9, "text": "2 MINUTEN", "size": 175, "y": 430, "sfx": "tick", "note": "Groot woord 1 van 2, klok-tik i.p.v. boem"},
+  {"type": "pop", "look": "impact", "start": 7.857, "end": 9.2, "text": "KLEIN", "size": 210, "y": 430, "shrink": 0.5, "sfx": "boom", "note": "Groot woord 2 van 2, krimpt na de klap"},
+  {"type": "volgstempel", "start": 10.6, "end": 12.6, "y": 330, "x": 450, "width": 560, "note": "Op 'Dus de volgende keer', loopt door in de hook"}
+ ]
+}
