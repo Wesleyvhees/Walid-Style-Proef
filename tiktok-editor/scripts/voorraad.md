@@ -694,6 +694,9 @@ aanpakken.
 ```
 ±42 woorden, ±14 s. Hook in beeld: "Wéér die [bami]" · sub "Slimmer 2.0" of los (vervolg op de bami-video). Grote woorden: HOOFDPIJN · GROW UP. Loop: "…aanpakken. / Daar zit hij weer met zijn bamibak."
 
+### A16 · "Een kleine eyeopener: 1,5 liter cola per dag" · opgenomen & bewerkt 2026-12-19 (los, binnen, fles in de hand; Wes nam op zonder het interview te beantwoorden)
+Feiten: cola 42 kcal/100 ml → 1,5 l = 630 kcal/dag = 4.410 kcal/week. Wes: "ik dronk vroeger ruim 1,5 liter normale cola per dag… ruilde ik hem in voor zero en water".
+
 ## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
 - C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).
 - C2 "Strakke shirts": hield van strakke kleding, tot hij het niet meer aan wou.
