@@ -70,6 +70,9 @@ Per video 5–7 van deze momenten, nooit twee tegelijk. Referentie: Slimmer dag 
 - **Eigen B-roll (E1):** clips van Wes in Drive-map "Tiktok B-roll" (zoek met search_files); gebruik ze als tussenbeeld in plaats van
   stockfoto's waar het past. **Eigen foto's (E2):** map "Wes fotos" (submap van Tiktok Rauw, zodat de downloadlink werkt); nooit in git.
 
+## Visie-check bij elk beeld (Wes 2026-12-19: "je bent slim genoeg, daar moet ik je niet elke keer op sturen")
+Vóór het renderen elk beeld langs: past het bij Wes' visie als gewichtsconsulent? Neutraal voorbeeld = gezond, gebalanceerd bord; fastfood/snoep alleen als de tekst letterlijk over die fout gaat. Twijfel → vervangen, niet vragen.
+
 ## Leren (altijd, bij elke video)
 
 - **Vóór het bewerken** lees je `tiktok-editor/kennis/lessen.md` (feedback van Wes, nieuwste eerst) en
