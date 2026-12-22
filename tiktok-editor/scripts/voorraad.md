@@ -697,6 +697,29 @@ aanpakken.
 ### A16 · "Een kleine eyeopener: 1,5 liter cola per dag" · opgenomen & bewerkt 2026-12-19 (los, binnen, fles in de hand; Wes nam op zonder het interview te beantwoorden)
 Feiten: cola 42 kcal/100 ml → 1,5 l = 630 kcal/dag = 4.410 kcal/week. Wes: "ik dronk vroeger ruim 1,5 liter normale cola per dag… ruilde ik hem in voor zero en water".
 
+### K5 · Grip op kerst deel 5 · Proost op kerst · klaar (interview 2026-12-22, Wes' eigen woorden)
+```
+▶ ACTIE: glas zero omhoog
+  naar de lens
+Proost.
+Op een zero.
+Vroeger dronk ik met kerst
+alles waar alcohol in zat.
+Maakte me niks uit.
+Zes glazen wijn?
+Ruim 500 calorieën.
+▶ ACTIE: tik op het glas
+Dit jaar drink ik
+geen alcohol.
+Niet met kerst.
+Niet met oud en nieuw.
+Dat is mijn regel.
+▶ ACTIE: wijs naar de lens
+Wat is die van jou?
+Deel 6 morgen.
+```
+±48 woorden, ±15 s. Hook in beeld: "Proost op [kerst]?" · sub "Grip op kerst · deel 5". Grote woorden: 500 (teller kcal) · GEEN ALCOHOL. Feit: glas wijn 150 ml ±85–100 kcal → 6 glazen ruim 500. Beeld: glas zero bij "zero" (zijn eigen glas), wijnglazen bij "zes glazen wijn". Loop: "…Deel 6 morgen. / Proost."
+
 ## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
 - C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).
 - C2 "Strakke shirts": hield van strakke kleding, tot hij het niet meer aan wou.
