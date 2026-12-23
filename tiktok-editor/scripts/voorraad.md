@@ -670,29 +670,32 @@ Net als jij nu.
 ±45 woorden, ±14 s. Hook in beeld: "Waarvoor doe je het [allemaal]?" · sub "Van nul naar grip dag 25". Loop: "…Net als jij nu. / Waarvoor doe je het allemaal?"
 Montage: links = gewoonte (grijze tint/label "oude ik"), rechts = Wes (kleur/label "ik"). Grote woorden: GISTEREN OOK · JIJ NU.
 
-### A15 · "Wéér die bami" · elke dag dezelfde bamibak · klaar (interview 2026-12-18, Wes' eigen woorden)
+### A15 · "Wéér die bami" · elke dag dezelfde bamibak · klaar v2 (interview 2026-12-18, Wes' eigen woorden; aangescherpt 2026-12-23)
 ```
-▶ ACTIE: bamibak al in
-  je hand, voor de lens
-Daar zit hij weer
-met zijn bamibak.
+▶ ACTIE: bamibak OPEN, dicht
+  voor de lens
+"Daar zit hij weer
+met zijn bamibak."
+Klopt.
 De zoveelste week
 achter elkaar.
 Ik heb geprobeerd
 af te wisselen.
-Dat werkte wel.
-Maar elke keer nadenken
-wat je wil eten?
+Maar elke dag nadenken
+wat je gaat eten?
 Te veel hoofdpijn.
 ▶ ACTIE: tik op de bak
+Zelfde eten.
+Zelfde structuur.
 Saai, zeg je?
 Grow up.
 Consistentie is key.
-Pakken, meal preppen,
-aanpakken.
-▶ ACTIE: deksel eraf, hap
+Gewoon meal preppen
+en aanpakken.
+▶ ACTIE: neem een hap, kauw rustig
 ```
-±42 woorden, ±14 s. Hook in beeld: "Wéér die [bami]" · sub "Slimmer 2.0" of los (vervolg op de bami-video). Grote woorden: HOOFDPIJN · GROW UP. Loop: "…aanpakken. / Daar zit hij weer met zijn bamibak."
+±45 woorden, ±15 s. Hook in beeld: "Wéér die [bami]". Grote woorden: HOOFDPIJN · GROW UP. Loop: "…en aanpakken. / Daar zit hij weer met zijn bamibak."
+v2-wijzigingen: citaat + "Klopt." (duidelijk dat het een reactie van kijkers is), "Dat werkte wel" eruit (zwakte de kern af), "Zelfde eten. Zelfde structuur." (Wes' eigen woorden = de echte tip), bak vanaf 0 s open (geen deksel-eraf aan het eind = geen tegenstrijdigheid), slot "Gewoon meal preppen en aanpakken" (Wes letterlijk).
 
 ### A16 · "Een kleine eyeopener: 1,5 liter cola per dag" · opgenomen & bewerkt 2026-12-19 (los, binnen, fles in de hand; Wes nam op zonder het interview te beantwoorden)
 Feiten: cola 42 kcal/100 ml → 1,5 l = 630 kcal/dag = 4.410 kcal/week. Wes: "ik dronk vroeger ruim 1,5 liter normale cola per dag… ruilde ik hem in voor zero en water".
