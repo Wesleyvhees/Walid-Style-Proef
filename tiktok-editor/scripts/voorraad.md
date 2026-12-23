@@ -773,6 +773,27 @@ Welke ga jij proberen?
 v1 afgekeurd ("die tekst klopt niet"): tips zeiden niet WAAROM ze helpen tegen trek, tip 3 klonk als mislukking. Les: bij een tips-lijst moet elke tip = actie + waarom het helpt, in één logische zin.
 Bronnen: tip 1 = deel 4 ("hongerig aan tafel… geen rem") · tip 2 = bamibak (structuur) · tip 3 = MacroFactor-moment.
 
+### A19 · Identiteit #1 "Een zeldzaam soort mens" · voorstel, wacht op interview (2026-12-23, format: identiteit 1x/week, ochtendslot)
+```
+▶ ACTIE: kijk recht in de lens,
+  rustig
+Er is een zeldzaam soort mens.
+Die na een slechte dag
+gewoon weer begint.
+Geen nieuwe maandag.
+Geen "dat doe ik morgen wel".
+En het verschil?
+Alleen de eerste keer terug
+is zwaar.
+Daarna gaat het vanzelf.
+Ben jij dat?
+Stuur dit naar iemand die dat is.
+```
+±47 woorden, ±15 s. Hook in beeld: "Een zeldzaam soort [mens]". Deel-zin groot: "Gewoon weer begint". Reloop: "En het verschil?" (pop/zoom). Loop: "…iemand die dat is." → "Er is een zeldzaam soort mens." Doel: delen (identiteit).
+Bronnen: "dat doe je morgen wel" (drempel, 2026-12-15) · "als we de eerste keer weer waren gegaan, konden we daarna gewoon structureel doorpakken" (vriendin, 2026-12-15).
+Visie-check: inclusief (iedereen kan dit worden), geen neerkijken, geen hustle.
+Vragen: 1. Wat was je laatste slechte dag en wat deed je de dag erna? 2. Begon jij vroeger altijd "maandag opnieuw"? 3. Wie is voor jou zo'n mens, of ben jij het nu zelf?
+
 ## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
 - C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).
 - C2 "Strakke shirts": hield van strakke kleding, tot hij het niet meer aan wou.

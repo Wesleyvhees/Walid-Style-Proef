@@ -19,6 +19,9 @@ Gebaseerd op een video over 21 video's/week met Claude, aangepast aan ons: **2 p
 - **Max 3–4 effectmomenten** naast hook en volgstempel; liever één sterk beeldmoment dan zes effecten. QA meldt >16 s en >4 effecten.
 - Referentie: beste video ooit "30 minuten lopen" (±7.000): kort, één getal, alledaags zoekbaar onderwerp.
 
+## Identiteit-video (1x per week, ochtendslot, 2026-12-23)
+Praat tegen wie de kijker is of wil zijn ("Er is een zeldzaam soort mens…"), uit Wes' eigen ervaring, eindig met een deel-zin ("Stuur dit naar iemand die dat is"). Inclusief en rustig: nooit neerkijken op wie het nog niet lukt, geen hustle. Meten: gedeeld in de Analyse.
+
 ## Script 3-check (bij elk script, vóór versturen)
 1. **Klopt elk feit?** Getallen met bron of berekening (bv. MET-tabel, op Wes' gewicht 78 kg / 1,83 m). Twijfel = weglaten of vragen.
 2. **Wekt het interesse?** Hook = herkenbaar probleem of verrassend getal in seconde 0–1, één kern, loop terug naar de hook.
