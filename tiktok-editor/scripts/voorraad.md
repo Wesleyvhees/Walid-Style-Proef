@@ -753,24 +753,26 @@ bij mijn doelen.
 ±65 woorden, ±20 s. Hook in beeld: "Wat verbrandt het [meest]?". Lijst die oploopt (labels per activiteit met kcal), teller "20.000 stappen" (echt getal, 1% #8). Grote woorden: DAT DACHT IK OOK · teller. 110 kilo alleen gesproken/ondertitel (Wes ok), niet in hook/cover.
 Feiten (Compendium of Physical Activities, MET × kg × uur, Wes 78 kg / 1,83 m, 30 min, bruto): wandelen 5 km/u 3,5 MET → 137 · zwemmen crawl rustig 5,8 → 226 · fietsen 16–19 km/u 6,8 → 265 · roeien gemiddeld 7,0 → 273 · hardlopen 10 km/u 9,8 → 382 · touwtjespringen gemiddeld 11,8 → 460. Stappen: pas ±0,76 m (1,83 m × 0,415) → 5 km/u ≈ 6.600 stappen/uur → 273 kcal/u bij 78 kg = ±0,041 kcal/stap → 15.000 ≈ 620, 20.000 ≈ 830 kcal (bruto). Uur hardlopen 10 km/u = 764 kcal → "net zoveel". Beschrijving: "± bij 78 kg (mijn gewicht)".
 
-### A18 · "3 dingen tegen trek in zoet" · voorstel, wacht op interview (2026-12-23, format: genummerd lijstje)
+### A18 · "3 dingen tegen trek in zoet" · klaar (2026-12-23; Wes: "vul het zelf maar in" → ingevuld uit eerdere letterlijke antwoorden)
 ```
 ▶ ACTIE: 3 vingers omhoog
   naar de lens
 3 dingen die mij helpen
 tegen trek in zoet.
-Eén: ik hou elke dag
-ruimte voor iets zoets.
-Dan hoef ik niks te verbieden.
-Twee: ik eet elke dag hetzelfde.
-Minder keuzes, minder trek.
+Eén: nooit hongerig aan tafel.
+Een eiwitrijke lunch,
+lekker verzadigd.
+Twee: elke dag hetzelfde eten.
+Geen keuzes, geen gedoe.
 En drie werkt het best:
-[WES: wat hij doet bij trek na het eten]
+plan je zoet in.
+Budget op en dan trek?
+Dat overkwam mij laatst ook.
 Welke ga jij proberen?
 ```
-±45–50 woorden, ±16 s (lijstje mag iets boven 15 s: de nummers houden vast). Hook in beeld: "3 dingen tegen trek in [zoet]". Labels per tip (1. Ruimte voor zoet · 2. Elke dag hetzelfde · 3. …). Reloop: "En drie werkt het best". Loop: "Welke ga jij proberen?" → "3 dingen…".
-3-check: feit = alleen eigen ervaring, geen claims · interesse = herkenbaar zoekprobleem (trek in zoet) · beginner = 3 simpele acties.
-Vragen: 1. Hoeveel ruimte hou je voor zoet en wat neem je dan meestal? 2. Merk je dat elke dag hetzelfde eten je trek minder maakt, hoe? 3. Wat doe jij als je na het eten trek krijgt?
+±50 woorden, ±16 s (genummerd lijstje). Hook in beeld: "3 dingen tegen trek in [zoet]". Labels (glas-pil) per tip: "1. Eiwitrijke lunch" · "2. Elke dag hetzelfde" · "3. Plan je zoet in". Reloop: "En drie werkt het best" (pop/zoom). Loop: "Welke ga jij proberen?" → "3 dingen…". Geen "calorieën" gesproken (ë in ondertitels) → "budget".
+Bronnen (wes-ervaringen.md): tip 1 = deel 4 ("als ik hongerig aan tafel kwam had ik geen rem" + eiwitrijke verzadigde lunch) · tip 2 = bamibak ("elke keer nadenken… te veel hoofdpijn") · tip 3 = MacroFactor 2026-12-15 ("geen calorieën meer maar crave naar zoet"). "Plan je zoet in" is de les daaruit: Wes laten bevestigen bij opname.
+3-check: feit = eigen ervaring · interesse = zoekprobleem trek in zoet · beginner = 3 simpele acties.
 
 ## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
 - C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).
