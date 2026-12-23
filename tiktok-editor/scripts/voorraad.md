@@ -720,6 +720,32 @@ Deel 6 morgen.
 ```
 ±48 woorden, ±15 s. Hook in beeld: "Proost op [kerst]?" · sub "Grip op kerst · deel 5". Grote woorden: 500 (teller kcal) · GEEN ALCOHOL. Feit: glas wijn 150 ml ±85–100 kcal → 6 glazen ruim 500. Beeld: glas zero bij "zero" (zijn eigen glas), wijnglazen bij "zes glazen wijn". Loop: "…Deel 6 morgen. / Proost."
 
+### A17 · "Wat verbrandt het meest?" · 6 activiteiten + wandelen wint · klaar (Wes' idee + interview 2026-12-23)
+```
+▶ ACTIE: wijs naar de lens
+Wat verbrandt het meest
+in 30 minuten?
+Wandelen: 140.
+Zwemmen: 230.
+Fietsen: 270.
+Roeien: 280.
+Hardlopen: 390.
+Touwtjespringen: 470.
+Dus hoe harder,
+hoe beter?
+▶ ACTIE: schud je hoofd
+Dat dacht ik ook.
+Op 110 kilo begon ik
+meteen met rennen.
+Nu loop ik 15.000
+tot 20.000 stappen.
+Elke dag.
+Zo kom ik sneller
+bij mijn doelen.
+```
+±55 woorden, ±18 s. Hook in beeld: "Wat verbrandt het [meest]?". Lijst die oploopt (labels per activiteit met kcal), teller "20.000 stappen" (echt getal, 1% #8). Grote woorden: DAT DACHT IK OOK · teller. 110 kilo alleen gesproken/ondertitel (Wes ok), niet in hook/cover.
+Feiten (Compendium of Physical Activities, MET × kg × uur, 80 kg, 30 min, bruto): wandelen 5 km/u 3,5 MET → 140 · zwemmen crawl rustig 5,8 → 230 · fietsen 16–19 km/u 6,8 → 270 · roeien gemiddeld 7,0 → 280 · hardlopen 10 km/u 9,8 → 390 · touwtjespringen gemiddeld 11,8 → 470. Beschrijving: "± bij 80 kg".
+
 ## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
 - C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).
 - C2 "Strakke shirts": hield van strakke kleding, tot hij het niet meer aan wou.
