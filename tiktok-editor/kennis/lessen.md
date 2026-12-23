@@ -3,6 +3,9 @@
 Elke keer dat Wes feedback geeft, komt hier een regel bij (nieuwste bovenaan). Lees dit vóór elke bewerking.
 Formaat: datum · video · wat Wes zei → wat de regel nu is.
 
+- 2026-12-23 · Weer die bami · "typ nooit meer met streepjes op de e" → nooit é/è/ë/ê in tekst in beeld, cover, beschrijving of hashtags (Weer, niet Wéér). QA en `tt.py cover` waarschuwen.
+- 2026-12-23 · Weer die bami · "ik wil niet dezelfde stijl, ik wil een verbeterde stijl" → 1% #10: elke video minstens één effect dat de vorige van dat onderwerp nog niet had.
+
 - 2026-12-19 · Eyeopener cola · ik liet bij "een hele maaltijd" een burger met friet zien. Wes: "dat staat tegenover mijn visie… zulke dingen moet je zelf kunnen ondervinden, niet dat ik jou elke keer moet sturen" → **Visie-check bij elk beeld (zelf, vóór renderen):** elk beeld laat zien wat Wes als gewichtsconsulent zou aanraden, tenzij de tekst letterlijk over de fout gaat (cola, snoep, kersttafel 'helemaal los'). Een neutraal voorbeeld ('een maaltijd') = een gezond, gebalanceerd bord (eiwit + groente + koolhydraat), nooit fastfood en niet gefrituurd; Wes' voorbeeld: "gehakt met zoete aardappel, paprikaatjes erbij… een goede voedzame maaltijd". Vraag bij elk beeld: zou Wes dit zelf aanraden of is het de fout waar hij het over heeft? Anders vervangen.
 
 - 2026-12-15 · Grip op kerst deel 3 · FYP-risico "110 kilo" in de ondertitels voorgelegd, Wes: "laat het maar staan" → zijn eigen gesproken getal (110 kilo) mag in de ondertitels blijven; wel nog steeds niet in hook, cover, grote tekst of hashtags. QA-melding blijft, gewoon kort noemen.

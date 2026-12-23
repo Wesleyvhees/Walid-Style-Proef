@@ -1098,6 +1098,8 @@ def cmd_cover(a):
     # 1% #9 (2026-12-23): [accent] zoals in de hook -> kernwoord groen op de cover, haakjes nooit letterlijk
     acc = {re.sub(r"[^\w]", "", w_) for seg in re.findall(r"\[([^\]]+)\]", a.title.upper()) for w_ in seg.split()}
     title = re.sub(r"[\[\]]", "", a.title.upper())
+    if re.search(r"[ÉÈËÊ]", title):
+        print("  ⚠ accent op de E in de covertitel (Wes 2026-12-23: nooit streepjes op de e) → schrijf zonder accent")
     size = 150
     while size > 70:
         F = ImageFont.truetype(font, size) if font else ImageFont.load_default()

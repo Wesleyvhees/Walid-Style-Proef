@@ -19,3 +19,4 @@ Bij de volgende video checken: is de vorige 1% gelukt? → kolom "Gecheckt".
 - Per video één ding testen en na 48 uur de kijkgrafiek vergelijken (titel-de-hele-video loopt al).
 - Botsingen hook/pop zelf laten zien door de QA (nu alleen in de stills).
 - **#9 (2026-12-23, Wat verbrandt het meest) · cover leert [accent]** — Probleem: `tt.py cover --title "…[meest]?"` zette de haakjes letterlijk op de cover. Nu: woorden tussen [ ] worden groen (#A3B462) zoals in de hook, haakjes verdwijnen altijd. Getest: "Wat verbrandt|het [meest]?" → MEEST? groen. ✅
+- **#10 (2026-12-23, Weer die bami) · elke video minstens één nieuw effect** — Wes: "ik wil niet dezelfde stijl, ik wil een verbeterde stijl". Nu: vóór de storyboard de vorige video van hetzelfde onderwerp/serie erbij pakken en minstens één effect kiezen dat daar nog niet in zat (bv. bami: reactie-hook, habitgrid, gedachtewolk met crack, checklist i.p.v. zoekbalk + kinetic). Nooit een kopie. ✅

@@ -116,6 +116,10 @@ export function qa(sb) {
   const lost = (sb.words ?? []).filter((w) => hidden.some((h) => w.s >= h.start && w.s < h.end)).map((w) => w.w);
   if (lost.length) report.push(`ondertitels verborgen bij: "${lost.join(" ")}" (door ${hidden.map((h) => h.type).join(", ")})`);
   for (const w of sb.words ?? []) if (/^(één|eén|éen)\b/i.test(w.w)) report.push(`'${w.w}' @${w.s}s wordt 'een' in de ondertitels`);
+  // Wes 2026-12-23: "typ nooit meer met streepjes op de e" -> geen é/è/ë/ê in tekst in beeld (Weer, niet Wéér)
+  { const keys = ["text","sub","headline","comment","title","label","value","unit"];
+    for (const b of sb.beats ?? []) { for (const k of keys) { const v = b[k]; if (typeof v === "string" && /[éèëê]/i.test(v)) report.push(`Accent op de e in ${b.type}.${k} "${v}" — Wes wil geen streepjes op de e: schrijf zonder accent`); }
+      for (const it of b.items ?? []) if (/[éèëê]/i.test(it.text ?? "")) report.push(`Accent op de e in ${b.type}-item "${it.text}" — schrijf zonder accent`); } }
   // 1% (2026-12-15, kerst deel 3): kilogetal in de ondertitels = FYP-risico (TikTok leest ondertitels mee)
   {
     const ws = sb.words ?? [];
