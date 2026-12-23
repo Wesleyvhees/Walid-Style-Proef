@@ -108,6 +108,7 @@ Vóór het renderen elk beeld langs: past het bij Wes' visie als gewichtsconsule
 - **Altijd een stap beter (1% #10)**: pak de vorige video van hetzelfde onderwerp/serie erbij en kies minstens één effect dat daar nog niet in zat; nooit een kopie van een oude stijl.
 - **Geen accenten op de e (Wes 2026-12-23)**: nergens é/è/ë/ê (Weer, niet Wéér) in beeld, cover, beschrijving of hashtags; QA meldt het.
 - **Contentmachine (2026-12-23)**: werk volgens `kennis/contentmachine.md`: zondag weekplan uit Inspiratie + Analyse, scripts per 2–3 met de **3-check (feit · interesse · beginner)**, batch-opname, review via de review-app, en bij elke video het **platformpakket TikTok + Instagram**.
+- **Reloop (1% #11)**: elk script 1 curiosity reloop op 40–60% (ontbrekend stuk / escalatie / methode / eigen draai), in de montage een pop of zoom-punch op die zin; zie `kennis/contentmachine.md`.
 - **Max 2 grote woorden per video** (1% #1): `pop` impact/big, `kinetic` en tekst-`flyin` tellen mee; QA meldt het als het er
   meer zijn. De rest van het tempo komt uit Wes' acties, snelle knippen en bewijs; boem-geluid alleen bij die 2.
 

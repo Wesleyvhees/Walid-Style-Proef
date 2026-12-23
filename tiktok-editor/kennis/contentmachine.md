@@ -15,6 +15,7 @@ Gebaseerd op een video over 21 video's/week met Claude, aangepast aan ons: **2 p
 ## Script 3-check (bij elk script, vóór versturen)
 1. **Klopt elk feit?** Getallen met bron of berekening (bv. MET-tabel, op Wes' gewicht 78 kg / 1,83 m). Twijfel = weglaten of vragen.
 2. **Wekt het interesse?** Hook = herkenbaar probleem of verrassend getal in seconde 0–1, één kern, loop terug naar de hook.
+   - **Reloop (1% #11, 2026-12-23):** elk script krijgt precies **1 curiosity reloop** rond 40–60% van de video, in Wes' eigen woorden. Soorten: *ontbrekend stuk* ("Maar dit vertelt niemand je." · "Eén ding vergeten de meeste mensen.") · *escalatie* ("Maar dat is nog niet het ergste." · "En nu komt het.") · *methode* ("Zo doe ik het precies." · "Dit is wat het laat werken."). Of een eigen draai ("Dat dacht ik ook." · "Saai, zeg je?"). Max 1 per video (rustig, niet verkoperig). In de montage: pop of zoom-punch op de reloop-zin. Meten: deel bekeken / kijktijd in de wekelijkse Analyse.
 3. **Snapt een beginner het?** Geen vakjargon zonder uitleg, één boodschap, haalbaar advies (visie: gezond, geen crashdieet).
 
 ## Platformpakket (bij elke video)
