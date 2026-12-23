@@ -753,26 +753,25 @@ bij mijn doelen.
 ±65 woorden, ±20 s. Hook in beeld: "Wat verbrandt het [meest]?". Lijst die oploopt (labels per activiteit met kcal), teller "20.000 stappen" (echt getal, 1% #8). Grote woorden: DAT DACHT IK OOK · teller. 110 kilo alleen gesproken/ondertitel (Wes ok), niet in hook/cover.
 Feiten (Compendium of Physical Activities, MET × kg × uur, Wes 78 kg / 1,83 m, 30 min, bruto): wandelen 5 km/u 3,5 MET → 137 · zwemmen crawl rustig 5,8 → 226 · fietsen 16–19 km/u 6,8 → 265 · roeien gemiddeld 7,0 → 273 · hardlopen 10 km/u 9,8 → 382 · touwtjespringen gemiddeld 11,8 → 460. Stappen: pas ±0,76 m (1,83 m × 0,415) → 5 km/u ≈ 6.600 stappen/uur → 273 kcal/u bij 78 kg = ±0,041 kcal/stap → 15.000 ≈ 620, 20.000 ≈ 830 kcal (bruto). Uur hardlopen 10 km/u = 764 kcal → "net zoveel". Beschrijving: "± bij 78 kg (mijn gewicht)".
 
-### A18 · "3 dingen tegen trek in zoet" · klaar (2026-12-23; Wes: "vul het zelf maar in" → ingevuld uit eerdere letterlijke antwoorden)
+### A18 · "3 dingen tegen trek in zoet" · klaar v2, goedgekeurd door Wes (2026-12-23: "ja zo klopt het")
 ```
 ▶ ACTIE: 3 vingers omhoog
   naar de lens
 3 dingen die mij helpen
 tegen trek in zoet.
-Eén: nooit hongerig aan tafel.
-Een eiwitrijke lunch,
-lekker verzadigd.
-Twee: elke dag hetzelfde eten.
-Geen keuzes, geen gedoe.
+Eén: kom nooit hongerig aan tafel.
+Met honger heb je geen rem.
+Twee: eet elke dag hetzelfde.
+Geen twijfel, dus geen gesnaai.
 En drie werkt het best:
-plan je zoet in.
-Budget op en dan trek?
-Dat overkwam mij laatst ook.
+plan je zoet gewoon in.
+Wat in je dag past,
+hoef je niet te verbieden.
 Welke ga jij proberen?
 ```
-±50 woorden, ±16 s (genummerd lijstje). Hook in beeld: "3 dingen tegen trek in [zoet]". Labels (glas-pil) per tip: "1. Eiwitrijke lunch" · "2. Elke dag hetzelfde" · "3. Plan je zoet in". Reloop: "En drie werkt het best" (pop/zoom). Loop: "Welke ga jij proberen?" → "3 dingen…". Geen "calorieën" gesproken (ë in ondertitels) → "budget".
-Bronnen (wes-ervaringen.md): tip 1 = deel 4 ("als ik hongerig aan tafel kwam had ik geen rem" + eiwitrijke verzadigde lunch) · tip 2 = bamibak ("elke keer nadenken… te veel hoofdpijn") · tip 3 = MacroFactor 2026-12-15 ("geen calorieën meer maar crave naar zoet"). "Plan je zoet in" is de les daaruit: Wes laten bevestigen bij opname.
-3-check: feit = eigen ervaring · interesse = zoekprobleem trek in zoet · beginner = 3 simpele acties.
+±45 woorden, ±15 s. Hook in beeld: "3 dingen tegen trek in [zoet]". Labels (glas-pil): "1. Nooit hongerig" · "2. Elke dag hetzelfde" · "3. Plan je zoet in". Reloop: "En drie werkt het best" (pop/zoom). Loop: "Welke ga jij proberen?" → "3 dingen…".
+v1 afgekeurd ("die tekst klopt niet"): tips zeiden niet WAAROM ze helpen tegen trek, tip 3 klonk als mislukking. Les: bij een tips-lijst moet elke tip = actie + waarom het helpt, in één logische zin.
+Bronnen: tip 1 = deel 4 ("hongerig aan tafel… geen rem") · tip 2 = bamibak (structuur) · tip 3 = MacroFactor-moment.
 
 ## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
 - C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).

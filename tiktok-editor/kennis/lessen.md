@@ -3,6 +3,7 @@
 Elke keer dat Wes feedback geeft, komt hier een regel bij (nieuwste bovenaan). Lees dit vóór elke bewerking.
 Formaat: datum · video · wat Wes zei → wat de regel nu is.
 
+- 2026-12-23 · 3 dingen tegen trek in zoet · "die tekst klopt niet" → bij een tips-lijst is elke tip = actie + waarom het helpt tegen het probleem uit de hook; geen losse zinnen over iets anders (gemak) en geen afsluiter die als mislukking klinkt. Vóór versturen elke tip hardop tegen de hook houden.
 - 2026-12-23 · Weer die bami · "typ nooit meer met streepjes op de e" → nooit é/è/ë/ê in tekst in beeld, cover, beschrijving of hashtags (Weer, niet Wéér). QA en `tt.py cover` waarschuwen.
 - 2026-12-23 · Weer die bami · "ik wil niet dezelfde stijl, ik wil een verbeterde stijl" → 1% #10: elke video minstens één effect dat de vorige van dat onderwerp nog niet had.
 
