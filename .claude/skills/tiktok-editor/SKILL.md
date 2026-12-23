@@ -104,6 +104,7 @@ Vóór het renderen elk beeld langs: past het bij Wes' visie als gewichtsconsule
   met eten: eerste regel `▶ ACTIE: eten al in je hand, voor de lens`. Neemt Wes zonder script op, geef dan vooraf een tip voor zin 1.
   Bij het bewerken: komt het voorwerp later dan 1 s in beeld, overweeg een koude opening (het voorwerp-shot 0,5–1 s naar voren knippen) en meld het.
 - **Echt getal bij beweeg-video's (1% #8, 2026-12-20)**: loopband/wandelen/stappen → één `counter` met Wes' echte getal (stappen, minuten, km van display of app; nooit schatten). Onbekend → vóór renderen 1 vraag. Opname-tip: film het display 1 s stil en scherp.
+- **Cover-accent (1% #9)**: `tt.py cover --title "Wat verbrandt|het [meest]?"` → woorden tussen [ ] groen, zelfde kernwoord als de hook; `|` = eigen regelafbreking.
 - **Max 2 grote woorden per video** (1% #1): `pop` impact/big, `kinetic` en tekst-`flyin` tellen mee; QA meldt het als het er
   meer zijn. De rest van het tempo komt uit Wes' acties, snelle knippen en bewijs; boem-geluid alleen bij die 2.
 

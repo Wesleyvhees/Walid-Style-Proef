@@ -18,3 +18,4 @@ Bij de volgende video checken: is de vorige 1% gelukt? → kolom "Gecheckt".
 - Effecten die reageren op Wes' acties (stuur slaan → schud, wijzen → iets verschijnt, gooien → vliegt weg).
 - Per video één ding testen en na 48 uur de kijkgrafiek vergelijken (titel-de-hele-video loopt al).
 - Botsingen hook/pop zelf laten zien door de QA (nu alleen in de stills).
+- **#9 (2026-12-23, Wat verbrandt het meest) · cover leert [accent]** — Probleem: `tt.py cover --title "…[meest]?"` zette de haakjes letterlijk op de cover. Nu: woorden tussen [ ] worden groen (#A3B462) zoals in de hook, haakjes verdwijnen altijd. Getest: "Wat verbrandt|het [meest]?" → MEEST? groen. ✅

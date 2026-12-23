@@ -1095,7 +1095,9 @@ def cmd_cover(a):
     if not font or not os.path.exists(font):
         cands = [f for f in os.listdir(fonts) if re.search(r"(black|heavy|extrabold|bold)", f, re.I) and f.endswith((".ttf", ".otf"))]
         font = os.path.join(fonts, sorted(cands)[0]) if cands else None
-    title = a.title.upper()
+    # 1% #9 (2026-12-23): [accent] zoals in de hook -> kernwoord groen op de cover, haakjes nooit letterlijk
+    acc = {re.sub(r"[^\w]", "", w_) for seg in re.findall(r"\[([^\]]+)\]", a.title.upper()) for w_ in seg.split()}
+    title = re.sub(r"[\[\]]", "", a.title.upper())
     size = 150
     while size > 70:
         F = ImageFont.truetype(font, size) if font else ImageFont.load_default()
@@ -1124,8 +1126,11 @@ def cmd_cover(a):
     d = ImageDraw.Draw(img)
     lh = int(size * 1.02); y0 = 1330 - lh * len(lines) // 2  # onder het gezicht, binnen het 3:4-midden van het raster
     for i, l in enumerate(lines):
-        tw = d.textlength(l, font=F)
-        d.text(((W - tw) / 2, y0 + i * lh), l, font=F, fill=(255, 255, 255), stroke_width=max(4, size // 18), stroke_fill=(0, 0, 0))
+        tw = d.textlength(l, font=F); x = (W - tw) / 2
+        for j, w_ in enumerate(l.split()):
+            col = (163, 180, 98) if re.sub(r"[^\w]", "", w_) in acc else (255, 255, 255)
+            d.text((x, y0 + i * lh), w_, font=F, fill=col, stroke_width=max(4, size // 18), stroke_fill=(0, 0, 0))
+            x += d.textlength(w_ + " ", font=F)
     if a.sub:
         fsz = 42
         Fs = ImageFont.truetype(os.path.join(fonts, "DMMono-Regular.ttf"), fsz)
