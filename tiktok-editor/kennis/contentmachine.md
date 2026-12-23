@@ -1,0 +1,27 @@
+# Contentmachine (Wes 2026-12-23: "richt het zo in en bouw de review-app")
+
+Gebaseerd op een video over 21 video's/week met Claude, aangepast aan ons: **2 per dag (07:00 + 20:00), kwaliteit boven aantal, alles uit Wes' eigen ervaring.**
+
+## Weekritme
+| Wanneer | Wie | Wat |
+|---|---|---|
+| **Zondag** | Wes | Stuurt 2 screenshots: TikTok Studio → **Inspiratie** (wat mensen in zijn niche zoeken) + **Analyse** van de week (per video: weergaven, kijktijd, opgeslagen). |
+| Zondag | Claude | Cijfers in `kijkcijfers.md` · trends + `wes-ervaringen.md` + `voorraad.md` + wat al gepost is (`gebruikte-beelden.json`, voorraad-status) → **weekplan** van 10–14 onderwerpen in `scripts/weekplan.md` (dagmix uit `contentplan.md`). Geen onderwerp dat al gepost is, tenzij als duidelijk vervolg. |
+| Per opnameblok | Claude → Wes | **2–3 scripts tegelijk** (op verzoek), elk met 3 interviewvragen; na de antwoorden aanpassen met zijn letterlijke woorden. |
+| Per opnameblok | Wes | **Batch-opname:** 2–3 video's achter elkaar in één sessie (bv. in de bus), upload naar Tiktok Rauw. |
+| Per video | Claude | Montage (tt.py + studio), stills zelf checken, cover, **platformpakket TikTok + Instagram**, 1%-terugblik. |
+| Per video | Wes | Kijkt de edit in de **review-app** (https://claude.ai/artifact/GDFRBJWVWJY7SNc1A9TQM6), tikt notities aan op tijd, kopieert en plakt de review in de chat → Claude past aan. "Akkoord, posten" = klaar. |
+
+## Script 3-check (bij elk script, vóór versturen)
+1. **Klopt elk feit?** Getallen met bron of berekening (bv. MET-tabel, op Wes' gewicht 78 kg / 1,83 m). Twijfel = weglaten of vragen.
+2. **Wekt het interesse?** Hook = herkenbaar probleem of verrassend getal in seconde 0–1, één kern, loop terug naar de hook.
+3. **Snapt een beginner het?** Geen vakjargon zonder uitleg, één boodschap, haalbaar advies (visie: gezond, geen crashdieet).
+
+## Platformpakket (bij elke video)
+- **TikTok:** vaste SEO-kopieerformaat (beschrijving kort, trefwoorden, ±10 verborgen woorden, 3 hashtags, checklist).
+- **Instagram (Reels):** langere beschrijving met trefwoorden in de tekst, "Sla op voor later 📌", vraag + 👇, 3–5 hashtags; "Ook delen in feed" aan; cover uit camerarol; zelfde final.mp4 (geen TikTok-watermerk). Andere tijd dan TikTok (paar uur ertussen). Profiel: @wes.built.
+- Nergens accenten op de e.
+
+## Wat we bewust NIET overnemen
+- 3 video's per dag / 21 per week: past niet naast werk en het interview-eerst-principe.
+- Meerdere montagesessies tegelijk: niet nodig.

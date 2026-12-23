@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wes review-app</title>
+<meta name="claude:search" content="Een review-app voor korte video's: open een video van je telefoon, speel hem af en tik op elk moment een notitie aan, met snelle knoppen zoals tekst te klein of over gezicht. Je notities staan op tijd gesorteerd en gaan met een knop als tekst naar het klembord. Donker scherm met groene accenten, gemaakt voor de telefoon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0c;--card:#17181a;--line:#2a2b2e;--ink:#f4f4f2;--dim:#9a9b96;--g:#a3b462;--red:#e5484d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:560px;margin:0 auto;padding:16px 16px 120px}
+h1{font:italic 900 40px/1.05 "Barlow Condensed",Inter,sans-serif;text-transform:uppercase;margin:4px 0 2px}
+h1 b{color:var(--g)}
+.sub{color:var(--dim);margin:0 0 14px;font-size:15px}
+button,label.btn{font:600 16px Inter,sans-serif;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:10px 14px;cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.prim{background:var(--g);color:#111;border-color:var(--g);font-weight:800}
+label.btn{display:flex;align-items:center;justify-content:center;gap:8px;border-style:dashed;border-color:var(--g);color:var(--g);min-height:64px}
+#file{position:absolute;opacity:0;width:1px;height:1px}
+.stage{position:relative;background:#000;border-radius:18px;overflow:hidden;margin:12px 0;aspect-ratio:9/16;max-height:62vh;display:none;margin-inline:auto}
+.stage.on{display:block}
+video{width:100%;height:100%;object-fit:contain;display:block;background:#000}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row>button{flex:1}
+.time{font:800 18px Inter;min-width:84px;text-align:center}
+.big{width:100%;font-size:18px;min-height:56px;margin:10px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chips button{flex:none;min-height:40px;padding:8px 12px;font-size:15px;border-radius:999px}
+textarea,input[type=text]{width:100%;font:16px Inter;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px}
+textarea{min-height:72px;resize:vertical}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;display:none}
+.panel.on{display:block}
+ol{list-style:none;padding:0;margin:8px 0}
+li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+li .t{flex:none;font-weight:800;color:var(--g);background:none;border:1px solid var(--g);min-height:36px;padding:4px 10px;border-radius:999px;font-size:14px}
+li .x{flex:none;min-height:36px;padding:4px 12px;color:var(--dim)}
+li p{margin:6px 0 0;flex:1;overflow-wrap:anywhere}
+h2{font:800 18px Inter;margin:18px 0 4px}
+.verdict{display:flex;gap:8px}
+.verdict button{flex:1}
+.verdict button[aria-pressed=true]{background:var(--g);color:#111;border-color:var(--g)}
+.verdict button.no[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 30%)}
+.bar button{display:block;width:100%;max-width:528px;margin:0 auto;min-height:56px;font-size:18px}
+.empty{color:var(--dim);font-size:15px}
+.ok{color:var(--g);text-align:center;font-weight:600;min-height:24px;margin:6px 0 0}
+small{color:var(--dim)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>Review<b>.</b></h1>
+<p class="sub">Kijk je edit, tik een notitie aan op het moment zelf, kopieer alles en plak het in de chat. Je video blijft op je telefoon.</p>
+
+<label class="btn" for="file">▶ Kies een video uit je galerij</label>
+<input id="file" type="file" accept="video/*">
+
+<div class="stage" id="stage"><video id="vid" playsinline controls></video></div>
+
+<div id="ctrl" class="panel" style="background:none;border:0;padding:0">
+  <div class="row">
+    <button id="back" aria-label="Halve seconde terug">−0,5 s</button>
+    <span class="time" id="now">0,0 s</span>
+    <button id="fwd" aria-label="Halve seconde vooruit">+0,5 s</button>
+    <button id="slow">Traag</button>
+  </div>
+  <button class="prim big" id="add">＋ Notitie op <span id="addT">0,0 s</span></button>
+</div>
+
+<div class="panel" id="edit">
+  <strong>Notitie op <span id="editT"></span></strong>
+  <div class="chips" id="chips"></div>
+  <textarea id="txt" placeholder="Wat moet er anders? Bijv. tekst over mijn pet"></textarea>
+  <div class="row" style="margin-top:8px"><button id="cancel">Annuleer</button><button class="prim" id="save">Opslaan</button></div>
+</div>
+
+<div class="panel" id="list">
+  <label for="naam"><small>Naam van de video</small></label>
+  <input type="text" id="naam" placeholder="bijv. Weer die bami">
+  <h2>Notities</h2>
+  <ol id="notes"></ol>
+  <h2>Oordeel</h2>
+  <div class="verdict">
+    <button id="vOk" aria-pressed="false">Akkoord, posten</button>
+    <button id="vNo" class="no" aria-pressed="false">Aanpassen</button>
+  </div>
+  <p class="ok" id="msg" aria-live="polite"></p>
+</div>
+</main>
+<div class="bar" id="bar" style="display:none"><button class="prim" id="copy">Kopieer review voor Claude</button></div>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const vid=$('vid'),chips=['Tekst te klein','Tekst over gezicht','Te snel weg','Te laat','Verkeerd woord','Beeld klopt niet','Geluid te hard','Knip dit eruit','Top zo!'];
+let state={name:'',notes:[],verdict:'',key:''},editT=0,url='';
+const fmt=t=>t.toFixed(1).replace('.',',')+' s';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store=()=>{try{if(state.key)localStorage.setItem('wesreview:'+state.key,JSON.stringify(state))}catch(e){}window.claude?.hot?.snapshot?.(()=>state)};
+const load=k=>{try{const s=JSON.parse(localStorage.getItem('wesreview:'+k)||'null');if(s)return s}catch(e){}return null};
+function render(){
+  $('naam').value=state.name;
+  const n=[...state.notes].sort((a,b)=>a.t-b.t);
+  $('notes').innerHTML=n.length?n.map(x=>`<li><button class="t" data-t="${x.t}">${fmt(x.t)}</button><p>${esc(x.text)}</p><button class="x" data-id="${x.id}" aria-label="Verwijder">✕</button></li>`).join(''):'<li class="empty">Nog geen notities. Tik tijdens het kijken op ＋ Notitie.</li>';
+  $('vOk').setAttribute('aria-pressed',state.verdict==='ok');$('vNo').setAttribute('aria-pressed',state.verdict==='no');
+}
+$('chips').innerHTML=chips.map(c=>`<button data-c="${esc(c)}">${esc(c)}</button>`).join('');
+$('file').addEventListener('change',e=>{
+  const f=e.target.files[0];if(!f)return;
+  if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(f);vid.src=url;
+  const key=f.name+'|'+f.size;
+  state=load(key)||{name:f.name.replace(/\.[^.]+$/,''),notes:[],verdict:'',key};
+  ['stage','ctrl','list'].forEach(i=>$(i).classList.add('on'));$('bar').style.display='block';$('msg').textContent='';
+  render();store();
+});
+vid.addEventListener('timeupdate',()=>{$('now').textContent=fmt(vid.currentTime);$('addT').textContent=fmt(vid.currentTime)});
+$('back').onclick=()=>{vid.currentTime=Math.max(0,vid.currentTime-0.5)};
+$('fwd').onclick=()=>{vid.currentTime=Math.min(vid.duration||0,vid.currentTime+0.5)};
+$('slow').onclick=()=>{vid.playbackRate=vid.playbackRate===1?0.5:1;$('slow').textContent=vid.playbackRate===1?'Traag':'Normaal'};
+$('add').onclick=()=>{vid.pause();editT=Math.round(vid.currentTime*10)/10;$('editT').textContent=fmt(editT);$('txt').value='';$('edit').classList.add('on');$('txt').focus()};
+$('chips').onclick=e=>{const c=e.target.dataset.c;if(!c)return;const t=$('txt');t.value=t.value?t.value+' · '+c:c};
+$('cancel').onclick=()=>$('edit').classList.remove('on');
+$('save').onclick=()=>{const v=$('txt').value.trim();if(!v){$('txt').focus();return}state.notes.push({id:Date.now(),t:editT,text:v});$('edit').classList.remove('on');render();store()};
+$('notes').onclick=e=>{const t=e.target.dataset.t,id=e.target.dataset.id;if(t!==undefined){vid.currentTime=+t;vid.pause()}if(id){state.notes=state.notes.filter(n=>String(n.id)!==id);render();store()}};
+$('naam').addEventListener('input',e=>{state.name=e.target.value;store()});
+$('vOk').onclick=()=>{state.verdict=state.verdict==='ok'?'':'ok';render();store()};
+$('vNo').onclick=()=>{state.verdict=state.verdict==='no'?'':'no';render();store()};
+$('copy').onclick=async()=>{
+  const n=[...state.notes].sort((a,b)=>a.t-b.t);
+  const txt=`Review: ${state.name||'video'}\nOordeel: ${state.verdict==='ok'?'akkoord, posten':state.verdict==='no'?'aanpassen':'nog geen'}\n`+(n.length?n.map(x=>`@${fmt(x.t)} — ${x.text}`).join('\n'):'Geen notities');
+  try{await navigator.clipboard.writeText(txt);$('msg').textContent='Gekopieerd. Plak het in de chat bij Claude.'}
+  catch(e){$('msg').textContent='Automatisch kopieren lukte niet. Houd de tekst hieronder ingedrukt en kopieer hem zelf.';let p=$('fallback');if(!p){p=document.createElement('textarea');p.id='fallback';$('list').appendChild(p)}p.value=txt;p.select()}
+};
+const boot=d=>{if(d&&d.key){state=d}};
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
+}
+</script>
+</body>
+</html>

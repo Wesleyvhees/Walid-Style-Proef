@@ -13,6 +13,9 @@ Regels voor alle soorten: 1% #1 (max 2 grote woorden) en #2 (seconde 0–1: éé
 **Altijd vanuit zijn vak als gewichtsconsulent** (2026-12-01): ook motivatie gaat over eten, gewoontes, terugval of bewegen, met een gezonde en haalbare boodschap; geen hustle (vroeg opstaan, slaap afkeuren, straffen).
 Ook motivatie concreet maken: een herkenbaar moment (snooze, kast open, trainingstas laten staan) i.p.v. een begrip.
 
+## Weekritme vanaf 2026-12-23
+Zie `kennis/contentmachine.md` (zondag weekplan, batch-opname, review-app, TikTok + Instagram).
+
 ## Vaste planning vanaf 2026-12-10 (Wes: "twee per dag, vaste tijden, vaste onderwerpen")
 - **07:00 · Van nul naar grip** (motivatie, kort, een actie voor die dag). Doorlopend, geen einddatum.
 - **20:00 · eerst de lopende series afmaken tot dag 30**, daarna eigen verhaal (avond, rustiger en eerlijker).
