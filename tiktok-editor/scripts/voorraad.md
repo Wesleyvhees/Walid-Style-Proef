@@ -670,7 +670,7 @@ Net als jij nu.
 ±45 woorden, ±14 s. Hook in beeld: "Waarvoor doe je het [allemaal]?" · sub "Van nul naar grip dag 25". Loop: "…Net als jij nu. / Waarvoor doe je het allemaal?"
 Montage: links = gewoonte (grijze tint/label "oude ik"), rechts = Wes (kleur/label "ik"). Grote woorden: GISTEREN OOK · JIJ NU.
 
-### A15 · "Wéér die bami" · elke dag dezelfde bamibak · klaar v2 (interview 2026-12-18, Wes' eigen woorden; aangescherpt 2026-12-23)
+### A15 · "Wéér die bami" · elke dag dezelfde bamibak · opgenomen & bewerkt 2026-12-23 (verbeterde stijl: reactie-hook, raster, gedachtewolk, checklist) · v2 (interview 2026-12-18, Wes' eigen woorden; aangescherpt 2026-12-23)
 ```
 ▶ ACTIE: bamibak OPEN, dicht
   voor de lens

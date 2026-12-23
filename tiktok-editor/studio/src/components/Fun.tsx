@@ -142,7 +142,7 @@ export const HabitGrid: React.FC<{ beat: any }> = ({ beat }) => {
         })}
       </div>
       <div style={{ ...fontCss("sans"), marginTop: 22, height: 56, fontSize: 42, fontWeight: 800, color: missOn ? "#fff" : "transparent" }}>
-        <span style={{ color: RED }}>1 dag gemist</span> = <span style={{ color: G }}>{beat.verdict ?? "maakt bijna niks uit"}</span>
+        {missOn ? <><span style={{ color: RED }}>1 dag gemist</span> = <span style={{ color: G }}>{beat.verdict ?? "maakt bijna niks uit"}</span></> : null}
       </div>
       {beat.source ? <div style={{ ...fontCss("mono"), fontSize: 24, color: "rgba(255,255,255,0.5)", marginTop: 6 }}>{beat.source}</div> : null}
     </div>
