@@ -120,6 +120,11 @@ export function qa(sb) {
   { const keys = ["text","sub","headline","comment","title","label","value","unit"];
     for (const b of sb.beats ?? []) { for (const k of keys) { const v = b[k]; if (typeof v === "string" && /[éèëê]/i.test(v)) report.push(`Accent op de e in ${b.type}.${k} "${v}" — Wes wil geen streepjes op de e: schrijf zonder accent`); }
       for (const it of b.items ?? []) if (/[éèëê]/i.test(it.text ?? "")) report.push(`Accent op de e in ${b.type}-item "${it.text}" — schrijf zonder accent`); } }
+  // 1% #12 (2026-12-23): standaard 10–15 s (kortste video's houden 70–78% vast, 22–34 s maar ±20%) en max 3 effectmomenten
+  { const ws = sb.words ?? []; const dur = ws.length ? ws[ws.length - 1].e : 0;
+    if (dur > 16) report.push(`Lengte ${dur.toFixed(1)} s — standaard is 10–15 s (1% #12): knip naar één punt of maak er twee video's van`);
+    const fx = (sb.beats ?? []).filter(b => !["hook","volgstempel"].includes(b.type)).length;
+    if (fx > 4) report.push(`${fx} effectmomenten — max 3–4 in een korte video (1% #12): liever één sterk beeldmoment`); }
   // 1% (2026-12-15, kerst deel 3): kilogetal in de ondertitels = FYP-risico (TikTok leest ondertitels mee)
   {
     const ws = sb.words ?? [];

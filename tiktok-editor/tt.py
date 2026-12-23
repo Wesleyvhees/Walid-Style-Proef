@@ -962,6 +962,8 @@ def cmd_voorraadcheck(a):
     said = [key(w["w"]) for w in W]
     sm = difflib.SequenceMatcher(a=script, b=said, autojunk=False)
     print(f"Voorraad-check {blok[0][4:]}\n  {round(sm.ratio() * 100)}% gelijk · script {len(script)} woorden, gezegd {len(said)}")
+    if len(script) > 45:
+        print(f"  ⚠ script {len(script)} woorden ≈ {len(script) / 3.2:.0f} s: standaard is 10–15 s (max ±45 woorden, 1% #12)")
     extra = 0.0
     for op, i1, i2, j1, j2 in sm.get_opcodes():
         if op == "equal":

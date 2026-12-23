@@ -12,6 +12,13 @@ Gebaseerd op een video over 21 video's/week met Claude, aangepast aan ons: **2 p
 | Per video | Claude | Montage (tt.py + studio), stills zelf checken, cover, **platformpakket TikTok + Instagram**, 1%-terugblik. |
 | Per video | Wes | Kijkt de edit in de **review-app** (https://claude.ai/artifact/GDFRBJWVWJY7SNc1A9TQM6), tikt notities aan op tijd, kopieert en plakt de review in de chat → Claude past aan. "Akkoord, posten" = klaar. |
 
+## Format (1% #12, 2026-12-23, op basis van kijkcijfers.md)
+- **Standaard 10–15 s (±30–45 woorden), één punt per video.** Data: 12 s → 70–78% bekeken; 22–34 s → ±20%. Meer stof = twee video's.
+- **Seconde 0–1:** de eerste zin is het herkenbare probleem of het verrassende getal, met beweging of een voorwerp in beeld. Geen serienaam, geen aanloop, geen "dag X" als hook.
+- **Onderwerp uit wat mensen zoeken** (Inspiratie-screenshot): zoekbare vraag als titel ("hoeveel stappen per dag…"), niet "dag 25".
+- **Max 3–4 effectmomenten** naast hook en volgstempel; liever één sterk beeldmoment dan zes effecten. QA meldt >16 s en >4 effecten.
+- Referentie: beste video ooit "30 minuten lopen" (±7.000): kort, één getal, alledaags zoekbaar onderwerp.
+
 ## Script 3-check (bij elk script, vóór versturen)
 1. **Klopt elk feit?** Getallen met bron of berekening (bv. MET-tabel, op Wes' gewicht 78 kg / 1,83 m). Twijfel = weglaten of vragen.
 2. **Wekt het interesse?** Hook = herkenbaar probleem of verrassend getal in seconde 0–1, één kern, loop terug naar de hook.
