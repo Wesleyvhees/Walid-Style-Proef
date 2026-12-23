@@ -726,11 +726,11 @@ Deel 6 morgen.
 Wat verbrandt het meest
 in 30 minuten?
 Wandelen: 140.
-Zwemmen: 230.
-Fietsen: 270.
-Roeien: 280.
-Hardlopen: 390.
-Touwtjespringen: 470.
+Zwemmen: 225.
+Fietsen: 265.
+Roeien: 275.
+Hardlopen: 380.
+Touwtjespringen: 460.
 Dus hoe harder,
 hoe beter?
 ▶ ACTIE: schud je hoofd
@@ -748,7 +748,7 @@ Zo kom ik sneller
 bij mijn doelen.
 ```
 ±65 woorden, ±20 s. Hook in beeld: "Wat verbrandt het [meest]?". Lijst die oploopt (labels per activiteit met kcal), teller "20.000 stappen" (echt getal, 1% #8). Grote woorden: DAT DACHT IK OOK · teller. 110 kilo alleen gesproken/ondertitel (Wes ok), niet in hook/cover.
-Feiten (Compendium of Physical Activities, MET × kg × uur, 80 kg, 30 min, bruto): wandelen 5 km/u 3,5 MET → 140 · zwemmen crawl rustig 5,8 → 230 · fietsen 16–19 km/u 6,8 → 270 · roeien gemiddeld 7,0 → 280 · hardlopen 10 km/u 9,8 → 390 · touwtjespringen gemiddeld 11,8 → 470. Stappen: 5 km/u ≈ 6.700 stappen/uur (pas ±0,75 m) → 280 kcal/u bij 80 kg = ±0,042 kcal/stap → 15.000 ≈ 630, 20.000 ≈ 840 kcal (bruto). Uur hardlopen 10 km/u = 780 kcal → "net zoveel". Beschrijving: "± bij 80 kg".
+Feiten (Compendium of Physical Activities, MET × kg × uur, Wes 78 kg / 1,83 m, 30 min, bruto): wandelen 5 km/u 3,5 MET → 137 · zwemmen crawl rustig 5,8 → 226 · fietsen 16–19 km/u 6,8 → 265 · roeien gemiddeld 7,0 → 273 · hardlopen 10 km/u 9,8 → 382 · touwtjespringen gemiddeld 11,8 → 460. Stappen: pas ±0,76 m (1,83 m × 0,415) → 5 km/u ≈ 6.600 stappen/uur → 273 kcal/u bij 78 kg = ±0,041 kcal/stap → 15.000 ≈ 620, 20.000 ≈ 830 kcal (bruto). Uur hardlopen 10 km/u = 764 kcal → "net zoveel". Beschrijving: "± bij 78 kg (mijn gewicht)".
 
 ## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
 - C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).
