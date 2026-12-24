@@ -794,6 +794,26 @@ Bronnen: "dat doe je morgen wel" (drempel, 2026-12-15) · "als we de eerste keer
 Visie-check: inclusief (iedereen kan dit worden), geen neerkijken, geen hustle.
 Vragen: 1. Wat was je laatste slechte dag en wat deed je de dag erna? 2. Begon jij vroeger altijd "maandag opnieuw"? 3. Wie is voor jou zo'n mens, of ben jij het nu zelf?
 
+### K7 · Kerstavond 24 dec · "3 tips om vanavond niet door te slaan" · voorstel, wacht op interview (nieuwe regels #11/#12)
+```
+▶ ACTIE: 3 vingers omhoog
+  naar de lens
+3 tips om vanavond
+niet door te slaan.
+1: kom niet hongerig aan tafel.
+Met honger heb je geen rem.
+2: drink tussendoor water of zero.
+Zes glazen wijn
+is al ruim 500 extra.
+En 3 is het belangrijkst:
+geniet gewoon.
+1 avond maakt het verschil niet.
+Morgen pak je het weer op.
+```
+±50 woorden, ±16 s (genummerd lijstje). Ondertitels: cijfers i.p.v. "Een/Eén" (geen accent). Hook in beeld: "Kerstavond: niet [doorslaan]?" (kerst-look rood #D7263D / goud #FFC94A, geen serienaam in de hook; "Grip op kerst" alleen in de beschrijving). Labels: "1. Niet hongerig" · "2. Water of zero" · "3. Geniet gewoon". Teller: 500+ kcal / 6 glazen wijn. Reloop: "En 3 is het belangrijkst" (pop/zoom). Loop: "…weer op." → "3 tips…".
+Feit: glas wijn 150 ml ±85–100 kcal → 6 glazen ruim 500. Bronnen: tip 1 deel 4 ("hongerig… geen rem"), tip 2 zijn alcoholregel (K5), tip 3 = identiteit "gewoon weer beginnen". Visie: geen schuld, geen crashdieet.
+Vragen: 1. Wat eet je vandaag overdag voor het kerstdiner? 2. Wat drink jij vanavond? 3. Wat doe je morgen om je structuur weer op te pakken?
+
 ## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
 - C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).
 - C2 "Strakke shirts": hield van strakke kleding, tot hij het niet meer aan wou.
