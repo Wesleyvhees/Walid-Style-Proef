@@ -461,26 +461,26 @@ Kerstboodschappen?
 ```
 Vragen: 1. Wat kocht je vroeger in december extra in? 2. Wat koop je nu niet meer? 3. Wat ligt er in je kelderkast?
 
-### K7 · Kerstavond 24 dec · "5 tips voor kerstavond" · klaar v2 (Wes' eigen tips 2026-12-24 + regels #11/#12)
+### K7 · Kerstavond 24 dec · "5 tips voor kerstavond" · klaar v3 strak (Wes' eigen tips 2026-12-24 + regels #11/#12)
 ```
 ▶ ACTIE: 5 vingers omhoog
   naar de lens
 5 tips voor kerstavond.
-1: honger jezelf overdag niet uit.
-Dan heb je vanavond geen rem.
+1: honger jezelf niet uit.
+Anders heb je geen rem.
 2: eet eiwitrijk.
-Dat houdt je verzadigd.
-3: hou je vetten overdag laag.
-Dan blijft er ruimte voor het diner.
-4: drink water of zero tussendoor.
-Zes glazen wijn is al ruim 500 extra.
+Dan zit je vol.
+3: vetten overdag laag.
+Ruimte voor het diner.
+4: water of zero tussendoor.
+Zes wijntjes: ruim 500 extra.
 En 5 is het belangrijkst:
-geniet gewoon.
+geniet.
 Morgen pak je het weer op.
 ```
-±60 woorden, ±19 s (genummerd lijstje van 5: uitzondering op 10–15 s, nummers houden vast). Ondertitels met cijfers (geen "Eén"). Hook in beeld: "5 tips voor [kerstavond]" (kerst-look rood/goud, geen serienaam). Effecten (max 3–4): EEN opbouwende checklist (1. Niet uithongeren · 2. Eiwitrijk · 3. Vetten laag · 4. Water of zero · 5. Geniet gewoon) + teller 500+ kcal bij de wijn + pop/zoom op reloop "En 5 is het belangrijkst".
-Wes letterlijk (2026-12-24): "ga jezelf niet uithongeren. Eet eiwitten, eet verzadigend… Zorg ervoor dat je niet hongerig aan de tafel komt." · "Hou je vetten wat laag." · "Misschien kunnen we er vijf van maken."
-Feiten: vet 9 kcal/g (eiwit/koolhydraat 4) → vet laag overdag laat ruimte · glas wijn 150 ml ±85–100 kcal → 6 glazen ruim 500.
+±47 woorden, ±15 s (strak zeggen, geen pauzes behalve kort voor tip 5). Ondertitels met cijfers. Hook in beeld: "5 tips voor [kerstavond]" (kerst-look, geen serienaam). Effecten: opbouwende checklist (1. Niet uithongeren · 2. Eiwitrijk · 3. Vetten laag · 4. Water of zero · 5. Geniet) + teller 500+ kcal bij de wijn + pop/zoom op "En 5 is het belangrijkst". Loop: "…weer op." → "5 tips…".
+Wes letterlijk (2026-12-24): "ga jezelf niet uithongeren. Eet eiwitten, eet verzadigend… niet hongerig aan de tafel" · "Hou je vetten wat laag." · "vijf". v3: korter op Wes' vraag "19 seconden is wel aan de hoge kant".
+Feiten: vet 9 kcal/g vs eiwit/koolhydraat 4 · glas wijn 150 ml ±85–100 kcal.
 
 ## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
 - C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).
