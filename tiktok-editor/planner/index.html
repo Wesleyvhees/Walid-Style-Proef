@@ -64,40 +64,262 @@ li{margin:3px 0}
 <script>
 {
 const WEEK = {
-  label: "Week 24 t/m 30 december",
-  days: [
-    { date: "2026-12-24", name: "Do", items: [
-      { id: "K7", slot: "Vandaag voor 12:00", kerst: true, status: "ok", title: "5 tips voor kerstavond", dur: "±15 s",
-        hook: "5 tips voor KERSTAVOND (kerst-look rood/goud)",
-        script: ["▶ 5 vingers omhoog naar de lens","5 tips voor kerstavond.","1: honger jezelf niet uit.","Anders heb je geen rem.","2: eet eiwitrijk.","Dan zit je vol.","3: vetten overdag laag.","Ruimte voor het diner.","4: water of zero tussendoor.","Zes wijntjes: ruim 500 extra.","En 5 is het belangrijkst:","geniet.","Morgen pak je het weer op."],
-        beeld: ["Checklist die per tip een vinkje krijgt","Teller 500+ kcal bij de wijn","Pop en zoom op 'En 5 is het belangrijkst'"],
-        tips: ["5 vingers al in seconde 0","Tips vlot achter elkaar, geen pauzes","Korte adempauze voor tip 5, 'geniet' met een glimlach"] }
-    ]},
-    { date: "2026-12-25", name: "Vr", items: [
-      { id: "A18", slot: "Opnemen, posten 20:00", status: "ok", title: "3 dingen tegen trek in zoet", dur: "±15 s",
-        hook: "3 dingen tegen trek in ZOET",
-        script: ["▶ 3 vingers omhoog naar de lens","3 dingen die mij helpen","tegen trek in zoet.","1: kom nooit hongerig aan tafel.","Met honger heb je geen rem.","2: eet elke dag hetzelfde.","Geen twijfel, dus geen gesnaai.","En 3 werkt het best:","plan je zoet gewoon in.","Wat in je dag past,","hoef je niet te verbieden.","Welke ga jij proberen?"],
-        beeld: ["Labels: 1. Nooit hongerig · 2. Elke dag hetzelfde · 3. Plan je zoet in","Pop op 'En 3 werkt het best'"],
-        tips: ["Past mooi op eerste kerstdag: veel zoet in huis","3 vingers al in seconde 0"] }
-    ]},
-    { date: "2026-12-26", name: "Za", items: [
-      { id: "A19", slot: "Ochtend 07:00", status: "wait", title: "Een zeldzaam soort mens", dur: "±15 s",
-        hook: "Een zeldzaam soort MENS",
-        script: ["▶ Kijk recht in de lens, rustig","Er is een zeldzaam soort mens.","Die na een slechte dag","gewoon weer begint.","Geen nieuwe maandag.","Geen 'dat doe ik morgen wel'.","En het verschil?","Alleen de eerste keer terug","is zwaar.","Daarna gaat het vanzelf.","Ben jij dat?","Stuur dit naar iemand die dat is."],
-        beeld: ["'Gewoon weer begint' groot in beeld","Pop op 'En het verschil?'"],
-        tips: ["Perfect na de kerstdagen: iedereen wil weer beginnen","Rustig en eerlijk zeggen, niet schreeuwen"],
-        vragen: ["Wat was je laatste slechte dag en wat deed je de dag erna?","Zei jij vroeger ook altijd 'maandag begin ik opnieuw'?","Wie is voor jou zo'n mens, of ben jij het nu zelf?"] }
-    ]},
-    { date: "2026-12-27", name: "Zo", items: [
-      { id: "PLAN", slot: "Samen", status: "plan", title: "Weekplan maken", dur: "±15 min",
-        hook: "",
-        script: ["Stuur 2 screenshots uit TikTok Studio:","1. Inspiratie (wat mensen nu zoeken)","2. Analyse → Inhoud (je video's van deze week)","Dan bespreken we samen de nieuwe week."],
-        beeld: [], tips: ["Profiel → ☰ → TikTok Studio"] }
-    ]},
-    { date: "2026-12-28", name: "Ma", items: [] },
-    { date: "2026-12-29", name: "Di", items: [] },
-    { date: "2026-12-30", name: "Wo", items: [] }
-  ]
+ "label": "Week 24 t/m 30 december · elke dag 2 video's (07:00 en 20:00)",
+ "days": [
+  {
+   "date": "2026-12-24",
+   "name": "Do",
+   "items": [
+    {
+     "id": "K24",
+     "slot": "Ochtend · voor 12:00 online",
+     "kerst": true,
+     "status": "ok",
+     "title": "5 tips voor kerstavond",
+     "dur": "±15 s",
+     "hook": "5 tips voor KERSTAVOND (kerst-look)",
+     "script": [
+      "▶ 5 vingers omhoog naar de lens",
+      "5 tips voor kerstavond.",
+      "1: honger jezelf niet uit.",
+      "Anders heb je geen rem.",
+      "2: eet eiwitrijk.",
+      "Dan zit je vol.",
+      "3: vetten overdag laag.",
+      "Ruimte voor het diner.",
+      "4: water of zero tussendoor.",
+      "Zes wijntjes: ruim 500 extra.",
+      "En 5 is het belangrijkst:",
+      "geniet.",
+      "Morgen pak je het weer op."
+     ],
+     "beeld": [
+      "Checklist die per tip een vinkje krijgt",
+      "Teller 500+ kcal bij de wijn",
+      "Pop en zoom op 'En 5 is het belangrijkst'"
+     ],
+     "tips": [
+      "5 vingers al in seconde 0",
+      "Tips vlot achter elkaar, geen pauzes",
+      "Korte adempauze voor tip 5, 'geniet' met een glimlach"
+     ]
+    },
+    {
+     "id": "A18",
+     "slot": "Avond · 20:00",
+     "status": "ok",
+     "title": "3 dingen tegen trek in zoet",
+     "dur": "±15 s",
+     "hook": "3 dingen tegen trek in ZOET",
+     "script": [
+      "▶ 3 vingers omhoog naar de lens",
+      "3 dingen die mij helpen",
+      "tegen trek in zoet.",
+      "1: kom nooit hongerig aan tafel.",
+      "Met honger heb je geen rem.",
+      "2: eet elke dag hetzelfde.",
+      "Geen twijfel, dus geen gesnaai.",
+      "En 3 werkt het best:",
+      "plan je zoet gewoon in.",
+      "Wat in je dag past,",
+      "hoef je niet te verbieden.",
+      "Welke ga jij proberen?"
+     ],
+     "beeld": [
+      "Labels: 1. Nooit hongerig · 2. Elke dag hetzelfde · 3. Plan je zoet in",
+      "Pop op 'En 3 werkt het best'"
+     ],
+     "tips": [
+      "Neem hem meteen na de kerst-tips op: 2 in 1 sessie",
+      "3 vingers al in seconde 0"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Vr",
+   "items": [
+    {
+     "id": "K25",
+     "slot": "Ochtend · 07:00",
+     "kerst": true,
+     "status": "wait",
+     "title": "Gisteren te veel gegeten?",
+     "dur": "±12 s",
+     "hook": "Gisteren te veel GEGETEN?",
+     "script": [
+      "▶ Hand op je buik, schud je hoofd",
+      "Gisteren te veel gegeten?",
+      "Doe dit niet:",
+      "vandaag uithongeren.",
+      "Dan sla je vanavond weer door.",
+      "En het belangrijkste?",
+      "Gewoon je normale dag.",
+      "Eiwitrijk eten, lekker wandelen.",
+      "1 avond maakt je niet dik.",
+      "1 dag hongeren maakt je niet slank."
+     ],
+     "beeld": [
+      "'Niet uithongeren' groot in beeld",
+      "Pop op 'En het belangrijkste?'"
+     ],
+     "tips": [
+      "Kan je vanavond al opnemen, dan staat hij morgen om 07:00 klaar"
+     ],
+     "vragen": [
+      "Wat deed jij vroeger de dag na een vreetdag?"
+     ]
+    },
+    {
+     "id": "K5",
+     "slot": "Avond · 20:00",
+     "kerst": true,
+     "status": "ok",
+     "title": "Proost op een zero",
+     "dur": "±13 s",
+     "hook": "Proost op een ZERO",
+     "script": [
+      "▶ Glas zero omhoog naar de lens",
+      "Proost.",
+      "Op een zero.",
+      "Vroeger dronk ik met kerst",
+      "alles waar alcohol in zat.",
+      "Maakte me niks uit.",
+      "▶ Tik op het glas",
+      "Dit jaar drink ik",
+      "geen alcohol.",
+      "Niet met kerst.",
+      "Niet met oud en nieuw.",
+      "Dat is mijn regel.",
+      "▶ Wijs naar de lens",
+      "Wat is die van jou?"
+     ],
+     "beeld": [
+      "Je eigen glas zero vanaf seconde 0",
+      "GEEN ALCOHOL groot in beeld",
+      "Pop op 'Dit jaar'"
+     ],
+     "tips": [
+      "Glas dicht bij de lens bij 'Proost'",
+      "Je antwoorden uit het interview zitten er al in"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "name": "Za",
+   "items": [
+    {
+     "id": "A19",
+     "slot": "Ochtend · 07:00",
+     "status": "wait",
+     "title": "Een zeldzaam soort mens",
+     "dur": "±15 s",
+     "hook": "Een zeldzaam soort MENS",
+     "script": [
+      "▶ Kijk recht in de lens, rustig",
+      "Er is een zeldzaam soort mens.",
+      "Die na een slechte dag",
+      "gewoon weer begint.",
+      "Geen nieuwe maandag.",
+      "Geen 'dat doe ik morgen wel'.",
+      "En het verschil?",
+      "Alleen de eerste keer terug",
+      "is zwaar.",
+      "Daarna gaat het vanzelf.",
+      "Ben jij dat?",
+      "Stuur dit naar iemand die dat is."
+     ],
+     "beeld": [
+      "'Gewoon weer begint' groot in beeld",
+      "Pop op 'En het verschil?'"
+     ],
+     "tips": [
+      "Perfect na de kerstdagen: iedereen wil weer beginnen",
+      "Rustig en eerlijk zeggen"
+     ],
+     "vragen": [
+      "Wat was je laatste slechte dag en wat deed je de dag erna?",
+      "Zei jij vroeger ook altijd 'maandag begin ik opnieuw'?",
+      "Wie is voor jou zo'n mens, of ben jij het nu zelf?"
+     ]
+    },
+    {
+     "id": "A20",
+     "slot": "Avond · 20:00",
+     "status": "wait",
+     "title": "Hoeveel stappen per dag heb je nodig?",
+     "dur": "±15 s",
+     "hook": "Hoeveel STAPPEN per dag?",
+     "script": [
+      "▶ Wandelend, horloge of telefoon met stappen in beeld",
+      "Hoeveel stappen per dag",
+      "heb je nodig?",
+      "Voor je gezondheid:",
+      "rond de 7.000.",
+      "Daar zit het grootste voordeel.",
+      "Maar ik loop er 15.000 tot 20.000.",
+      "Waarom?",
+      "Elke 1.000 stappen",
+      "is bij mij zo'n 40 extra.",
+      "Zonder sportschool.",
+      "Begin gewoon met 1.000 meer dan nu."
+     ],
+     "beeld": [
+      "Teller met je echte stappen van die dag",
+      "Pop op 'Waarom?'"
+     ],
+     "tips": [
+      "Laat je stappenteller 1 seconde stil en scherp zien"
+     ],
+     "vragen": [
+      "Hoeveel stappen heb je op die dag, en hoe kom je eraan (werk of wandelen)?"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "name": "Zo",
+   "items": [
+    {
+     "id": "PLAN",
+     "slot": "Samen",
+     "status": "plan",
+     "title": "Weekoverleg + 2 scripts voor zondag",
+     "dur": "±15 min",
+     "hook": "",
+     "script": [
+      "Stuur 2 screenshots uit TikTok Studio:",
+      "1. Inspiratie (wat mensen nu zoeken)",
+      "2. Analyse → Inhoud (je video's van deze week)",
+      "Dan maken we samen de nieuwe week, met 2 scripts per dag."
+     ],
+     "beeld": [],
+     "tips": [
+      "Profiel → ☰ → TikTok Studio"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "name": "Ma",
+   "items": []
+  },
+  {
+   "date": "2026-12-29",
+   "name": "Di",
+   "items": []
+  },
+  {
+   "date": "2026-12-30",
+   "name": "Wo",
+   "items": []
+  }
+ ]
 };
 const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

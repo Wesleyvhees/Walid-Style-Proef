@@ -19,6 +19,14 @@ Gebaseerd op een video over 21 video's/week met Claude, aangepast aan ons: **2 p
 - **Max 3–4 effectmomenten** naast hook en volgstempel; liever één sterk beeldmoment dan zes effecten. QA meldt >16 s en >4 effecten.
 - Referentie: beste video ooit "30 minuten lopen" (±7.000): kort, één getal, alledaags zoekbaar onderwerp.
 
+## Vaste mix per week (Wes 2026-12-24)
+- **2 video's per dag** (07:00 + 20:00), in de planner.
+- **Voeding blijft de kern** ("mijn focus ligt echt op de voeding"): structuurtjes, makkelijke tips, simpele recepten.
+- **1 recept per week** (simpel, past bij de bamibak/mealprep-lijn).
+- **1 gymvideo per week** (Wes: "dat vind ik ook wel echt heel leuk"): gym als plek, bv. een voedingstip tussen twee sets; geen oefening-uitleg nodig. Gevarieerde plek tegen "steeds dezelfde omgeving".
+- **1 identiteit-video per week** (ochtend).
+Vanaf het weekoverleg van zo 27 dec in het plan.
+
 ## Identiteit-video (1x per week, ochtendslot, 2026-12-23)
 Praat tegen wie de kijker is of wil zijn ("Er is een zeldzaam soort mens…"), uit Wes' eigen ervaring, eindig met een deel-zin ("Stuur dit naar iemand die dat is"). Inclusief en rustig: nooit neerkijken op wie het nog niet lukt, geen hustle. Meten: gedeeld in de Analyse.
 
