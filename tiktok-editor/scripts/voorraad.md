@@ -791,7 +791,7 @@ Bronnen: "dat doe je morgen wel" (drempel, 2026-12-15) · "als we de eerste keer
 Visie-check: inclusief (iedereen kan dit worden), geen neerkijken, geen hustle.
 Vragen: 1. Wat was je laatste slechte dag en wat deed je de dag erna? 2. Begon jij vroeger altijd "maandag opnieuw"? 3. Wie is voor jou zo'n mens, of ben jij het nu zelf?
 
-### K24 · Kerstavond 24 dec · "5 tips voor kerstavond" · klaar v3 strak (Wes' eigen tips 2026-12-24 + regels #11/#12)
+### K24 · Kerstavond 24 dec · "5 tips voor kerstavond" · opgenomen & bewerkt (16,8 s) · v3 strak (Wes' eigen tips 2026-12-24 + regels #11/#12)
 ```
 ▶ ACTIE: 5 vingers omhoog
   naar de lens

@@ -241,7 +241,8 @@ export const ChecklistCard: React.FC<{ beat: ChecklistBeat; style: StylePreset }
         borderRadius: 30,
         ...box,
         opacity: p,
-        transform: `translateY(${(1 - p) * -30}px) scale(${0.96 + 0.04 * p})`,
+        transformOrigin: "top left",
+        transform: `translateY(${(1 - p) * -30}px) scale(${(0.96 + 0.04 * p) * (beat.scale ?? 1)})`,
       }}
     >
       {beat.title ? (

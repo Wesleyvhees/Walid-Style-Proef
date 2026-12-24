@@ -207,6 +207,7 @@ export type ChecklistBeat = {
   itemSfx?: Sfx | "none"; // geluid per vinkje (standaard ding)
   x?: number; // linkerkant
   y?: number; // bovenkant
+  scale?: number; // groter/kleiner (1 = standaard), vanaf linksboven
   w?: number;
 };
 
