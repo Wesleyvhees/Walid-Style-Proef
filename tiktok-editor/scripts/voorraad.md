@@ -461,7 +461,337 @@ Kerstboodschappen?
 ```
 Vragen: 1. Wat kocht je vroeger in december extra in? 2. Wat koop je nu niet meer? 3. Wat ligt er in je kelderkast?
 
-### K7 · Kerstavond 24 dec · "5 tips voor kerstavond" · klaar v3 strak (Wes' eigen tips 2026-12-24 + regels #11/#12)
+### K7 · 18 dec · nog 7 dagen · Bewegen in de kerstweek
+```
+▶ ACTIE (0 s): loop het beeld in
+Kerstvakantie = stilzitten?
+Niet bij mij.
+Elke ochtend mijn wandeling.
+Ook met kerst.
+[WES: wat doe je de kerstdagen qua sport]
+▶ ACTIE: wijs naar buiten
+Een rondje na het diner.
+Samen. Gezellig.
+Kerst = stilzitten?
+```
+Vragen: 1. Loop je ook op eerste kerstdag? 2. Sport je in de kerstweek? 3. Doe je een rondje na het diner, met wie?
+
+### K8 · 19 dec · nog 6 dagen · "Neem nou nog een stukje"
+```
+▶ ACTIE (0 s): schud nee,
+hand omhoog
+"Neem nou nog een stukje."
+Wat zeg jij dan?
+Ik zeg: [WES]
+▶ ACTIE: glimlach naar de lens
+Vriendelijk. Kort.
+Je hoeft niks uit te leggen.
+"Neem nou nog een stukje."
+```
+Vragen: 1. Wie zegt dat bij jou altijd? (geen namen in beeld) 2. Wat zeg jij terug? 3. Hoe reageren ze?
+
+### K9 · 20 dec · nog 5 dagen · Niet hongerig naar het diner
+```
+▶ ACTIE (0 s): wrijf over je buik
+Overdag niks eten
+voor het kerstdiner?
+Grootste fout.
+Dan eet je straks voor twee.
+[WES: wat eet jij op kerstochtend]
+▶ ACTIE: wijs naar de lens
+Gewoon ontbijten.
+Gewoon lunchen.
+Overdag niks eten?
+```
+Vragen: 1. Sloeg je vroeger maaltijden over voor een feest? 2. Wat eet je op kerstochtend? 3. Wat gebeurde er als je hongerig aankwam?
+
+### K10 · 21 dec · nog 4 dagen · Drinken met kerst
+```
+▶ ACTIE (0 s): houd twee glazen op
+Met kerst drink je
+je calorieën.
+Frisdrank. Wijn. Advocaat.
+Ik ging van cola naar cola zero.
+Naar water.
+[WES: wat drink jij met kerst]
+▶ ACTIE: zet één glas weg
+Eén glas water
+tussen elk drankje.
+Met kerst drink je…
+```
+Vragen: 1. Wat drink je met kerst? 2. Drink je alcohol (mag ook nee)? 3. Wat dronk je vroeger op feestjes?
+
+### K11 · 22 dec · nog 3 dagen · Mijn kerstbord
+```
+▶ ACTIE (0 s): bouw je bord op
+in beeld (of foto)
+Zo vul ik mijn kerstbord.
+Half groente.
+Kwart vlees of vis.
+Kwart [WES].
+▶ ACTIE: zet er een toetje naast
+En ja, ook een toetje.
+Maar één.
+Zo vul ik mijn kerstbord.
+```
+Vragen: 1. Wat eten jullie dit jaar met kerst? 2. Hoe schep jij op? 3. Neem je een toetje?
+
+### K12 · 23 dec · nog 2 dagen · Te veel gegeten? Dit doe ik de dag erna
+```
+▶ ACTIE (0 s): rek je uit
+alsof je net wakker bent
+Te veel gegeten met kerst?
+Geen straf.
+Geen extra uur sporten.
+Ik doe gewoon mijn
+vaste structuur.
+[WES: je ochtend na een feest]
+▶ ACTIE: wijs naar de lens
+Eén avond is geen maand.
+Te veel gegeten?
+```
+Vragen: 1. Wat deed je vroeger de dag na een feest (straffen/opgeven)? 2. Wat doe je nu de ochtend erna? 3. Hoe voel je je dan?
+
+### K13 · 24 dec · morgen kerst · Ik ben er niet bang voor
+```
+▶ ACTIE (0 s): zet je
+kerstmuts op / lichtjes
+Morgen kerst.
+Vroeger was ik er bang voor.
+[WES: hoe voelde december vroeger]
+Nu?
+▶ ACTIE: grijns naar de lens
+Ik heb een plan.
+Ik geniet.
+En overmorgen ga ik door.
+Morgen kerst.
+```
+Vragen: 1. Was je vroeger bang voor de feestdagen (eten, foto's)? 2. Hoe voel je je nu? 3. Waar kijk je het meest naar uit?
+
+### K14 · 25 dec · eerste kerstdag · Fijne kerst (kort, 8–10 s)
+```
+▶ ACTIE (0 s): proost met water
+Fijne kerst.
+Geniet vandaag.
+Echt.
+Morgen gewoon weer
+je structuur.
+Fijne kerst.
+```
+Vragen: 1. Waar ben je met kerst (alleen de stad, geen adres)? 2. Wil je je vriendin in beeld (ja/nee)? 3. Iets wat je je volgers wilt zeggen?
+
+### K2 · Grip op kerst deel 2 · De kerstdagen doorkomen · opgenomen & bewerkt 2026-12-12 (19,5 s, binnen, geen sneeuw op verzoek) (interview 2026-12-12, Wes' eigen woorden)
+```
+▶ ACTIE (0 s): steek 2 vingers op
+Deel 2:
+de kerstdagen doorkomen.
+Gourmetten. Uit eten.
+Normaal ging ik helemaal los.
+▶ ACTIE: telefoon/foodtracker
+naar de lens
+Dit jaar track ik vooraf.
+Ik hou ruimte om te genieten.
+▶ ACTIE: wijs naar de lens
+Want je wordt niet dik
+van twee maaltijden.
+Het gaat om de dag erna.
+Dan pakken we de structuur
+keihard op.
+```
+±45 woorden, ±15 s. Hook in beeld: "De kerstdagen [doorkomen]" · sub "Grip op kerst · deel 2". Grote woorden: TWEE MAALTIJDEN · DE DAG ERNA.
+Foto's (echt, uitgeknipt): gourmetstel bij "gourmetten". Kerstlook: sneeuw + lichtjes, rood blok, goud accent.
+
+### K3 · Grip op kerst deel 3 · "Neem nou nog een stukje" · opgenomen & bewerkt 2026-12-15 (interview 2026-12-14, Wes' eigen woorden)
+```
+▶ ACTIE (0 s): hand omhoog naar de lens,
+hoofd schudden
+"Neem nou nog een stukje."
+Wie zegt dit in jouw familie?
+Je lieve oma? Opa?
+Je lieve tante of oom?
+Vroeger at ik het gewoon op.
+Ik had toch geen rem.
+▶ ACTIE: hand op je buik, glimlach
+Nu zeg ik:
+"Nee bedankt.
+Het heeft heerlijk gesmaakt,
+maar ik ben voldaan."
+▶ ACTIE: wijs naar de lens
+Vriendelijk. Kort. Klaar.
+Deel 4 morgen.
+```
+±40 woorden, ±14 s. Hook in beeld: "Neem nou nog een [stukje]" · sub "Grip op kerst · deel 3". Grote woorden: GEEN REM · VOLDAAN.
+Beelden (letterlijk): taartpunt/schep eten bij "nog een stukje". Labels in glas-pil.
+
+### K4 · Grip op kerst deel 4 · Hongerig naar het kerstdiner · opgenomen & bewerkt 2026-12-17 (Wes sprak de oude K9-opening in: "Overdag niks eten voor jouw kerstdiner") (interview 2026-12-16, Wes' eigen woorden)
+```
+▶ ACTIE (0 s): wrijf over je buik
+Hongerig naar het kerstdiner?
+Grootste fout.
+Dan heb je geen rem.
+Dan ga je aan één stuk door.
+Vroeger keek ik nergens naar.
+Overdag at ik wat ik wou,
+en dan nog een zwaar diner.
+▶ ACTIE: wijs naar de lens
+Nu eet ik met kerst
+een eiwitrijke lunch.
+Lekker verzadigd.
+En de hele week ervoor
+spaar ik een beetje calorieën.
+Deel 5 morgen.
+```
+±50 woorden, ±15 s. Hook in beeld: "Hongerig naar het [kerstdiner]?" · sub "Grip op kerst · deel 4". Grote woorden: GROOTSTE FOUT · SPAREN.
+Beelden (letterlijk): volle kersttafel/diner bij "zwaar diner" (nieuwe foto, niet die van deel 2), eiwitrijke lunch bij "eiwitrijke lunch". Labels glas-pil: "aan één stuk door", "verzadigd".
+
+- Losse tip-video (geen kerst): "Calorieën op, trek in zoet" — Wes' eigen moment 2026-12-15 (MacroFactor 3303/3329). Nog interviewen: wat deed hij ermee, wat pakte hij vroeger, vast trucje.
+
+### C9 · Van nul naar grip dag 25 · "Waarvoor doe je het allemaal?" (tweegesprek met de oude gewoonte) · opgenomen & bewerkt 2026-12-18 (Wes improviseerde een sterker slot: "de reden dat jij nog op dezelfde plek staat…") (interview 2026-12-18, Wes' eigen woorden)
+```
+▶ links, lui achterover
+Waarvoor doe je het
+allemaal?
+Je bent toch goed
+bezig geweest.
+▶ rechts, rechtop
+Ja. En dat wil ik blijven.
+▶ links
+Eén dagje overslaan
+kan best.
+▶ rechts
+Dat zei je gisteren ook.
+▶ wijs naar de lens
+Die stem komt als je
+even afwijkt.
+Ik kijk dan zo'n filmpje
+als dit.
+Net als jij nu.
+```
+±45 woorden, ±14 s. Hook in beeld: "Waarvoor doe je het [allemaal]?" · sub "Van nul naar grip dag 25". Loop: "…Net als jij nu. / Waarvoor doe je het allemaal?"
+Montage: links = gewoonte (grijze tint/label "oude ik"), rechts = Wes (kleur/label "ik"). Grote woorden: GISTEREN OOK · JIJ NU.
+
+### A15 · "Wéér die bami" · elke dag dezelfde bamibak · opgenomen & bewerkt 2026-12-23 (verbeterde stijl: reactie-hook, raster, gedachtewolk, checklist) · v2 (interview 2026-12-18, Wes' eigen woorden; aangescherpt 2026-12-23)
+```
+▶ ACTIE: bamibak OPEN, dicht
+  voor de lens
+"Daar zit hij weer
+met zijn bamibak."
+Klopt.
+De zoveelste week
+achter elkaar.
+Ik heb geprobeerd
+af te wisselen.
+Maar elke dag nadenken
+wat je gaat eten?
+Te veel hoofdpijn.
+▶ ACTIE: tik op de bak
+Zelfde eten.
+Zelfde structuur.
+Saai, zeg je?
+Grow up.
+Consistentie is key.
+Gewoon meal preppen
+en aanpakken.
+▶ ACTIE: neem een hap, kauw rustig
+```
+±45 woorden, ±15 s. Hook in beeld: "Wéér die [bami]". Grote woorden: HOOFDPIJN · GROW UP. Loop: "…en aanpakken. / Daar zit hij weer met zijn bamibak."
+v2-wijzigingen: citaat + "Klopt." (duidelijk dat het een reactie van kijkers is), "Dat werkte wel" eruit (zwakte de kern af), "Zelfde eten. Zelfde structuur." (Wes' eigen woorden = de echte tip), bak vanaf 0 s open (geen deksel-eraf aan het eind = geen tegenstrijdigheid), slot "Gewoon meal preppen en aanpakken" (Wes letterlijk).
+
+### A16 · "Een kleine eyeopener: 1,5 liter cola per dag" · opgenomen & bewerkt 2026-12-19 (los, binnen, fles in de hand; Wes nam op zonder het interview te beantwoorden)
+Feiten: cola 42 kcal/100 ml → 1,5 l = 630 kcal/dag = 4.410 kcal/week. Wes: "ik dronk vroeger ruim 1,5 liter normale cola per dag… ruilde ik hem in voor zero en water".
+
+### K5 · Proost op een zero · klaar v2 (posten 25 dec 20:00; wijn-getal eruit want staat al in K7, "Deel 6 morgen" eruit) (interview 2026-12-22, Wes' eigen woorden)
+```
+▶ ACTIE: glas zero omhoog
+  naar de lens
+Proost.
+Op een zero.
+Vroeger dronk ik met kerst
+alles waar alcohol in zat.
+Maakte me niks uit.
+▶ ACTIE: tik op het glas
+Dit jaar drink ik
+geen alcohol.
+Niet met kerst.
+Niet met oud en nieuw.
+Dat is mijn regel.
+▶ ACTIE: wijs naar de lens
+Wat is die van jou?
+```
+±40 woorden, ±13 s. Hook in beeld: "Proost op een [zero]" (kerst-look, geen serienaam). Groot woord: GEEN ALCOHOL. Beeld: glas zero bij "zero" (zijn eigen glas). Reloop: "Dit jaar" (pop). Loop: "…Wat is die van jou? / Proost."
+
+### A17 · "Wat verbrandt het meest?" · 6 activiteiten + wandelen wint · klaar (Wes' idee + interview 2026-12-23)
+```
+▶ ACTIE: wijs naar de lens
+Wat verbrandt het meest
+in 30 minuten?
+Wandelen: 140.
+Zwemmen: 225.
+Fietsen: 265.
+Roeien: 275.
+Hardlopen: 380.
+Touwtjespringen: 460.
+Dus hoe harder,
+hoe beter?
+▶ ACTIE: schud je hoofd
+Dat dacht ik ook.
+Op 110 kilo begon ik
+meteen met rennen.
+Nu loop ik 15.000
+tot 20.000 stappen.
+Elke dag.
+Dat is zo'n 600
+tot 800 calorieën.
+Net zoveel als een uur
+hardlopen.
+Zo kom ik sneller
+bij mijn doelen.
+```
+±65 woorden, ±20 s. Hook in beeld: "Wat verbrandt het [meest]?". Lijst die oploopt (labels per activiteit met kcal), teller "20.000 stappen" (echt getal, 1% #8). Grote woorden: DAT DACHT IK OOK · teller. 110 kilo alleen gesproken/ondertitel (Wes ok), niet in hook/cover.
+Feiten (Compendium of Physical Activities, MET × kg × uur, Wes 78 kg / 1,83 m, 30 min, bruto): wandelen 5 km/u 3,5 MET → 137 · zwemmen crawl rustig 5,8 → 226 · fietsen 16–19 km/u 6,8 → 265 · roeien gemiddeld 7,0 → 273 · hardlopen 10 km/u 9,8 → 382 · touwtjespringen gemiddeld 11,8 → 460. Stappen: pas ±0,76 m (1,83 m × 0,415) → 5 km/u ≈ 6.600 stappen/uur → 273 kcal/u bij 78 kg = ±0,041 kcal/stap → 15.000 ≈ 620, 20.000 ≈ 830 kcal (bruto). Uur hardlopen 10 km/u = 764 kcal → "net zoveel". Beschrijving: "± bij 78 kg (mijn gewicht)".
+
+### A18 · "3 dingen tegen trek in zoet" · klaar v2, goedgekeurd door Wes (2026-12-23: "ja zo klopt het")
+```
+▶ ACTIE: 3 vingers omhoog
+  naar de lens
+3 dingen die mij helpen
+tegen trek in zoet.
+Eén: kom nooit hongerig aan tafel.
+Met honger heb je geen rem.
+Twee: eet elke dag hetzelfde.
+Geen twijfel, dus geen gesnaai.
+En drie werkt het best:
+plan je zoet gewoon in.
+Wat in je dag past,
+hoef je niet te verbieden.
+Welke ga jij proberen?
+```
+±45 woorden, ±15 s. Hook in beeld: "3 dingen tegen trek in [zoet]". Labels (glas-pil): "1. Nooit hongerig" · "2. Elke dag hetzelfde" · "3. Plan je zoet in". Reloop: "En drie werkt het best" (pop/zoom). Loop: "Welke ga jij proberen?" → "3 dingen…".
+v1 afgekeurd ("die tekst klopt niet"): tips zeiden niet WAAROM ze helpen tegen trek, tip 3 klonk als mislukking. Les: bij een tips-lijst moet elke tip = actie + waarom het helpt, in één logische zin.
+Bronnen: tip 1 = deel 4 ("hongerig aan tafel… geen rem") · tip 2 = bamibak (structuur) · tip 3 = MacroFactor-moment.
+
+### A19 · Identiteit #1 "Een zeldzaam soort mens" · voorstel, wacht op interview (2026-12-23, format: identiteit 1x/week, ochtendslot)
+```
+▶ ACTIE: kijk recht in de lens,
+  rustig
+Er is een zeldzaam soort mens.
+Die na een slechte dag
+gewoon weer begint.
+Geen nieuwe maandag.
+Geen "dat doe ik morgen wel".
+En het verschil?
+Alleen de eerste keer terug
+is zwaar.
+Daarna gaat het vanzelf.
+Ben jij dat?
+Stuur dit naar iemand die dat is.
+```
+±47 woorden, ±15 s. Hook in beeld: "Een zeldzaam soort [mens]". Deel-zin groot: "Gewoon weer begint". Reloop: "En het verschil?" (pop/zoom). Loop: "…iemand die dat is." → "Er is een zeldzaam soort mens." Doel: delen (identiteit).
+Bronnen: "dat doe je morgen wel" (drempel, 2026-12-15) · "als we de eerste keer weer waren gegaan, konden we daarna gewoon structureel doorpakken" (vriendin, 2026-12-15).
+Visie-check: inclusief (iedereen kan dit worden), geen neerkijken, geen hustle.
+Vragen: 1. Wat was je laatste slechte dag en wat deed je de dag erna? 2. Begon jij vroeger altijd "maandag opnieuw"? 3. Wie is voor jou zo'n mens, of ben jij het nu zelf?
+
+### K10 · Kerstavond 24 dec · "5 tips voor kerstavond" · klaar v3 strak (Wes' eigen tips 2026-12-24 + regels #11/#12)
 ```
 ▶ ACTIE: 5 vingers omhoog
   naar de lens
@@ -481,6 +811,38 @@ Morgen pak je het weer op.
 ±47 woorden, ±15 s (strak zeggen, geen pauzes behalve kort voor tip 5). Ondertitels met cijfers. Hook in beeld: "5 tips voor [kerstavond]" (kerst-look, geen serienaam). Effecten: opbouwende checklist (1. Niet uithongeren · 2. Eiwitrijk · 3. Vetten laag · 4. Water of zero · 5. Geniet) + teller 500+ kcal bij de wijn + pop/zoom op "En 5 is het belangrijkst". Loop: "…weer op." → "5 tips…".
 Wes letterlijk (2026-12-24): "ga jezelf niet uithongeren. Eet eiwitten, eet verzadigend… niet hongerig aan de tafel" · "Hou je vetten wat laag." · "vijf". v3: korter op Wes' vraag "19 seconden is wel aan de hoge kant".
 Feiten: vet 9 kcal/g vs eiwit/koolhydraat 4 · glas wijn 150 ml ±85–100 kcal.
+
+### K11 · 1e kerstdag 07:00 · "Gisteren te veel gegeten?" · voorstel (2026-12-24)
+```
+▶ ACTIE: hand op je buik, schud je hoofd
+Gisteren te veel gegeten?
+Doe dit niet:
+vandaag uithongeren.
+Dan sla je vanavond weer door.
+En het belangrijkste?
+Gewoon je normale dag.
+Eiwitrijk eten, lekker wandelen.
+1 avond maakt je niet dik.
+1 dag hongeren maakt je niet slank.
+```
+±38 woorden, ±12 s. Hook in beeld: "Gisteren te veel [gegeten]?". Reloop: "En het belangrijkste?". Groot: "Niet uithongeren". Bronnen: Wes' tip "ga jezelf niet uithongeren" (24-12) + alle diëten/vasten geprobeerd. Vraag: wat deed jij vroeger de dag na een vreetdag?
+
+### A20 · "Hoeveel stappen per dag heb je nodig?" · voorstel (2026-12-24, zoekbaar, vervolg op Wat verbrandt)
+```
+▶ ACTIE: wandelend, telefoon/horloge met stappen in beeld
+Hoeveel stappen per dag
+heb je nodig?
+Voor je gezondheid:
+rond de 7.000.
+Daar zit het grootste voordeel.
+Maar ik loop er 15.000 tot 20.000.
+Waarom?
+Elke 1.000 stappen
+is bij mij zo'n 40 extra.
+Zonder sportschool.
+Begin gewoon met 1.000 meer dan nu.
+```
+±50 woorden, ±15 s. Hook: "Hoeveel [stappen] per dag?". Teller: zijn echte stappen van vandaag (display 1 s stil, 1% #8). Reloop: "Waarom?". Feiten: ±7.000 stappen/dag = grootste gezondheidswinst (Lancet Public Health 2025, meta-analyse Ding e.a.) · 1.000 stappen ≈ 41 kcal bij 78 kg (zie A17). Vraag: hoeveel stappen heb je vandaag, en hoe kom je eraan (werk/wandelen)?
 
 ## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
 - C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).
