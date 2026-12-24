@@ -22,6 +22,9 @@ Gebaseerd op een video over 21 video's/week met Claude, aangepast aan ons: **2 p
 ## Identiteit-video (1x per week, ochtendslot, 2026-12-23)
 Praat tegen wie de kijker is of wil zijn ("Er is een zeldzaam soort mens…"), uit Wes' eigen ervaring, eindig met een deel-zin ("Stuur dit naar iemand die dat is"). Inclusief en rustig: nooit neerkijken op wie het nog niet lukt, geen hustle. Meten: gedeeld in de Analyse.
 
+## Weekplanner (2026-12-24, Wes: "dat ik kan zien welk script we vandaag op gaan nemen")
+Artifact https://claude.ai/artifact/R2gV4xyyyR4RBLkD9RzBvD (bron `planner/index.html`, slug c297678a-1493-4af6-a900-978c0555a65e). Per dag de scripts met hook, script groot, in beeld, opname-tips, interviewvragen en afvinken (opgenomen/TikTok/Instagram, localStorage). **Elke zondag** na het weekoverleg het `WEEK`-object bijwerken en de artifact opnieuw bijwerken (publish_files met slug + base_version). Ook tussendoor bijwerken als een script klaar of gewijzigd is.
+
 ## Script 3-check (bij elk script, vóór versturen)
 1. **Klopt elk feit?** Getallen met bron of berekening (bv. MET-tabel, op Wes' gewicht 78 kg / 1,83 m). Twijfel = weglaten of vragen.
 2. **Wekt het interesse?** Hook = herkenbaar probleem of verrassend getal in seconde 0–1, één kern, loop terug naar de hook.

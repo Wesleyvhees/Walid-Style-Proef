@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wes weekplanner</title>
+<meta name="claude:search" content="Een weekplanner voor korte video's: per dag zie je welke scripts er opgenomen worden, met de tekst groot leesbaar, de hook, wat er in beeld komt en opnametips. Je vinkt af wat opgenomen en gepost is. Donker scherm met groene accenten, gemaakt voor de telefoon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0c;--card:#17181a;--line:#2a2b2e;--ink:#f4f4f2;--dim:#9a9b96;--g:#a3b462;--red:#d7263d;--gold:#ffc94a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:640px;margin:0 auto;padding:16px 16px 60px}
+h1{font:italic 900 40px/1.05 "Barlow Condensed",Inter,sans-serif;text-transform:uppercase;margin:4px 0 2px}
+h1 b{color:var(--g)}
+.sub{color:var(--dim);margin:0 0 14px;font-size:15px}
+.days{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;margin:0 -16px;padding-inline:16px}
+.days button{flex:none;scroll-snap-align:start;min-width:84px;min-height:64px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Inter;cursor:pointer;padding:8px 10px;line-height:1.2}
+.days button small{display:block;color:var(--dim);font-weight:400;font-size:13px}
+.days button[aria-pressed=true]{background:var(--g);color:#111;border-color:var(--g)}
+.days button[aria-pressed=true] small{color:#222}
+.days button .dot{display:block;margin:4px auto 0;width:6px;height:6px;border-radius:6px;background:var(--g)}
+.days button[aria-pressed=true] .dot{background:#111}
+.days button.today{outline:2px solid var(--gold);outline-offset:-2px}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.daytitle{font:800 22px Inter;margin:18px 0 4px}
+.empty{color:var(--dim);background:var(--card);border-radius:16px;padding:18px;border:1px dashed var(--line)}
+article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:14px 0}
+article.kerst{border-color:var(--red);box-shadow:inset 4px 0 0 var(--red)}
+.top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start;flex-wrap:wrap}
+.slot{font:800 14px Inter;color:var(--g)}
+article.kerst .slot{color:var(--gold)}
+h2{font:800 21px/1.2 Inter;margin:4px 0 6px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--dim)}
+.tag.ok{color:#111;background:var(--g);border-color:var(--g)}
+.tag.wait{color:#111;background:var(--gold);border-color:var(--gold)}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.script{background:#0f1011;border-radius:14px;padding:14px 16px;font-size:20px;line-height:1.45;font-weight:600}
+.script p{margin:0 0 6px}
+.script .act{font-size:14px;font-weight:600;color:var(--gold);text-transform:uppercase;letter-spacing:.02em}
+details{margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+summary{cursor:pointer;font-weight:600;min-height:40px;display:flex;align-items:center}
+ul{margin:6px 0;padding-left:20px}
+li{margin:3px 0}
+.q{color:var(--gold)}
+.checks{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.checks label{display:flex;align-items:center;gap:8px;background:#0f1011;border:1px solid var(--line);border-radius:12px;padding:8px 12px;min-height:44px;font-size:15px;cursor:pointer}
+.checks input{width:20px;height:20px;accent-color:var(--g)}
+.copy{margin-top:10px;width:100%;min-height:44px;border-radius:12px;border:1px solid var(--g);background:none;color:var(--g);font:600 15px Inter;cursor:pointer}
+.note{color:var(--dim);font-size:14px;margin-top:22px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>Week<b>plan</b></h1>
+<p class="sub" id="weeklabel"></p>
+<nav class="days" id="days" aria-label="Dagen"></nav>
+<section id="out" aria-live="polite"></section>
+<p class="note">Elke zondag maken we samen het nieuwe weekplan. Afvinken wordt op deze telefoon bewaard.</p>
+</main>
+
+<script>
+{
+const WEEK = {
+  label: "Week 24 t/m 30 december",
+  days: [
+    { date: "2026-12-24", name: "Do", items: [
+      { id: "K7", slot: "Vandaag voor 12:00", kerst: true, status: "ok", title: "5 tips voor kerstavond", dur: "±15 s",
+        hook: "5 tips voor KERSTAVOND (kerst-look rood/goud)",
+        script: ["▶ 5 vingers omhoog naar de lens","5 tips voor kerstavond.","1: honger jezelf niet uit.","Anders heb je geen rem.","2: eet eiwitrijk.","Dan zit je vol.","3: vetten overdag laag.","Ruimte voor het diner.","4: water of zero tussendoor.","Zes wijntjes: ruim 500 extra.","En 5 is het belangrijkst:","geniet.","Morgen pak je het weer op."],
+        beeld: ["Checklist die per tip een vinkje krijgt","Teller 500+ kcal bij de wijn","Pop en zoom op 'En 5 is het belangrijkst'"],
+        tips: ["5 vingers al in seconde 0","Tips vlot achter elkaar, geen pauzes","Korte adempauze voor tip 5, 'geniet' met een glimlach"] },
+      { id: "BAMI-IG", slot: "Ochtend", status: "ok", title: "Weer die bami op Instagram", dur: "al gemonteerd",
+        hook: "Weer die BAMI",
+        script: ["Niks opnemen: alleen posten op Instagram.","Reel → video Weer die bami → cover uit camerarol","Ook delen in feed aan"],
+        beeld: [], tips: ["Beschrijving staat in de chat (Insta-pakket)"] }
+    ]},
+    { date: "2026-12-25", name: "Vr", items: [
+      { id: "A18", slot: "Opnemen, posten 20:00", status: "ok", title: "3 dingen tegen trek in zoet", dur: "±15 s",
+        hook: "3 dingen tegen trek in ZOET",
+        script: ["▶ 3 vingers omhoog naar de lens","3 dingen die mij helpen","tegen trek in zoet.","1: kom nooit hongerig aan tafel.","Met honger heb je geen rem.","2: eet elke dag hetzelfde.","Geen twijfel, dus geen gesnaai.","En 3 werkt het best:","plan je zoet gewoon in.","Wat in je dag past,","hoef je niet te verbieden.","Welke ga jij proberen?"],
+        beeld: ["Labels: 1. Nooit hongerig · 2. Elke dag hetzelfde · 3. Plan je zoet in","Pop op 'En 3 werkt het best'"],
+        tips: ["Past mooi op eerste kerstdag: veel zoet in huis","3 vingers al in seconde 0"] }
+    ]},
+    { date: "2026-12-26", name: "Za", items: [
+      { id: "A19", slot: "Ochtend 07:00", status: "wait", title: "Een zeldzaam soort mens", dur: "±15 s",
+        hook: "Een zeldzaam soort MENS",
+        script: ["▶ Kijk recht in de lens, rustig","Er is een zeldzaam soort mens.","Die na een slechte dag","gewoon weer begint.","Geen nieuwe maandag.","Geen 'dat doe ik morgen wel'.","En het verschil?","Alleen de eerste keer terug","is zwaar.","Daarna gaat het vanzelf.","Ben jij dat?","Stuur dit naar iemand die dat is."],
+        beeld: ["'Gewoon weer begint' groot in beeld","Pop op 'En het verschil?'"],
+        tips: ["Perfect na de kerstdagen: iedereen wil weer beginnen","Rustig en eerlijk zeggen, niet schreeuwen"],
+        vragen: ["Wat was je laatste slechte dag en wat deed je de dag erna?","Zei jij vroeger ook altijd 'maandag begin ik opnieuw'?","Wie is voor jou zo'n mens, of ben jij het nu zelf?"] }
+    ]},
+    { date: "2026-12-27", name: "Zo", items: [
+      { id: "PLAN", slot: "Samen", status: "plan", title: "Weekplan maken", dur: "±15 min",
+        hook: "",
+        script: ["Stuur 2 screenshots uit TikTok Studio:","1. Inspiratie (wat mensen nu zoeken)","2. Analyse → Inhoud (je video's van deze week)","Dan bespreken we samen de nieuwe week."],
+        beeld: [], tips: ["Profiel → ☰ → TikTok Studio"] }
+    ]},
+    { date: "2026-12-28", name: "Ma", items: [] },
+    { date: "2026-12-29", name: "Di", items: [] },
+    { date: "2026-12-30", name: "Wo", items: [] }
+  ]
+};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const d0=new Date(),today=`${d0.getFullYear()}-${pad(d0.getMonth()+1)}-${pad(d0.getDate())}`;
+let done={};try{done=JSON.parse(localStorage.getItem('wesplan:done')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('wesplan:done',JSON.stringify(done))}catch(e){}};
+let sel=(WEEK.days.find(d=>d.date===today)||WEEK.days.find(d=>d.items.length)||WEEK.days[0]).date;
+const status={ok:['Klaar om op te nemen','ok'],wait:['Eerst 3 vragen beantwoorden','wait'],plan:['Planning','']};
+$('weeklabel').textContent=WEEK.label;
+function days(){
+  $('days').innerHTML=WEEK.days.map(d=>{const n=+d.date.slice(8);return `<button data-d="${d.date}" aria-pressed="${d.date===sel}" class="${d.date===today?'today':''}">${d.date===today?'Vandaag':d.name} ${n}<small>${d.items.length?d.items.length+' item'+(d.items.length>1?'s':''):'nog leeg'}</small>${d.items.length?'<span class="dot"></span>':''}</button>`}).join('');
+}
+function card(it){
+  const k=it.id, st=status[it.status]||['',''];
+  const ck=(f,l)=>`<label><input type="checkbox" data-k="${k}:${f}" ${done[k+':'+f]?'checked':''}> ${l}</label>`;
+  return `<article class="${it.kerst?'kerst':''}">
+    <div class="top"><span class="slot">${esc(it.slot)}</span>${st[0]?`<span class="tag ${st[1]}">${st[0]}</span>`:''}</div>
+    <h2>${esc(it.title)}</h2>
+    <div class="meta"><span class="tag">${esc(it.dur)}</span>${it.hook?`<span class="tag">Hook: ${esc(it.hook)}</span>`:''}</div>
+    <div class="script">${it.script.map(l=>l.startsWith('▶')?`<p class="act">${esc(l)}</p>`:`<p>${esc(l)}</p>`).join('')}</div>
+    ${it.vragen?`<details open><summary class="q">Eerst deze 3 vragen beantwoorden</summary><ul>${it.vragen.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>`:''}
+    ${it.beeld.length?`<details><summary>Wat er in beeld komt</summary><ul>${it.beeld.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>`:''}
+    ${it.tips.length?`<details><summary>Opname-tips</summary><ul>${it.tips.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>`:''}
+    ${it.status!=='plan'?`<div class="checks">${ck('rec','Opgenomen')}${ck('tt','TikTok')}${ck('ig','Instagram')}</div>`:`<div class="checks">${ck('rec','Gedaan')}</div>`}
+    ${it.status!=='plan'?`<button class="copy" data-copy="${k}">Kopieer script</button>`:''}
+  </article>`;
+}
+function show(){
+  const d=WEEK.days.find(x=>x.date===sel);
+  const dt=new Date(d.date+'T12:00:00');
+  const title=dt.toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'});
+  $('out').innerHTML=`<p class="daytitle">${esc(title.charAt(0).toUpperCase()+title.slice(1))}</p>`+(d.items.length?d.items.map(card).join(''):'<p class="empty">Nog leeg. Dit vullen we zondag samen in.</p>');
+  days();
+}
+$('days').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=b.dataset.d;show();window.claude?.hot?.snapshot?.(()=>({sel}))});
+$('out').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;done[k]=e.target.checked;save()});
+$('out').addEventListener('click',async e=>{const id=e.target.dataset.copy;if(!id)return;const it=WEEK.days.flatMap(d=>d.items).find(x=>x.id===id);const txt=it.script.filter(l=>!l.startsWith('▶')).join('\n');try{await navigator.clipboard.writeText(txt);e.target.textContent='Gekopieerd'}catch(err){e.target.textContent='Kopieren lukte niet'}setTimeout(()=>e.target.textContent='Kopieer script',1800)});
+const boot=s=>{if(s&&s.sel&&WEEK.days.some(d=>d.date===s.sel))sel=s.sel;show()};
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
+}
+</script>
+</body>
+</html>
