@@ -750,25 +750,27 @@ bij mijn doelen.
 ±65 woorden, ±20 s. Hook in beeld: "Wat verbrandt het [meest]?". Lijst die oploopt (labels per activiteit met kcal), teller "20.000 stappen" (echt getal, 1% #8). Grote woorden: DAT DACHT IK OOK · teller. 110 kilo alleen gesproken/ondertitel (Wes ok), niet in hook/cover.
 Feiten (Compendium of Physical Activities, MET × kg × uur, Wes 78 kg / 1,83 m, 30 min, bruto): wandelen 5 km/u 3,5 MET → 137 · zwemmen crawl rustig 5,8 → 226 · fietsen 16–19 km/u 6,8 → 265 · roeien gemiddeld 7,0 → 273 · hardlopen 10 km/u 9,8 → 382 · touwtjespringen gemiddeld 11,8 → 460. Stappen: pas ±0,76 m (1,83 m × 0,415) → 5 km/u ≈ 6.600 stappen/uur → 273 kcal/u bij 78 kg = ±0,041 kcal/stap → 15.000 ≈ 620, 20.000 ≈ 830 kcal (bruto). Uur hardlopen 10 km/u = 764 kcal → "net zoveel". Beschrijving: "± bij 78 kg (mijn gewicht)".
 
-### A18 · "3 dingen tegen trek in zoet" · klaar v2, goedgekeurd door Wes (2026-12-23: "ja zo klopt het")
+### A18 · "3 dingen tegen trek in zoet" · v3 (2026-12-24, Wes: "script klopt niet bij het onderwerp")
 ```
 ▶ ACTIE: 3 vingers omhoog
   naar de lens
-3 dingen die mij helpen
-tegen trek in zoet.
-Eén: kom nooit hongerig aan tafel.
-Met honger heb je geen rem.
-Twee: eet elke dag hetzelfde.
-Geen twijfel, dus geen gesnaai.
-En drie werkt het best:
-plan je zoet gewoon in.
+Trek in zoet na het eten?
+Ik heb het nog steeds.
+1: ga douchen
+of een rondje lopen.
+De trek zakt vaak vanzelf.
+2: eet je zoet
+voor het sporten.
+Dan is het brandstof.
+En 3 werkt het best:
+plan het in en hou het bij.
 Wat in je dag past,
-hoef je niet te verbieden.
+hoef je niet stiekem te pakken.
 Welke ga jij proberen?
 ```
-±45 woorden, ±15 s. Hook in beeld: "3 dingen tegen trek in [zoet]". Labels (glas-pil): "1. Nooit hongerig" · "2. Elke dag hetzelfde" · "3. Plan je zoet in". Reloop: "En drie werkt het best" (pop/zoom). Loop: "Welke ga jij proberen?" → "3 dingen…".
-v1 afgekeurd ("die tekst klopt niet"): tips zeiden niet WAAROM ze helpen tegen trek, tip 3 klonk als mislukking. Les: bij een tips-lijst moet elke tip = actie + waarom het helpt, in één logische zin.
-Bronnen: tip 1 = deel 4 ("hongerig aan tafel… geen rem") · tip 2 = bamibak (structuur) · tip 3 = MacroFactor-moment.
+±50 woorden, ±15 s. Hook in beeld: "Trek in [zoet]?". Labels: "1. Douchen of lopen" · "2. Zoet voor het sporten" · "3. Inplannen". Reloop: "En 3 werkt het best". Loop: "Welke ga jij proberen?" → "Trek in zoet…".
+v2 afgekeurd: tip 1 (hongerig aan tafel) en tip 2 (elke dag hetzelfde) gingen over honger/structuur, niet over trek in zoet. Les: elke tip moet over precies het probleem uit de hook gaan.
+Bronnen (Wes letterlijk): "'s avonds na het eten op de bank… snoepje" (12-01) · "ik probeer mezelf af te leiden: douchen, rondjes lopen" (12-10) · "een klein beetje pepernoten voor het sporten" + "eerst in mijn MacroFactor bijgehouden" (kerst-interview). Feit: trek zakt vaak na een paar minuten (vuistregel, "vaak").
 
 ### A19 · Identiteit #1 "Een zeldzaam soort mens" · voorstel, wacht op interview (2026-12-23, format: identiteit 1x/week, ochtendslot)
 ```
