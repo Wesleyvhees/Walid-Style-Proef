@@ -50,19 +50,6 @@ li{margin:3px 0}
 .copy{margin-top:10px;width:100%;min-height:44px;border-radius:12px;border:1px solid var(--g);background:none;color:var(--g);font:600 15px Inter;cursor:pointer}
 .note{color:var(--dim);font-size:14px;margin-top:22px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-.tp-btn{margin-top:12px;width:100%;min-height:52px;border-radius:14px;border:0;background:var(--g);color:#111;font:800 17px Inter;cursor:pointer}
-#tp{position:fixed;inset:0;background:#000;z-index:50;display:none;flex-direction:column}
-#tp.on{display:flex}
-#tpView{flex:1;overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(#0000,#000 12%,#000 70%,#0000)}
-#tpText{position:absolute;left:0;right:0;top:0;padding:40vh 22px 60vh;font:800 clamp(34px,9vw,56px)/1.3 Inter,sans-serif;text-align:center;will-change:transform}
-#tpText p{margin:0 0 .35em}
-#tpText .act{font-size:.42em;color:var(--gold);text-transform:uppercase;letter-spacing:.03em}
-#tpLine{position:absolute;left:0;right:0;top:34%;height:2px;background:rgba(163,180,98,.35);pointer-events:none}
-#tpCount{position:absolute;inset:0;display:none;align-items:center;justify-content:center;font:900 30vw/1 "Barlow Condensed",Inter;color:var(--g);background:rgba(0,0,0,.6)}
-.tpbar{display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#111;align-items:center}
-.tpbar button{min-height:48px;min-width:48px;border-radius:12px;border:1px solid var(--line);background:#1c1d20;color:var(--ink);font:700 16px Inter;cursor:pointer;padding:0 12px}
-.tpbar .go{flex:1;background:var(--g);color:#111;border:0}
-.tpbar span{color:var(--dim);font-size:13px;min-width:44px;text-align:center}
 </style>
 </head>
 <body>
@@ -73,15 +60,6 @@ li{margin:3px 0}
 <section id="out" aria-live="polite"></section>
 <p class="note">Elke zondag maken we samen het nieuwe weekplan. Afvinken wordt op deze telefoon bewaard.</p>
 </main>
-<div id="tp" role="dialog" aria-label="Teleprompter">
-  <div id="tpView"><div id="tpText"></div><div id="tpLine"></div><div id="tpCount"></div></div>
-  <div class="tpbar">
-    <button id="tpClose" aria-label="Sluiten">✕</button>
-    <button id="tpBack" aria-label="Opnieuw vanaf begin">⟲</button>
-    <button id="tpSlow" aria-label="Langzamer">−</button><span id="tpSpd"></span><button id="tpFast" aria-label="Sneller">+</button>
-    <button id="tpGo" class="go">Start</button>
-  </div>
-</div>
 
 <script>
 {
@@ -367,7 +345,7 @@ function card(it){
     ${it.beeld.length?`<details><summary>Wat er in beeld komt</summary><ul>${it.beeld.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>`:''}
     ${it.tips.length?`<details><summary>Opname-tips</summary><ul>${it.tips.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>`:''}
     ${it.status!=='plan'?`<div class="checks">${ck('rec','Opgenomen')}${ck('tt','TikTok')}${ck('ig','Instagram')}</div>`:`<div class="checks">${ck('rec','Gedaan')}</div>`}
-    ${it.status!=='plan'?`<button class="tp-btn" data-tp="${k}">▶ Teleprompter</button><button class="copy" data-copy="${k}">Kopieer script</button>`:''}
+    ${it.status!=='plan'?`<button class="copy" data-copy="${k}">Kopieer script</button>`:''}
   </article>`;
 }
 function show(){
@@ -380,31 +358,6 @@ function show(){
 $('days').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=b.dataset.d;show();window.claude?.hot?.snapshot?.(()=>({sel}))});
 $('out').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;done[k]=e.target.checked;save()});
 $('out').addEventListener('click',async e=>{const id=e.target.dataset.copy;if(!id)return;const it=WEEK.days.flatMap(d=>d.items).find(x=>x.id===id);const txt=it.script.filter(l=>!l.startsWith('▶')).join('\n');try{await navigator.clipboard.writeText(txt);e.target.textContent='Gekopieerd'}catch(err){e.target.textContent='Kopieren lukte niet'}setTimeout(()=>e.target.textContent='Kopieer script',1800)});
-
-// Teleprompter: script groot laten meescrollen tijdens het opnemen
-{
-const tp=$('tp'),txt=$('tpText'),go=$('tpGo'),cnt=$('tpCount');
-let spd=+(localStorage.getItem('wesplan:tpspd')||45),y=0,run=false,last=0,raf=0,lock=null;
-const showSpd=()=>$('tpSpd').textContent=spd;
-const setY=v=>{const max=Math.max(0,txt.scrollHeight-tp.clientHeight*0.6);y=Math.min(Math.max(0,v),max);txt.style.transform=`translateY(${-y}px)`;if(y>=max&&run)stop('Opnieuw')};
-const tick=t=>{if(!run)return;if(last)setY(y+spd*(t-last)/1000);last=t;raf=requestAnimationFrame(tick)};
-function stop(label){run=false;cancelAnimationFrame(raf);go.textContent=label||'Verder';lock?.release?.().catch(()=>{});lock=null}
-async function start(){
-  if(go.textContent==='Opnieuw')setY(0);
-  try{lock=await navigator.wakeLock?.request('screen')}catch(e){}
-  cnt.style.display='flex';for(const n of [3,2,1]){cnt.textContent=n;await new Promise(r=>setTimeout(r,700))}cnt.style.display='none';
-  run=true;last=0;go.textContent='Pauze';raf=requestAnimationFrame(tick)}
-go.onclick=()=>run?stop():start();
-$('tpView').onclick=()=>run?stop():null;
-$('tpBack').onclick=()=>{stop('Start');setY(0)};
-$('tpSlow').onclick=()=>{spd=Math.max(15,spd-5);showSpd();try{localStorage.setItem('wesplan:tpspd',spd)}catch(e){}};
-$('tpFast').onclick=()=>{spd=Math.min(150,spd+5);showSpd();try{localStorage.setItem('wesplan:tpspd',spd)}catch(e){}};
-$('tpClose').onclick=()=>{stop('Start');tp.classList.remove('on');document.body.style.overflow=''};
-$('out').addEventListener('click',e=>{const id=e.target.closest('[data-tp]')?.dataset.tp;if(!id)return;
-  const it=WEEK.days.flatMap(d=>d.items).find(x=>x.id===id);
-  txt.innerHTML=it.script.map(l=>l.startsWith('▶')?`<p class="act">${esc(l)}</p>`:`<p>${esc(l)}</p>`).join('');
-  tp.classList.add('on');document.body.style.overflow='hidden';stop('Start');setY(0);showSpd()});
-}
 const boot=s=>{if(s&&s.sel&&WEEK.days.some(d=>d.date===s.sel))sel=s.sel;show()};
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
 }
