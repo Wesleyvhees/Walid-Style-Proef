@@ -1,0 +1,49 @@
+# Contentmachine (Wes 2026-12-23: "richt het zo in en bouw de review-app")
+
+Gebaseerd op een video over 21 video's/week met Claude, aangepast aan ons: **2 per dag (07:00 + 20:00), kwaliteit boven aantal, alles uit Wes' eigen ervaring.**
+
+## Weekritme
+| Wanneer | Wie | Wat |
+|---|---|---|
+| **Zondag** | Wes | Stuurt 2 screenshots: TikTok Studio → **Inspiratie** (wat mensen in zijn niche zoeken) + **Analyse** van de week (per video: weergaven, kijktijd, opgeslagen). |
+| Zondag | Claude | Cijfers in `kijkcijfers.md` · trends + `wes-ervaringen.md` + `voorraad.md` + wat al gepost is (`gebruikte-beelden.json`, voorraad-status) → **weekplan** van 10–14 onderwerpen in `scripts/weekplan.md` (dagmix uit `contentplan.md`). Geen onderwerp dat al gepost is, tenzij als duidelijk vervolg. |
+| Per opnameblok | Claude → Wes | **2–3 scripts tegelijk** (op verzoek), elk met 3 interviewvragen; na de antwoorden aanpassen met zijn letterlijke woorden. |
+| Per opnameblok | Wes | **Batch-opname:** 2–3 video's achter elkaar in één sessie (bv. in de bus), upload naar Tiktok Rauw. |
+| Per video | Claude | Montage (tt.py + studio), stills zelf checken, cover, **platformpakket TikTok + Instagram**, 1%-terugblik. |
+| Per video | Wes | Kijkt de edit in de **review-app** (https://claude.ai/artifact/GDFRBJWVWJY7SNc1A9TQM6), tikt notities aan op tijd, kopieert en plakt de review in de chat → Claude past aan. "Akkoord, posten" = klaar. |
+
+## Format (1% #12, 2026-12-23, op basis van kijkcijfers.md)
+- **Standaard 10–15 s (±30–45 woorden), één punt per video.** Data: 12 s → 70–78% bekeken; 22–34 s → ±20%. Meer stof = twee video's.
+- **Seconde 0–1:** de eerste zin is het herkenbare probleem of het verrassende getal, met beweging of een voorwerp in beeld. Geen serienaam, geen aanloop, geen "dag X" als hook.
+- **Onderwerp uit wat mensen zoeken** (Inspiratie-screenshot): zoekbare vraag als titel ("hoeveel stappen per dag…"), niet "dag 25".
+- **Max 3–4 effectmomenten** naast hook en volgstempel; liever één sterk beeldmoment dan zes effecten. QA meldt >16 s en >4 effecten.
+- Referentie: beste video ooit "30 minuten lopen" (±7.000): kort, één getal, alledaags zoekbaar onderwerp.
+
+## Vaste mix per week (Wes 2026-12-24)
+- **2 video's per dag** (07:00 + 20:00), in de planner.
+- **Voeding blijft de kern** ("mijn focus ligt echt op de voeding"): structuurtjes, makkelijke tips, simpele recepten.
+- **1 recept per week** (simpel, past bij de bamibak/mealprep-lijn).
+- **1 gymvideo per week** (Wes: "dat vind ik ook wel echt heel leuk"): gym als plek, bv. een voedingstip tussen twee sets; geen oefening-uitleg nodig. Gevarieerde plek tegen "steeds dezelfde omgeving".
+- **1 identiteit-video per week** (ochtend).
+Vanaf het weekoverleg van zo 27 dec in het plan.
+
+## Identiteit-video (1x per week, ochtendslot, 2026-12-23)
+Praat tegen wie de kijker is of wil zijn ("Er is een zeldzaam soort mens…"), uit Wes' eigen ervaring, eindig met een deel-zin ("Stuur dit naar iemand die dat is"). Inclusief en rustig: nooit neerkijken op wie het nog niet lukt, geen hustle. Meten: gedeeld in de Analyse.
+
+## Weekplanner (2026-12-24, Wes: "dat ik kan zien welk script we vandaag op gaan nemen")
+Artifact https://claude.ai/artifact/R2gV4xyyyR4RBLkD9RzBvD (bron `planner/index.html`, slug c297678a-1493-4af6-a900-978c0555a65e). Per dag de scripts met hook, script groot, in beeld, opname-tips, interviewvragen en afvinken (opgenomen/TikTok/Instagram, localStorage). **Elke zondag** na het weekoverleg het `WEEK`-object bijwerken en de artifact opnieuw bijwerken (publish_files met slug + base_version). Ook tussendoor bijwerken als een script klaar of gewijzigd is.
+
+## Script 3-check (bij elk script, vóór versturen)
+1. **Klopt elk feit?** Getallen met bron of berekening (bv. MET-tabel, op Wes' gewicht 78 kg / 1,83 m). Twijfel = weglaten of vragen.
+2. **Wekt het interesse?** Hook = herkenbaar probleem of verrassend getal in seconde 0–1, één kern, loop terug naar de hook.
+   - **Reloop (1% #11, 2026-12-23):** elk script krijgt precies **1 curiosity reloop** rond 40–60% van de video, in Wes' eigen woorden. Soorten: *ontbrekend stuk* ("Maar dit vertelt niemand je." · "Eén ding vergeten de meeste mensen.") · *escalatie* ("Maar dat is nog niet het ergste." · "En nu komt het.") · *methode* ("Zo doe ik het precies." · "Dit is wat het laat werken."). Of een eigen draai ("Dat dacht ik ook." · "Saai, zeg je?"). Max 1 per video (rustig, niet verkoperig). In de montage: pop of zoom-punch op de reloop-zin. Meten: deel bekeken / kijktijd in de wekelijkse Analyse.
+3. **Snapt een beginner het?** Geen vakjargon zonder uitleg, één boodschap, haalbaar advies (visie: gezond, geen crashdieet).
+
+## Platformpakket (bij elke video)
+- **TikTok:** vaste SEO-kopieerformaat (beschrijving kort, trefwoorden, ±10 verborgen woorden, 3 hashtags, checklist).
+- **Instagram (Reels):** langere beschrijving met trefwoorden in de tekst, "Sla op voor later 📌", vraag + 👇, 3–5 hashtags; "Ook delen in feed" aan; cover uit camerarol; zelfde final.mp4 (geen TikTok-watermerk). Andere tijd dan TikTok (paar uur ertussen). Profiel: @wes.built.
+- Nergens accenten op de e.
+
+## Wat we bewust NIET overnemen
+- 3 video's per dag / 21 per week: past niet naast werk en het interview-eerst-principe.
+- Meerdere montagesessies tegelijk: niet nodig.

@@ -1,0 +1,105 @@
+{
+ "title": "Consistentie VS Snelheid",
+ "template": "los",
+ "video": "cut.mp4",
+ "captions": {
+  "highlight": [
+   "snel",
+   "start",
+   "stopt",
+   "consistentie",
+   "snelheid",
+   "verslaat",
+   "structuur",
+   "rest",
+   "vanzelf"
+  ],
+  "maxChars": 15,
+  "marker": true
+ },
+ "beats": [
+  {
+   "type": "hook",
+   "start": 0.0,
+   "end": 14.043,
+   "text": "Consistentie [VS] snelheid",
+   "size": 62,
+   "sfx": "whoosh",
+   "note": "Titel de hele video (test, patroon toppers)"
+  },
+  {
+   "type": "pop",
+   "look": "sticker",
+   "start": 0.05,
+   "end": 2.636,
+   "text": "Snel gestart, snel gestopt?",
+   "y": 420,
+   "size": 54
+  },
+  {
+   "type": "pop",
+   "look": "impact",
+   "start": 2.686,
+   "end": 3.336,
+   "text": "GESTOPT",
+   "size": 190,
+   "y": 590,
+   "sfx": "boom"
+  },
+  {
+   "type": "pop",
+   "look": "impact",
+   "start": 5.19,
+   "end": 7.103000000000001,
+   "text": "CONSISTENTIE",
+   "size": 140,
+   "y": 590,
+   "sub": "verslaat snelheid",
+   "sfx": "boom"
+  },
+  {
+   "type": "pop",
+   "look": "impact",
+   "start": 10.782,
+   "end": 11.559,
+   "text": "STRUCTUUR",
+   "size": 160,
+   "y": 590,
+   "sfx": "boom"
+  },
+  {
+   "type": "pop",
+   "look": "impact",
+   "start": 13.145,
+   "end": 13.992999999999999,
+   "text": "DE REST VOLGT",
+   "size": 130,
+   "y": 590,
+   "sfx": "boom"
+  },
+  {
+   "type": "emoji",
+   "start": 1.016,
+   "end": 3.286,
+   "src": "assets/mini_spiegel_flex_kleedkamer.png",
+   "x": 790,
+   "y": 960,
+   "size": 640,
+   "sfx": "pop",
+   "toestaan": true,
+   "note": "Snel van start: spiegelfoto"
+  },
+  {
+   "type": "emoji",
+   "start": 5.19,
+   "end": 7.1530000000000005,
+   "src": "assets/mini_gym_voorkant_nu.png",
+   "x": 790,
+   "y": 960,
+   "size": 640,
+   "sfx": "pop",
+   "toestaan": true,
+   "note": "Consistentie verslaat snelheid: jij nu"
+  }
+ ]
+}
