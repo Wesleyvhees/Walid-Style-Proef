@@ -846,6 +846,24 @@ Begin gewoon met 1.000 meer dan nu.
 ```
 ±50 woorden, ±15 s. Hook: "Hoeveel [stappen] per dag?". Teller: zijn echte stappen van vandaag (display 1 s stil, 1% #8). Reloop: "Waarom?". Feiten: ±7.000 stappen/dag = grootste gezondheidswinst (Lancet Public Health 2025, meta-analyse Ding e.a.) · 1.000 stappen ≈ 41 kcal bij 78 kg (zie A17). Vraag: hoeveel stappen heb je vandaag, en hoe kom je eraan (werk/wandelen)?
 
+### A21 · "Mijn 2026" (recap) · voorstel, wacht op interview (2026-12-26)
+```
+▶ ACTIE: telefoon omhoog,
+  scroll door je eigen video's
+Mijn 2026 in 15 seconden.
+Begonnen met video's.
+Bijna niemand keek.
+Toch bleef ik posten.
+Nu kijken er ruim 1.000 mee.
+En het belangrijkste?
+Ik ben zelf ook blijven gaan.
+Gym, wandelen, mijn eten.
+2027: zelfde plan.
+Ben jij er weer bij?
+```
+±45 woorden, ±15 s. Hook in beeld: "Mijn [2026]". Montage-idee: flitsen (0,3 s) van eigen 2026-video's/B-roll onder "Toch bleef ik posten". Reloop: "En het belangrijkste?". Geen kilo's (FYP). Feit: ruim 1.000 volgers (kijkcijfers.md: 1.020, Wes noemt nu 1.300).
+Vragen: 1. Wat was jouw beste of zwaarste moment van 2026? 2. Wanneer begon je met video's en hoe voelde dat? 3. Wat is je plan voor 2027?
+
 ## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
 - C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).
 - C2 "Strakke shirts": hield van strakke kleding, tot hij het niet meer aan wou.
