@@ -864,6 +864,25 @@ Ben jij er weer bij?
 ±45 woorden, ±15 s. Hook in beeld: "Mijn [2026]". Montage-idee: flitsen (0,3 s) van eigen 2026-video's/B-roll onder "Toch bleef ik posten". Reloop: "En het belangrijkste?". Geen kilo's (FYP). Feit: ruim 1.000 volgers (kijkcijfers.md: 1.020, Wes noemt nu 1.300).
 Vragen: 1. Wat was jouw beste of zwaarste moment van 2026? 2. Wanneer begon je met video's en hoe voelde dat? 3. Wat is je plan voor 2027?
 
+### A22 · Stitch "Is calorieen tellen dom?" · voorstel, wacht op interview (2026-12-27)
+Stitch op een video van een andere maker (0–5,5 s: "Ik vind calorieen tellen echt een van de domste dingen die je kunt doen. Sorry, not sorry."). Respectvol, eigen ervaring, niet aanvallen.
+```
+▶ ACTIE: MacroFactor open
+  op je telefoon, naar de lens
+Is calorieen tellen dom?
+Ik deed het jaren niet.
+Luister naar je lichaam.
+Mijn lichaam zei: koekjes,
+chocoladepinda's, zoveel mogelijk.
+En weet je wat tellen mij gaf?
+Overzicht.
+Ik zie wat er in mijn dag past.
+Dus dom? Voor mij niet.
+```
+±45 woorden, ±15 s. Hook in beeld: "Is calorieen tellen [dom]?". Antwoord op het eind: "Voor mij niet" (1% #14). Reloop: "En weet je wat tellen mij gaf?". Bewijs: MacroFactor-scherm 1 s stil. Bronnen: Wes 2026-12-10 ("Suikerpinda's, chocoladepinda's, koekjes, snoepjes. Zoveel mogelijk en zo zoet mogelijk") + kerst-interview ("Ik hou alles bij… overzicht").
+Vragen: 1. Hoe lang tel je al, en waarom ben je begonnen? 2. Waar heeft ze volgens jou gelijk in? 3. Blijf je altijd tellen, of is het een hulpmiddel voor nu?
+Bron-clip NIET in onze montage: Wes stitcht in de TikTok-app (Delen → Stitch → 0–5,5 s) en voegt daar onze bewerkte video toe.
+
 ## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
 - C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).
 - C2 "Strakke shirts": hield van strakke kleding, tot hij het niet meer aan wou.
