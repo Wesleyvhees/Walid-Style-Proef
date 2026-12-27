@@ -772,7 +772,7 @@ Welke ga jij proberen?
 v2 afgekeurd: tip 1 (hongerig aan tafel) en tip 2 (elke dag hetzelfde) gingen over honger/structuur, niet over trek in zoet. Les: elke tip moet over precies het probleem uit de hook gaan.
 Bronnen (Wes letterlijk): "'s avonds na het eten op de bank… snoepje" (12-01) · "ik probeer mezelf af te leiden: douchen, rondjes lopen" (12-10) · "een klein beetje pepernoten voor het sporten" + "eerst in mijn MacroFactor bijgehouden" (kerst-interview). Feit: trek zakt vaak na een paar minuten (vuistregel, "vaak").
 
-### A19 · Identiteit #1 "Een zeldzaam soort mens" · v2 na interview (2026-12-27), wacht op akkoord
+### A19 · Identiteit #1 "Een zeldzaam soort mens" · opgenomen & bewerkt (20,2 s, voorraadcheck 89%) · v2
 ```
 ▶ ACTIE: kijk recht in de lens,
   rustig

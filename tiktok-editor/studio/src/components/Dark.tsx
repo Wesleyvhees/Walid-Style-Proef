@@ -111,7 +111,7 @@ export const NotesCard: React.FC<{ beat: any }> = ({ beat }) => {
   const p = enter(frame, beat.start, fps, 16) * exit(frame, beat.end, fps, 0.18);
   const items: { text: string; at: number }[] = beat.items ?? [];
   return (
-    <div style={{ position: "absolute", left: 80, right: 80, top: beat.y ?? 240, borderRadius: 40, background: "rgba(24,24,26,0.95)", border: "1.5px solid rgba(255,255,255,0.1)", padding: "40px 50px 34px", opacity: p, transform: `translateY(${(1 - p) * -30}px) scale(${0.97 + 0.03 * p})`, boxShadow: "0 24px 60px rgba(0,0,0,0.5)" }}>
+    <div style={{ position: "absolute", left: 80, right: 80, top: beat.y ?? 240, borderRadius: 40, background: "rgba(24,24,26,0.95)", border: "1.5px solid rgba(255,255,255,0.1)", padding: "40px 50px 34px", opacity: p, transformOrigin: "top center", transform: `translateY(${(1 - p) * -30}px) scale(${(0.97 + 0.03 * p) * (beat.scale ?? 1)})`, boxShadow: "0 24px 60px rgba(0,0,0,0.5)" }}>
       <div style={{ ...fontCss("sans"), fontSize: 62, fontWeight: 800, color: "#fff" }}>{beat.title ?? "Notities"}</div>
       <div style={{ ...fontCss("sans"), fontSize: 32, color: "rgba(255,255,255,0.45)", marginTop: 4, marginBottom: 18 }}>{beat.subtitle ?? "vandaag"}</div>
       {items.map((it, i) => {
