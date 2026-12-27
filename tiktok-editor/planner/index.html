@@ -62,7 +62,17 @@ li{margin:3px 0}
 .qrow textarea{flex:1;min-height:76px;border-radius:10px;border:1px solid var(--line);background:#0f1011;color:var(--ink);font:16px/1.4 Inter,sans-serif;padding:10px;resize:vertical}
 .mic{display:none;flex:none;width:52px;border-radius:10px;border:1px solid var(--line);background:#1c1d20;color:var(--ink);font-size:22px;cursor:pointer}
 body.hasmic .mic{display:block}
-.mic.on{background:var(--red);border-color:var(--red)}
+.mic.on{background:var(--red);border-color:var(--red);color:#fff;animation:puls 1s ease-in-out infinite}
+@keyframes puls{0%,100%{box-shadow:0 0 0 0 rgba(215,38,61,.7)}50%{box-shadow:0 0 0 8px rgba(215,38,61,0)}}
+.qrow textarea.luistert{border:2px solid var(--red);background:#1f1114}
+.livebar{display:none;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;background:var(--red);color:#fff;border-radius:16px;padding:12px 14px;font:700 16px Inter;box-shadow:0 8px 30px rgba(0,0,0,.5);align-items:center;gap:10px}
+.livebar.on{display:flex}
+.livebar .dotr{width:12px;height:12px;border-radius:12px;background:#fff;flex:none;animation:knip 1s infinite}
+@keyframes knip{50%{opacity:.2}}
+.livebar .txt{flex:1;min-width:0}
+.livebar .txt small{display:block;font-weight:400;font-size:14px;opacity:.9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.livebar button{flex:none;min-height:44px;border-radius:10px;border:0;background:#fff;color:var(--red);font:800 15px Inter;padding:0 14px;cursor:pointer}
+@media(prefers-reduced-motion:reduce){.mic.on,.livebar .dotr{animation:none}}
 .sendans{margin-top:12px;width:100%;min-height:52px;border-radius:12px;border:0;background:var(--g);color:#111;font:800 16px Inter;cursor:pointer}
 .sendans:disabled{opacity:.6}
 .state{color:var(--dim);font-size:14px;margin:6px 0 0}
@@ -77,6 +87,7 @@ body.hasmic .mic{display:block}
 <section id="out" aria-live="polite"></section>
 <p class="note">Elke zondag maken we samen het nieuwe weekplan. Afvinken wordt op deze telefoon bewaard.</p>
 </main>
+<div class="livebar" id="live" role="status" aria-live="polite"><span class="dotr"></span><div class="txt">Ik luister... praat maar<small id="livetxt"></small></div><button id="livestop">Stop</button></div>
 
 <script>
 {
@@ -558,7 +569,11 @@ $('out').addEventListener('click',async e=>{const k=e.target.dataset.sendans;if(
 let dict=null,micKey=null;
 window.claude?.use?.("dictation").then(d=>{if(!d)return;dict=d;document.body.classList.add('hasmic');
   d.onFinal(({text})=>{if(!micKey||!text)return;const [k,i]=micKey.split('|');const ta=document.querySelector(`[data-ans="${micKey}"]`);const cur=((ans[k]||[])[+i]||'');const v=(cur?cur.replace(/\s*$/,' '):'')+text.trim();(ans[k]=ans[k]||[])[+i]=v;if(ta)ta.value=v;saveAns()});
-  d.onState(({state})=>{document.querySelectorAll('.mic').forEach(b=>{const on=state==='listening'&&b.dataset.mic===micKey;b.classList.toggle('on',on);b.textContent=on?'■':'🎤'});if(state!=='listening')micKey=null})}).catch(()=>{});
+  d.onPartial(({text})=>{$('livetxt').textContent=text||''});
+  d.onState(({state})=>{const on=state==='listening';document.querySelectorAll('.mic').forEach(b=>{const me=on&&b.dataset.mic===micKey;b.classList.toggle('on',me);b.textContent=me?'■':'🎤';b.setAttribute('aria-label',me?'Stop met inspreken':'Inspreken')});
+    document.querySelectorAll('[data-ans]').forEach(t=>t.classList.toggle('luistert',on&&t.dataset.ans===micKey));
+    $('live').classList.toggle('on',on);if(!on){$('livetxt').textContent='';micKey=null}})}).catch(()=>{});
+$('livestop').onclick=()=>{dict?.stop().catch(()=>{})};
 $('out').addEventListener('click',e=>{const m=e.target.closest('[data-mic]');if(!m||!dict)return;
   if(micKey===m.dataset.mic){dict.stop().catch(()=>{});return}
   if(micKey)dict.stop().catch(()=>{});
