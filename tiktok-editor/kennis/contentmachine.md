@@ -33,6 +33,9 @@ Praat tegen wie de kijker is of wil zijn ("Er is een zeldzaam soort mens…"), u
 ## Weekplanner (2026-12-24, Wes: "dat ik kan zien welk script we vandaag op gaan nemen")
 Artifact https://claude.ai/artifact/R2gV4xyyyR4RBLkD9RzBvD (bron `planner/index.html`, slug c297678a-1493-4af6-a900-978c0555a65e). Per dag de scripts met hook, script groot, in beeld, opname-tips, interviewvragen en afvinken (opgenomen/TikTok/Instagram, localStorage). **Elke zondag** na het weekoverleg het `WEEK`-object bijwerken en de artifact opnieuw bijwerken (publish_files met slug + base_version). Ook tussendoor bijwerken als een script klaar of gewijzigd is.
 
+## Open vraag (1% #14, 2026-12-27)
+Hook = open vraag, antwoord pas in de laatste 3 s (bewezen: "Wat verbrandt het meest?" 9,0 s kijktijd vs "5 tips" 4,8 s). Vraag-video 20–25 s mag; tip-lijsten alleen als vraag ("Welke van deze 3 werkt het best?").
+
 ## Script 3-check (bij elk script, vóór versturen)
 1. **Klopt elk feit?** Getallen met bron of berekening (bv. MET-tabel, op Wes' gewicht 78 kg / 1,83 m). Twijfel = weglaten of vragen.
 2. **Wekt het interesse?** Hook = herkenbaar probleem of verrassend getal in seconde 0–1, één kern, loop terug naar de hook.

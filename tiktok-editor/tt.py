@@ -955,15 +955,23 @@ def cmd_voorraadcheck(a):
             blok = (m.group(0), cb.group(1)); break
     if not blok:
         sys.exit(f"{a.code} met script niet gevonden in scripts/voorraad.md")
-    lines = [l for l in blok[1].splitlines() if l.strip() and not l.strip().startswith("▶")]
+    lines, act = [], False
+    for l in blok[1].splitlines():  # ▶ ACTIE-regels en hun ingesprongen vervolgregel zijn geen tekst
+        if l.strip().startswith("▶"): act = True; continue
+        if act and l.startswith((" ", "\t")): continue
+        act = False
+        if l.strip(): lines.append(l)
     key = lambda w: re.sub(r"[^\wéëèïö']", "", w.lower())
     script = [key(w) for w in " ".join(lines).split() if key(w)]
     W = [w for w in json.load(open(os.path.join(a.project, "words.json"))) if key(w["w"])]
     said = [key(w["w"]) for w in W]
     sm = difflib.SequenceMatcher(a=script, b=said, autojunk=False)
     print(f"Voorraad-check {blok[0][4:]}\n  {round(sm.ratio() * 100)}% gelijk · script {len(script)} woorden, gezegd {len(said)}")
-    if len(script) > 45:
-        print(f"  ⚠ script {len(script)} woorden ≈ {len(script) / 3.2:.0f} s: standaard is 10–15 s (max ±45 woorden, 1% #12)")
+    vraag = lines[0].strip().endswith("?") if lines else False  # 1% #14: open vraag als hook
+    if not vraag:
+        print(f"  ⚠ eerste zin '{lines[0].strip() if lines else ''}' is geen open vraag (1% #14): antwoord pas in de laatste 3 s")
+    if len(script) > (75 if vraag else 45):
+        print(f"  ⚠ script {len(script)} woorden ≈ {len(script) / 3.2:.0f} s: standaard 10–15 s (±45 woorden), vraag-video max 25 s (±75 woorden) (1% #12/#14)")
     extra = 0.0
     for op, i1, i2, j1, j2 in sm.get_opcodes():
         if op == "equal":

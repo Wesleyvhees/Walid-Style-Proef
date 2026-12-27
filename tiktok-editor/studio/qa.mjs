@@ -122,7 +122,12 @@ export function qa(sb) {
       for (const it of b.items ?? []) if (/[éèëê]/i.test(it.text ?? "")) report.push(`Accent op de e in ${b.type}-item "${it.text}" — schrijf zonder accent`); } }
   // 1% #12 (2026-12-23): standaard 10–15 s (kortste video's houden 70–78% vast, 22–34 s maar ±20%) en max 3 effectmomenten
   { const ws = sb.words ?? []; const dur = ws.length ? ws[ws.length - 1].e : 0;
-    if (dur > 16) report.push(`Lengte ${dur.toFixed(1)} s — standaard is 10–15 s (1% #12): knip naar één punt of maak er twee video's van`);
+    // 1% #14 (2026-12-27, kijkcijfers: "Wat verbrandt het meest?" 25 s won van 17-18 s-video's): open vraag als hook, antwoord in de laatste 3 s; vraag-video mag 20-25 s
+    const hook = (sb.beats ?? []).find(b => b.type === "hook"); const vraag = /\?/.test(hook?.text ?? "");
+    if (hook && !vraag) report.push(`Hook "${hook.text}" is geen open vraag (1% #14): liever een vraag waarvan het antwoord pas in de laatste 3 s komt`);
+    if (hook && /\btips?\b/i.test(hook.text ?? "") && !vraag) report.push(`Tip-lijst zonder vraag scoorde het laagst (5 tips kerstavond: 4,8 s kijktijd) — maak er een vraag van (1% #14)`);
+    const max = vraag ? 25 : 16;
+    if (dur > max) report.push(`Lengte ${dur.toFixed(1)} s — standaard is 10–15 s, vraag-video max 25 s (1% #12/#14): knip naar één punt`);
     const fx = (sb.beats ?? []).filter(b => !["hook","volgstempel"].includes(b.type)).length;
     if (fx > 4) report.push(`${fx} effectmomenten — max 3–4 in een korte video (1% #12): liever één sterk beeldmoment`); }
   // 1% (2026-12-15, kerst deel 3): kilogetal in de ondertitels = FYP-risico (TikTok leest ondertitels mee)
