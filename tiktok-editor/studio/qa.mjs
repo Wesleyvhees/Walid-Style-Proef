@@ -39,7 +39,7 @@ function box(b) {
   if (b.type === "checklist") { const w = b.w ?? 560, x = b.x ?? 540 - w / 2, y = b.y ?? 230; return { x0: x, x1: x + w, y0: y, y1: y + 90 + (b.items ?? []).length * 70 }; }
   if (b.type === "search") { const y = b.y ?? 250; return { x0: 60, x1: 1020, y0: y, y1: y + 118 + (b.suggestions?.length ? 50 + b.suggestions.length * 70 : 0) }; }
   if (b.type === "counter") { const s = b.size ?? 230, y = b.y ?? 330; return { x0: 160, x1: 920, y0: y, y1: y + s * 1.18 + 24 + (b.unit ? s * 0.5 : 0) + (b.sub ? 60 : 0) }; }
-  if (b.type === "notes") { const y = b.y ?? 240; return { x0: 80, x1: 1000, y0: y, y1: y + 170 + (b.items ?? []).length * 92 }; }
+  if (b.type === "notes") { const y = b.y ?? 240, k = b.scale ?? 1, w = 920 * k; return { x0: 540 - w / 2, x1: 540 + w / 2, y0: y, y1: y + (170 + (b.items ?? []).length * 92) * k }; }
   return null;
 }
 
@@ -100,6 +100,22 @@ export function qa(sb) {
         else report.push(`${tag}: raakt je gezicht (controleer in de stills)`);
       }
     }
+  }
+  // 1% #15 (2026-12-27, zeldzaam soort mens: notitie-kaart viel over de ogen, QA zei "alles vrij"):
+  // de hele beat door (elke 0,25 s) meten of iets over je OGEN valt, met de echte gezichtspositie
+  // (+10% marge voor jump-zooms en naar voren leunen). Alleen melden, niet verschuiven.
+  if (faces.length) for (const b of sb.beats) {
+    if (b.qa === false || ["hook", "volgstempel"].includes(b.type) || b.toestaan) continue;
+    const bx = box(b); if (!bx) continue;
+    let hit = null;
+    for (let t = b.start + 0.05; t < b.end && !hit; t += 0.25) {
+      if (inSplit(t)) continue;
+      const f = faceAt(t); if (!f) continue;
+      const [fx, fy, fw, fh] = f, cx = fx + fw / 2, cy = fy + fh / 2, g = 1.1;
+      const eyes = { x0: cx - fw * 0.38 * g, x1: cx + fw * 0.38 * g, y0: cy - fh * 0.28 * g, y1: cy + fh * 0.02 * g };
+      if (inter(bx, eyes) > 0.12 * area(eyes)) hit = t;
+    }
+    if (hit !== null) report.push(`${b.type}${b.text ? ` '${b.text}'` : b.title ? ` '${b.title}'` : ""} @${b.start}s: valt over je OGEN rond ${hit.toFixed(1)} s → hoger zetten, kleiner maken (scale) of korter laten staan`);
   }
   // overlays die elkaar raken op hetzelfde moment (melden)
   const vis = sb.beats.filter((b) => b.type !== "hook" && b.qa !== false && box(b));
