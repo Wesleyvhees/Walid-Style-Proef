@@ -566,18 +566,28 @@ $('out').addEventListener('click',async e=>{const k=e.target.dataset.sendans;if(
   const ok=await bezorg(`antwoorden/${k}`,{id:k,title:it.title,vragen:it.vragen,antwoorden:a,updated:Date.now()},msg,e.target,'Stuur antwoorden naar Claude',$('st-'+k),'Verstuurd. Zeg in de chat "antwoorden staan erin".');
   if(ok){sent[k]=true;saveAns()}});
 // inspreken
-let dict=null,micKey=null;
+let dict=null,micKey=null,tgt=null,base='',partial='',lastReason='';
+const setAns=(key,v)=>{const [k,i]=key.split('|');(ans[k]=ans[k]||[])[+i]=v;const ta=document.querySelector(`[data-ans="${key}"]`);if(ta){ta.value=v;ta.scrollTop=ta.scrollHeight}saveAns()};
+const join=(a,b)=>(a&&b?a.replace(/\s*$/,' '):a)+(b||'').trim();
+function commitPartial(){if(tgt&&partial){base=join(base,partial);partial='';setAns(tgt,base)}}
+function micUI(on){document.querySelectorAll('.mic').forEach(b=>{const me=on&&b.dataset.mic===micKey;b.classList.toggle('on',me);b.textContent=me?'■':'🎤';b.setAttribute('aria-label',me?'Stop met inspreken':'Inspreken')});
+  document.querySelectorAll('[data-ans]').forEach(t=>t.classList.toggle('luistert',on&&t.dataset.ans===micKey));$('live').classList.toggle('on',on)}
 window.claude?.use?.("dictation").then(d=>{if(!d)return;dict=d;document.body.classList.add('hasmic');
-  d.onFinal(({text})=>{if(!micKey||!text)return;const [k,i]=micKey.split('|');const ta=document.querySelector(`[data-ans="${micKey}"]`);const cur=((ans[k]||[])[+i]||'');const v=(cur?cur.replace(/\s*$/,' '):'')+text.trim();(ans[k]=ans[k]||[])[+i]=v;if(ta)ta.value=v;saveAns()});
-  d.onPartial(({text})=>{$('livetxt').textContent=text||''});
-  d.onState(({state})=>{const on=state==='listening';document.querySelectorAll('.mic').forEach(b=>{const me=on&&b.dataset.mic===micKey;b.classList.toggle('on',me);b.textContent=me?'■':'🎤';b.setAttribute('aria-label',me?'Stop met inspreken':'Inspreken')});
-    document.querySelectorAll('[data-ans]').forEach(t=>t.classList.toggle('luistert',on&&t.dataset.ans===micKey));
-    $('live').classList.toggle('on',on);if(!on){$('livetxt').textContent='';micKey=null}})}).catch(()=>{});
+  d.onPartial(({text})=>{partial=text||'';$('livetxt').textContent=partial;if(tgt)setAns(tgt,join(base,partial))});
+  d.onFinal(({text})=>{if(!tgt||!text)return;base=join(base,text);partial='';$('livetxt').textContent='';setAns(tgt,base)});
+  d.onState(({state,reason})=>{const on=state==='listening';if(reason)lastReason=reason;micUI(on);
+    if(!on){commitPartial();$('livetxt').textContent='';micKey=null;
+      const key=tgt;tgt=null;const v=key?((ans[key.split('|')[0]]||[])[+key.split('|')[1]]||''):'';
+      if(key&&!v.trim()){const st=$('st-'+key.split('|')[0]);if(st){st.classList.remove('ok');st.textContent='Ik hoorde niks'+(lastReason&&lastReason!=='stopped'&&lastReason!=='viewer_stopped'?' ('+lastReason+')':'')+'. Gebruik anders de microfoon op je toetsenbord.'}}}})}).catch(()=>{});
 $('livestop').onclick=()=>{dict?.stop().catch(()=>{})};
 $('out').addEventListener('click',e=>{const m=e.target.closest('[data-mic]');if(!m||!dict)return;
   if(micKey===m.dataset.mic){dict.stop().catch(()=>{});return}
-  if(micKey)dict.stop().catch(()=>{});
-  micKey=m.dataset.mic;dict.start().catch(err=>{micKey=null;if(String(err?.message||err).includes('not_granted'))document.body.classList.remove('hasmic')})});
+  if(micKey){dict.stop().catch(()=>{})}
+  micKey=tgt=m.dataset.mic;partial='';lastReason='';const [k,i]=tgt.split('|');base=((ans[k]||[])[+i]||'');
+  micUI(true);$('livetxt').textContent='';
+  dict.start().catch(err=>{const msg=String(err?.message||err);micUI(false);micKey=tgt=null;
+    const st=$('st-'+k);if(st){st.classList.remove('ok');st.textContent=msg.includes('not_granted')?'Microfoon geweigerd. Gebruik de microfoon op je toetsenbord.':'Inspreken lukt hier niet ('+msg+'). Gebruik de microfoon op je toetsenbord.'}
+    if(msg.includes('not_granted'))document.body.classList.remove('hasmic')})});
 const boot=s=>{if(s&&s.sel&&WEEK.days.some(d=>d.date===s.sel))sel=s.sel;show()};
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
 }
