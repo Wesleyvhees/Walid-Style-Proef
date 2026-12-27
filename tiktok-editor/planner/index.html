@@ -103,35 +103,15 @@ const WEEK = {
      "slot": "Ochtend · 07:00",
      "status": "wait",
      "title": "Een zeldzaam soort mens",
-     "dur": "±15 s",
-     "hook": "Een zeldzaam soort MENS",
-     "script": [
-      "▶ Kijk recht in de lens, rustig",
-      "Er is een zeldzaam soort mens.",
-      "Die na een slechte dag",
-      "gewoon weer begint.",
-      "Geen nieuwe maandag.",
-      "Geen 'dat doe ik morgen wel'.",
-      "En het verschil?",
-      "Alleen de eerste keer terug",
-      "is zwaar.",
-      "Daarna gaat het vanzelf.",
-      "Ben jij dat?",
-      "Stuur dit naar iemand die dat is."
-     ],
-     "beeld": [
-      "'Gewoon weer begint' groot in beeld",
-      "Pop op 'En het verschil?'"
-     ],
+     "dur": "±17 s",
+     "hook": "Wanneer begin jij OPNIEUW?",
+     "script": ["▶ Kijk recht in de lens, rustig", "Wanneer begin jij opnieuw?", "Ik zei altijd: maandag.", "Of volgende week.", "Of ik doe het later wel.", "Mijn laatste slechte dag?", "Niks voorbereid.", "Geen ontbijt, geen lunch klaar.", "En weet je wat een zeldzaam", "soort mens dan doet?", "Die blijft niet hangen.", "Die pakt morgen gewoon weer door.", "Dat ben ik nu.", "Ben jij dat ook?"],
+     "beeld": ["maandag · volgende week · later wel verschijnen en worden doorgestreept","Pop op de reloop, groot woord DOOR"],
      "tips": [
       "Perfect na de kerstdagen: iedereen wil weer beginnen",
       "Rustig en eerlijk zeggen"
      ],
-     "vragen": [
-      "Wat was je laatste slechte dag en wat deed je de dag erna?",
-      "Zei jij vroeger ook altijd 'maandag begin ik opnieuw'?",
-      "Wie is voor jou zo'n mens, of ben jij het nu zelf?"
-     ]
+     "vragen": ["Klopt v2 zo? Dan is hij klaar om op te nemen."]
     },
     {
      "id": "A18",
@@ -502,7 +482,11 @@ const d0=new Date(),today=`${d0.getFullYear()}-${pad(d0.getMonth()+1)}-${pad(d0.
 let done={};try{done=JSON.parse(localStorage.getItem('wesplan:done')||'{}')}catch(e){}
 const save=()=>{try{localStorage.setItem('wesplan:done',JSON.stringify(done))}catch(e){}};
 let ans={},sent={};try{ans=JSON.parse(localStorage.getItem('wesplan:ans')||'{}');sent=JSON.parse(localStorage.getItem('wesplan:sent')||'{}')}catch(e){}
-const saveAns=()=>{try{localStorage.setItem('wesplan:ans',JSON.stringify(ans));localStorage.setItem('wesplan:sent',JSON.stringify(sent))}catch(e){}};
+let ansQ={};try{ansQ=JSON.parse(localStorage.getItem('wesplan:ansq')||'{}')}catch(e){}
+const saveAns=()=>{try{localStorage.setItem('wesplan:ans',JSON.stringify(ans));localStorage.setItem('wesplan:sent',JSON.stringify(sent));localStorage.setItem('wesplan:ansq',JSON.stringify(ansQ))}catch(e){}};
+// nieuwe vragen bij een script = oude antwoorden niet in de nieuwe vakjes zetten
+for(const it of WEEK.days.flatMap(d=>d.items)){if(!it.vragen)continue;const q=it.vragen.join('|');if(ansQ[it.id]!==q){if((ansQ[it.id]!==undefined)||((ans[it.id]||[]).length>it.vragen.length)){delete ans[it.id];delete sent[it.id]}ansQ[it.id]=q}}
+saveAns();
 let fbs={};try{fbs=JSON.parse(localStorage.getItem('wesplan:fb')||'{}')}catch(e){}
 let sel=(WEEK.days.find(d=>d.date===today)||WEEK.days.find(d=>d.items.length)||WEEK.days[0]).date;
 const status={idee:['Idee: eerst 3 vragen','wait'],ok:['Klaar om op te nemen','ok'],wait:['Eerst 3 vragen beantwoorden','wait'],plan:['Planning','']};
@@ -548,7 +532,7 @@ $('out').addEventListener('input',e=>{const k=e.target.dataset.fb;if(!k)return;f
 const item=k=>WEEK.days.flatMap(d=>d.items).find(x=>x.id===k);
 let db=null;
 window.claude?.use?.("db").then(d=>{db=d;if(!d)return;
-  d.collection("antwoorden").get().then(q=>{let ch=false;for(const doc of q.docs){const v=doc.data();if(v&&Array.isArray(v.antwoorden)&&!(ans[v.id]||[]).some(x=>x)){ans[v.id]=v.antwoorden.slice();sent[v.id]=true;ch=true}}
+  d.collection("antwoorden").get().then(q=>{let ch=false;for(const doc of q.docs){const v=doc.data();if(v&&Array.isArray(v.antwoorden)&&Array.isArray(v.vragen)&&v.vragen.join('|')===ansQ[v.id]&&!(ans[v.id]||[]).some(x=>x)){ans[v.id]=v.antwoorden.slice();sent[v.id]=true;ch=true}}
     if(ch&&!document.activeElement?.dataset?.ans){saveAns();show()}}).catch(()=>{})}).catch(()=>{});
 async function bezorg(doc,data,msg,btn,label,stEl,okText){
   btn.disabled=true;btn.textContent='Versturen...';

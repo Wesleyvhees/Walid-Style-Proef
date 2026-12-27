@@ -772,26 +772,26 @@ Welke ga jij proberen?
 v2 afgekeurd: tip 1 (hongerig aan tafel) en tip 2 (elke dag hetzelfde) gingen over honger/structuur, niet over trek in zoet. Les: elke tip moet over precies het probleem uit de hook gaan.
 Bronnen (Wes letterlijk): "'s avonds na het eten op de bank… snoepje" (12-01) · "ik probeer mezelf af te leiden: douchen, rondjes lopen" (12-10) · "een klein beetje pepernoten voor het sporten" + "eerst in mijn MacroFactor bijgehouden" (kerst-interview). Feit: trek zakt vaak na een paar minuten (vuistregel, "vaak").
 
-### A19 · Identiteit #1 "Een zeldzaam soort mens" · voorstel, wacht op interview (2026-12-23, format: identiteit 1x/week, ochtendslot)
+### A19 · Identiteit #1 "Een zeldzaam soort mens" · v2 na interview (2026-12-27), wacht op akkoord
 ```
 ▶ ACTIE: kijk recht in de lens,
   rustig
-Er is een zeldzaam soort mens.
-Die na een slechte dag
-gewoon weer begint.
-Geen nieuwe maandag.
-Geen "dat doe ik morgen wel".
-En het verschil?
-Alleen de eerste keer terug
-is zwaar.
-Daarna gaat het vanzelf.
-Ben jij dat?
-Stuur dit naar iemand die dat is.
+Wanneer begin jij opnieuw?
+Ik zei altijd: maandag.
+Of volgende week.
+Of ik doe het later wel.
+Mijn laatste slechte dag?
+Niks voorbereid.
+Geen ontbijt, geen lunch klaar.
+En weet je wat een zeldzaam
+soort mens dan doet?
+Die blijft niet hangen.
+Die pakt morgen gewoon weer door.
+Dat ben ik nu.
+Ben jij dat ook?
 ```
-±47 woorden, ±15 s. Hook in beeld: "Een zeldzaam soort [mens]". Deel-zin groot: "Gewoon weer begint". Reloop: "En het verschil?" (pop/zoom). Loop: "…iemand die dat is." → "Er is een zeldzaam soort mens." Doel: delen (identiteit).
-Bronnen: "dat doe je morgen wel" (drempel, 2026-12-15) · "als we de eerste keer weer waren gegaan, konden we daarna gewoon structureel doorpakken" (vriendin, 2026-12-15).
-Visie-check: inclusief (iedereen kan dit worden), geen neerkijken, geen hustle.
-Vragen: 1. Wat was je laatste slechte dag en wat deed je de dag erna? 2. Begon jij vroeger altijd "maandag opnieuw"? 3. Wie is voor jou zo'n mens, of ben jij het nu zelf?
+±55 woorden, ±17 s (vraag-video, 1% #14). Hook in beeld: "Wanneer begin jij [opnieuw]?". Antwoord pas op het eind: "pakt morgen gewoon weer door" + "Dat ben ik nu" (Wes: "ik ben dat nu!"). Reloop: "En weet je wat een zeldzaam soort mens dan doet?" (pop/zoom). Effecten: stack "maandag · volgende week · later wel" (doorgestreept), groot woord DOOR. Loop: "Ben jij dat ook?" → "Wanneer begin jij opnieuw?".
+Bronnen: Wes letterlijk (planner 2026-12-27). Niets verzonnen over wat hij de dag erna deed.
 
 ### K24 · Kerstavond 24 dec · "5 tips voor kerstavond" · opgenomen & bewerkt (16,8 s) · v3 strak (Wes' eigen tips 2026-12-24 + regels #11/#12)
 ```
