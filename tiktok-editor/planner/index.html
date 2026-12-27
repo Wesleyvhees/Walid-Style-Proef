@@ -55,7 +55,18 @@ li{margin:3px 0}
 .fb textarea{width:100%;min-height:84px;border-radius:10px;border:1px solid var(--line);background:#17181a;color:var(--ink);font:16px/1.4 Inter,sans-serif;padding:10px;resize:vertical}
 .fb button{margin-top:8px;width:100%;min-height:48px;border-radius:12px;border:0;background:var(--gold);color:#111;font:800 16px Inter;cursor:pointer}
 .fb .hint{color:var(--dim);font-size:13px;margin-top:6px}
-.fb .fallback{display:none;margin-top:8px}
+.fb .fallback,.qa .fallback{display:none;margin-top:8px;width:100%;min-height:90px;border-radius:10px;border:1px solid var(--line);background:#17181a;color:var(--ink);font:14px/1.4 Inter,sans-serif;padding:8px}
+.qa{margin:8px 0 12px}
+.qa label{display:block;font-weight:600;margin:12px 0 6px;font-size:16px}
+.qrow{display:flex;gap:8px;align-items:stretch}
+.qrow textarea{flex:1;min-height:76px;border-radius:10px;border:1px solid var(--line);background:#0f1011;color:var(--ink);font:16px/1.4 Inter,sans-serif;padding:10px;resize:vertical}
+.mic{display:none;flex:none;width:52px;border-radius:10px;border:1px solid var(--line);background:#1c1d20;color:var(--ink);font-size:22px;cursor:pointer}
+body.hasmic .mic{display:block}
+.mic.on{background:var(--red);border-color:var(--red)}
+.sendans{margin-top:12px;width:100%;min-height:52px;border-radius:12px;border:0;background:var(--g);color:#111;font:800 16px Inter;cursor:pointer}
+.sendans:disabled{opacity:.6}
+.state{color:var(--dim);font-size:14px;margin:6px 0 0}
+.state.ok{color:var(--g)}
 </style>
 </head>
 <body>
@@ -479,6 +490,8 @@ const pad=n=>String(n).padStart(2,'0');
 const d0=new Date(),today=`${d0.getFullYear()}-${pad(d0.getMonth()+1)}-${pad(d0.getDate())}`;
 let done={};try{done=JSON.parse(localStorage.getItem('wesplan:done')||'{}')}catch(e){}
 const save=()=>{try{localStorage.setItem('wesplan:done',JSON.stringify(done))}catch(e){}};
+let ans={},sent={};try{ans=JSON.parse(localStorage.getItem('wesplan:ans')||'{}');sent=JSON.parse(localStorage.getItem('wesplan:sent')||'{}')}catch(e){}
+const saveAns=()=>{try{localStorage.setItem('wesplan:ans',JSON.stringify(ans));localStorage.setItem('wesplan:sent',JSON.stringify(sent))}catch(e){}};
 let fbs={};try{fbs=JSON.parse(localStorage.getItem('wesplan:fb')||'{}')}catch(e){}
 let sel=(WEEK.days.find(d=>d.date===today)||WEEK.days.find(d=>d.items.length)||WEEK.days[0]).date;
 const status={idee:['Idee: eerst 3 vragen','wait'],ok:['Klaar om op te nemen','ok'],wait:['Eerst 3 vragen beantwoorden','wait'],plan:['Planning','']};
@@ -494,7 +507,11 @@ function card(it){
     <h2>${esc(it.title)}</h2>
     <div class="meta"><span class="tag">${esc(it.dur)}</span>${it.hook?`<span class="tag">Hook: ${esc(it.hook)}</span>`:''}</div>
     <div class="script">${it.script.map(l=>l.startsWith('▶')?`<p class="act">${esc(l)}</p>`:`<p>${esc(l)}</p>`).join('')}</div>
-    ${it.vragen?`<details open><summary class="q">Eerst deze 3 vragen beantwoorden</summary><ul>${it.vragen.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>`:''}
+    ${it.vragen?`<details open><summary class="q">${it.vragen.length>1?'Eerst deze vragen beantwoorden':'Eerst deze vraag beantwoorden'}</summary><div class="qa">
+      ${it.vragen.map((v,i)=>`<label for="a-${k}-${i}">${i+1}. ${esc(v)}</label><div class="qrow"><textarea id="a-${k}-${i}" data-ans="${k}|${i}" placeholder="Typ of spreek je antwoord in">${esc((ans[k]||[])[i]||'')}</textarea><button class="mic" data-mic="${k}|${i}" aria-label="Inspreken">🎤</button></div>`).join('')}
+      <button class="sendans" data-sendans="${k}">Stuur antwoorden naar Claude</button>
+      <p class="state" id="st-${k}">${sent[k]?'Verstuurd. Zeg in de chat "antwoorden staan erin".':''}</p>
+      <textarea class="fallback" readonly></textarea></div></details>`:''}
     ${it.beeld.length?`<details><summary>Wat er in beeld komt</summary><ul>${it.beeld.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>`:''}
     ${it.tips.length?`<details><summary>Opname-tips</summary><ul>${it.tips.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>`:''}
     ${it.status!=='plan'?`<div class="checks">${ck('rec','Opgenomen')}${ck('tt','TikTok')}${ck('ig','Instagram')}</div>`:`<div class="checks">${ck('rec','Gedaan')}</div>`}
@@ -502,7 +519,7 @@ function card(it){
     <div class="fb"><label for="fb-${k}">Klopt er iets niet?</label>
       <textarea id="fb-${k}" data-fb="${k}" placeholder="Bijvoorbeeld: zin 3 zou ik nooit zo zeggen, ik zeg ...">${esc(fbs[k]||'')}</textarea>
       <button data-send="${k}">Stuur naar Claude</button>
-      <p class="hint">Tik op de knop en plak het daarna in de chat met Claude.</p>
+      <p class="hint" id="fbst-${k}">Claude krijgt het meteen te zien.</p>
       <textarea class="fallback" readonly></textarea></div>`:''}
   </article>`;
 }
@@ -517,11 +534,35 @@ $('days').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)
 $('out').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;done[k]=e.target.checked;save()});
 $('out').addEventListener('click',async e=>{const id=e.target.dataset.copy;if(!id)return;const it=WEEK.days.flatMap(d=>d.items).find(x=>x.id===id);const txt=it.script.filter(l=>!l.startsWith('▶')).join('\n');try{await navigator.clipboard.writeText(txt);e.target.textContent='Gekopieerd'}catch(err){e.target.textContent='Kopieren lukte niet'}setTimeout(()=>e.target.textContent='Kopieer script',1800)});
 $('out').addEventListener('input',e=>{const k=e.target.dataset.fb;if(!k)return;fbs[k]=e.target.value;try{localStorage.setItem('wesplan:fb',JSON.stringify(fbs))}catch(err){}});
-$('out').addEventListener('click',async e=>{const k=e.target.dataset.send;if(!k)return;const it=WEEK.days.flatMap(d=>d.items).find(x=>x.id===k);const note=(fbs[k]||'').trim();
+const item=k=>WEEK.days.flatMap(d=>d.items).find(x=>x.id===k);
+let db=null;
+window.claude?.use?.("db").then(d=>{db=d;if(!d)return;
+  d.collection("antwoorden").get().then(q=>{let ch=false;for(const doc of q.docs){const v=doc.data();if(v&&Array.isArray(v.antwoorden)&&!(ans[v.id]||[]).some(x=>x)){ans[v.id]=v.antwoorden.slice();sent[v.id]=true;ch=true}}
+    if(ch&&!document.activeElement?.dataset?.ans){saveAns();show()}}).catch(()=>{})}).catch(()=>{});
+async function bezorg(doc,data,msg,btn,label,stEl,okText){
+  btn.disabled=true;btn.textContent='Versturen...';
+  if(db){try{await db.doc(doc).set(data);btn.textContent='Verstuurd';stEl.textContent=okText;stEl.classList.add('ok');btn.disabled=false;setTimeout(()=>btn.textContent=label,2500);return true}catch(err){}}
+  btn.disabled=false;
+  try{await navigator.clipboard.writeText(msg);btn.textContent='Gekopieerd, plak het in de chat'}catch(err){const f=btn.parentElement.querySelector('.fallback');f.style.display='block';f.value=msg;f.select();btn.textContent='Selecteer en kopieer de tekst hieronder'}
+  setTimeout(()=>btn.textContent=label,3500);return false}
+$('out').addEventListener('click',async e=>{const k=e.target.dataset.send;if(!k)return;const it=item(k);const note=(fbs[k]||'').trim();
   if(!note){e.target.textContent='Typ eerst wat er niet klopt';setTimeout(()=>e.target.textContent='Stuur naar Claude',1800);return}
-  const msg=`Script klopt niet: ${it.title} (${k})\n${note}`;
-  try{await navigator.clipboard.writeText(msg);e.target.textContent='Gekopieerd, plak het in de chat'}catch(err){const f=e.target.parentElement.querySelector('.fallback');f.style.display='block';f.value=msg;f.select();e.target.textContent='Selecteer en kopieer de tekst hieronder'}
-  setTimeout(()=>e.target.textContent='Stuur naar Claude',3000)});
+  await bezorg(`feedback/${k}`,{id:k,title:it.title,feedback:note,updated:Date.now()},`Script klopt niet: ${it.title} (${k})\n${note}`,e.target,'Stuur naar Claude',$('fbst-'+k),'Verstuurd. Zeg in de chat "feedback staat erin".')});
+$('out').addEventListener('input',e=>{const a=e.target.dataset.ans;if(!a)return;const [k,i]=a.split('|');(ans[k]=ans[k]||[])[+i]=e.target.value;saveAns()});
+$('out').addEventListener('click',async e=>{const k=e.target.dataset.sendans;if(!k)return;const it=item(k);const a=it.vragen.map((_,i)=>((ans[k]||[])[i]||'').trim());
+  if(!a.some(x=>x)){e.target.textContent='Beantwoord eerst een vraag';setTimeout(()=>e.target.textContent='Stuur antwoorden naar Claude',1800);return}
+  const msg=`Antwoorden: ${it.title} (${k})\n`+it.vragen.map((v,i)=>`${i+1}. ${v}\n${a[i]||'(leeg)'}`).join('\n');
+  const ok=await bezorg(`antwoorden/${k}`,{id:k,title:it.title,vragen:it.vragen,antwoorden:a,updated:Date.now()},msg,e.target,'Stuur antwoorden naar Claude',$('st-'+k),'Verstuurd. Zeg in de chat "antwoorden staan erin".');
+  if(ok){sent[k]=true;saveAns()}});
+// inspreken
+let dict=null,micKey=null;
+window.claude?.use?.("dictation").then(d=>{if(!d)return;dict=d;document.body.classList.add('hasmic');
+  d.onFinal(({text})=>{if(!micKey||!text)return;const [k,i]=micKey.split('|');const ta=document.querySelector(`[data-ans="${micKey}"]`);const cur=((ans[k]||[])[+i]||'');const v=(cur?cur.replace(/\s*$/,' '):'')+text.trim();(ans[k]=ans[k]||[])[+i]=v;if(ta)ta.value=v;saveAns()});
+  d.onState(({state})=>{document.querySelectorAll('.mic').forEach(b=>{const on=state==='listening'&&b.dataset.mic===micKey;b.classList.toggle('on',on);b.textContent=on?'■':'🎤'});if(state!=='listening')micKey=null})}).catch(()=>{});
+$('out').addEventListener('click',e=>{const m=e.target.closest('[data-mic]');if(!m||!dict)return;
+  if(micKey===m.dataset.mic){dict.stop().catch(()=>{});return}
+  if(micKey)dict.stop().catch(()=>{});
+  micKey=m.dataset.mic;dict.start().catch(err=>{micKey=null;if(String(err?.message||err).includes('not_granted'))document.body.classList.remove('hasmic')})});
 const boot=s=>{if(s&&s.sel&&WEEK.days.some(d=>d.date===s.sel))sel=s.sel;show()};
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
 }

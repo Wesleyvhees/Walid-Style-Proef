@@ -36,6 +36,9 @@ Artifact https://claude.ai/artifact/R2gV4xyyyR4RBLkD9RzBvD (bron `planner/index.
 ## Open vraag (1% #14, 2026-12-27)
 Hook = open vraag, antwoord pas in de laatste 3 s (bewezen: "Wat verbrandt het meest?" 9,0 s kijktijd vs "5 tips" 4,8 s). Vraag-video 20–25 s mag; tip-lijsten alleen als vraag ("Welke van deze 3 werkt het best?").
 
+## Antwoorden en feedback uit de planner (2026-12-27, Wes: "dat ik de vragen ook kan beantwoorden in de HTML")
+Planner heeft capability `db` + `dictation`. Per idee: antwoordvakjes per vraag + 🎤 inspreken + "Stuur antwoorden naar Claude" → db-doc `antwoorden/<id>` {id,title,vragen,antwoorden,updated}. "Klopt er iets niet?" → `feedback/<id>`. Lezen: `db_list` slug c297678a-1493-4af6-a900-978c0555a65e, collection `antwoorden` / `feedback`. Zegt Wes "antwoorden staan erin" → lezen, letterlijk in `wes-ervaringen.md` (gevoelige dingen NIET, die gaan naar privé-Drive), dan script. Zonder db (bv. buiten Claude geopend) kopieert de knop de tekst als terugval.
+
 ## Script 3-check (bij elk script, vóór versturen)
 1. **Klopt elk feit?** Getallen met bron of berekening (bv. MET-tabel, op Wes' gewicht 78 kg / 1,83 m). Twijfel = weglaten of vragen.
 2. **Wekt het interesse?** Hook = herkenbaar probleem of verrassend getal in seconde 0–1, één kern, loop terug naar de hook.
