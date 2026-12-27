@@ -19,6 +19,20 @@ Let op: onder ±1000 weergaven zijn dit aanwijzingen, geen harde conclusies.
 | Van nul naar grip dag 10 | `nulnaargrip` | 12,2 s | 11 u | 236 | 9,5 s | 78% | 11,4% | 0:02 | Serienaam "Van nul naar grip" + "Dag 10" bovenin | 94,7% | 8 / 0 / 3 / 0 | 0 |
 | Cardio maakt je niet strak | `blauwdruk75` | 34,1 s | 23 u | 258 | 7,5 s | 22% | 3,7% | 0:01 | Hook "Cardio maakt je niet strak" + MYTHE-stempel | 90,7% | 7 / 1 / 2 / 1 | 0 |
 
+## 2026-12-27 · Weekoverleg: 3 video's van 23–24 dec (gemeten na 2–3 dagen)
+| Video | Lengte | Weergaven | Gem. kijktijd | Retentie | Volledig | Likes / reacties / deelt / opgeslagen | Volgers | Afhaak | Voor jou / Zoeken |
+|---|---|---|---|---|---|---|---|---|---|
+| Wat verbrandt het meest? | 25,1 s | **695** | **9,0 s** | **36%** | **16,3%** | **26** / 2 / 3 / **3** | **2** | 0:02 | 92,8% / 0,1% |
+| Weer die bami | 18,0 s | 548 | 6,2 s | ±35% | 11,4% | 10 / **3** / 3 / 0 | 0 | — | — |
+| 5 tips voor kerstavond | 16,8 s | 435 | 4,8 s | 28% | 10,1% | 7 / 0 / 3 / 1 | 0 | **0:01** | 90% / 0% |
+
+Conclusies:
+1. Alle drie boven het oude plafond van ±300–400: de nieuwe stijl (sterke hook, checklist/teller/foto's, kortere zinnen) werkt beter.
+2. **De langste video won** (25 s): de hook was een open vraag ("Wat verbrandt het meest?") en het antwoord (wandelen) kwam pas aan het eind → mensen bleven 9 s, 26 likes, 3 keer opgeslagen, 2 volgers. Lengte is niet het probleem; een open vraag die pas op het eind wordt beantwoord houdt vast. #12 (kort) dus bijstellen: 10–15 s blijft de basis, maar een vraag-/ranglijst-video mag 20–25 s.
+3. **Tip-lijst zonder spanning scoorde het laagst** (kerstavond): afhaken op 0:01, 4,8 s. "5 tips voor X" belooft niets verrassends; in frame 1 keek Wes opzij met zijn hand bij zijn hoofd (geen 5 vingers naar de lens).
+4. Bami: meeste reacties (3) door de herkenbare kijkersreactie-comment ("Daar zit hij weer…") → herkenning lokt reacties uit.
+5. Zoeken nog steeds ±0%; volgers blijven laag (2 op 1.678 weergaven).
+
 ## 2026-12-01 · Vergelijking 9 video's (18–30 nov)
 
 - **Alle 9 blijven steken op 286–421 weergaven** en verliezen de meeste kijkers op 0:01–0:02. TikTok geeft elke video een
