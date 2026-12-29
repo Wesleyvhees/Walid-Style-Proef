@@ -590,6 +590,13 @@ def cmd_layout(a):
     found = len(idx)
     print(f"Gezicht gevonden in {found} van {len(frames)} frames"
           + (f"; kin gemiddeld op y={int(np.mean([f[1] + f[3] for f in faces]))}" if found else ""))
+    # 1% #16 (2026-12-29, keto): weinig ruimte boven het hoofd (camera te hoog/te dichtbij) → melden
+    if found:
+        top = float(np.median([f[1] - 0.45 * f[3] for f in faces]))  # ruwe bovenkant hoofd/pet
+        wide = float(np.median([f[2] for f in faces]))
+        if top < 330 or wide > 520:
+            print(f"LET OP (1% #16): weinig ruimte boven je hoofd (bovenkant hoofd ±y {int(top)}, gezicht {int(wide)} px breed)."
+                  " Tekst/kaarten klein houden en hoog/opzij zetten. Tip voor de volgende opname: camera op ooghoogte, iets verder weg.")
 
 
 # ---------------------------------------------------------------------- beats
