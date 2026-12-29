@@ -53,3 +53,6 @@ Planner heeft capability `db` + `dictation`. Per idee: antwoordvakjes per vraag 
 ## Wat we bewust NIET overnemen
 - 3 video's per dag / 21 per week: past niet naast werk en het interview-eerst-principe.
 - Meerdere montagesessies tegelijk: niet nodig.
+
+### Direct naar Claude (2026-12-29)
+Wes: "ik wil dat ik gewoon in de weekplanner het door kan sturen en dat je het meteen aanpakt". De knoppen "Stuur antwoorden naar Claude" en "Stuur naar Claude" (klopt niet) slaan op in de db én sturen een comment-to-Claude (capability `comments`), die deze chat wakker maakt. Werkwijze bij zo'n wake: `read_comments` → antwoorden verwerken (wes-ervaringen.md letterlijk, script in voorraad.md met unieke code, planner WEEK bijwerken + republish, commit/push) → kort `reply_comment` in de thread ("Script staat erin"). Geen terugkeer naar het gesprek nodig.

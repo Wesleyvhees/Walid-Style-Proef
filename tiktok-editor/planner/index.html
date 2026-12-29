@@ -85,7 +85,7 @@ body.hasmic .mic{display:block}
 <p class="sub" id="weeklabel"></p>
 <nav class="days" id="days" aria-label="Dagen"></nav>
 <section id="out" aria-live="polite"></section>
-<p class="note">Elke zondag maken we samen het nieuwe weekplan. Afvinken wordt op deze telefoon bewaard.</p>
+<p class="note">Elke zondag maken we samen het nieuwe weekplan. Antwoorden en "klopt niet" gaan direct naar Claude; het nieuwe script verschijnt vanzelf in de planner.</p>
 </main>
 <div class="livebar" id="live" role="status" aria-live="polite"><span class="dotr"></span><div class="txt">Ik luister... praat maar<small id="livetxt"></small></div><button id="livestop">Stop</button></div>
 
@@ -609,9 +609,15 @@ let db=null;
 window.claude?.use?.("db").then(d=>{db=d;if(!d)return;
   d.collection("antwoorden").get().then(q=>{let ch=false;for(const doc of q.docs){const v=doc.data();if(v&&Array.isArray(v.antwoorden)&&Array.isArray(v.vragen)&&v.vragen.join('|')===ansQ[v.id]&&!(ans[v.id]||[]).some(x=>x)){ans[v.id]=v.antwoorden.slice();sent[v.id]=true;ch=true}}
     if(ch&&!document.activeElement?.dataset?.ans){saveAns();show()}}).catch(()=>{})}).catch(()=>{});
+let cm=null;window.claude?.use?.("comments").then(c=>{cm=c}).catch(()=>{});
+async function naarClaude(btn,msg){if(!cm)return false;try{if(await cm.canSendToClaude()!=='available')return false;
+  const anchor=await cm.anchorFor(btn.closest('article')||btn);await cm.sendToClaude({anchor,text:msg+'\n\n(Verstuurd uit de weekplanner: meteen verwerken.)'});return true}catch(err){return false}}
 async function bezorg(doc,data,msg,btn,label,stEl,okText){
   btn.disabled=true;btn.textContent='Versturen...';
-  if(db){try{await db.doc(doc).set(data);btn.textContent='Verstuurd';stEl.textContent=okText;stEl.classList.add('ok');btn.disabled=false;setTimeout(()=>btn.textContent=label,2500);return true}catch(err){}}
+  const direct=naarClaude(btn,msg);
+  let opgeslagen=false;if(db){try{await db.doc(doc).set(data);opgeslagen=true}catch(err){}}
+  const dir=await direct;
+  if(dir||opgeslagen){btn.textContent='Verstuurd';stEl.textContent=dir?'Verstuurd naar Claude. Ik ga er meteen mee aan de slag, het antwoord verschijnt hier in de planner.':okText;stEl.classList.add('ok');btn.disabled=false;setTimeout(()=>btn.textContent=label,2500);return true}
   btn.disabled=false;
   try{await navigator.clipboard.writeText(msg);btn.textContent='Gekopieerd, plak het in de chat'}catch(err){const f=btn.parentElement.querySelector('.fallback');f.style.display='block';f.value=msg;f.select();btn.textContent='Selecteer en kopieer de tekst hieronder'}
   setTimeout(()=>btn.textContent=label,3500);return false}
