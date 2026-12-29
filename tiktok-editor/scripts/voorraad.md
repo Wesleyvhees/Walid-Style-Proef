@@ -902,6 +902,25 @@ Met rijstpudding en fruit.
 ±45 woorden, ±16 s. Hook in beeld: "Welk ontbijt houdt je [5 uur] vol?" (zoekterm Morning breakfast 176K / Breakfasts 156K). Antwoord pas in de laatste 3 s (1% #14): bakje komt pas dan in beeld (pop + zoom). Reloop: "Weet je wat het is?". Teller "5 uur" (05:00 → 10:00) bij "vol tot 10 uur". Loop: "…rijstpudding en fruit." → "Welk ontbijt…".
 Bronnen: Wes letterlijk (planner 2026-12-29). Feit: eiwit + vezels (havermout) verzadigen lang; zijn eigen ervaring 5 → 10 uur.
 
+### A24 · "Zou ik keto weer doen?" · klaar na interview (2026-12-29, planner B2), wacht op akkoord
+```
+▶ ACTIE: wijs naar de lens
+Zou ik keto weer doen?
+Ik deed het 7 maanden.
+Bijna geen honger.
+Stabiele bloedsuiker.
+Maar in de gym? Minder kracht.
+En sociaal zat ik er vaak buiten.
+Snel resultaat? Ja.
+Maar het belangrijkste:
+heb je een plan voor als
+je weer koolhydraten eet?
+Dus weer doen? Nee.
+Ik eet nu gewoon alles, gezond.
+```
+±50 woorden, ±17 s. Hook in beeld: "Zou ik [keto] weer doen?" (Ketogenic diet 92K). Antwoord "Nee" pas op het eind (1% #14). Reloop: "Maar het belangrijkste:". In beeld: notities-kaart met + (geen honger, stabiele bloedsuiker) en − (minder kracht, sociaal), teller "7 maanden"; groot woord NEE. Loop: "…gewoon alles, gezond." → "Zou ik keto weer doen?".
+Bronnen: Wes letterlijk (planner 2026-12-29). Geen gezondheidsclaim als feit: "stabiele bloedsuiker" = wat hij merkte. FYP: geen kilo's.
+
 ## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
 - C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).
 - C2 "Strakke shirts": hield van strakke kleding, tot hij het niet meer aan wou.

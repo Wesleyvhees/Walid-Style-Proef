@@ -96,3 +96,8 @@
 - **Ontbijt nu:** "Baked oats met rijstpudding en fruit. Dit houdt me lang verzadigd, geeft me de goede voedingsstoffen en zorgt ervoor dat ik ook mijn zoete craving heb gevuld."
 - **Vroeger:** "Alles wat los en vast zat, maakt me niet zoveel uit, als het maar veel was."
 - **Hoe lang vol:** "Als ik 's ochtends om 5 uur eet, zit ik sowieso tot een uur of 10 wel vol en daarna kan ik gewoon eten."
+
+## Interview keto (planner B2 → A24, 2026-12-29)
+- **Hoe lang / wat merkte je:** "7 maanden. Stabiele bloedsuiker, bijna geen honger, goed vol te houden, maar wel wat minder kracht in de gym."
+- **Waarom gestopt:** "Ik wou weer wat krachtiger worden in de gym, dus ik had koolhydraten nodig. En ik wou niet sociaal meer geïsoleerd zijn, dus ik wou gewoon een normaal gezond voedingspatroon waarin ik alles kan eten."
+- **Tegen een beginner:** "Keto gaat je best wel snel resultaat geven, alleen het is moeilijk om het streng en goed vol te houden. Als je plan om terug te komen met koolhydraten eten goed is, dan ga je het redden."
