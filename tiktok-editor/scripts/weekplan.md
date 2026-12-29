@@ -4,8 +4,8 @@ Bron: Inspiratie → Zoekopdrachten (27 dec) + kijkcijfers 23–24 dec (open vra
 | Dag | 07:00 | 20:00 |
 |---|---|---|
 | Ma 28 | A19 Een zeldzaam soort mens (identiteit, wacht op 3 vragen) | A18 v3 Trek in zoet (wacht op akkoord) |
-| Di 29 | A23 (was B1) Welk ontbijt houdt je 5 uur vol? (Morning breakfast 176K) | A20 Hoeveel stappen per dag? |
-| Wo 30 | B2 Keto gedaan: zou ik het weer doen? (Ketogenic diet 92K) | B3 Oliebol of appelflap: wat is erger? (netherlands food 144K) |
+| Di 29 | B2 Keto gedaan: zou ik het weer doen? (Ketogenic diet 92K) | A20 Hoeveel stappen per dag? |
+| Wo 30 | A23 Welk ontbijt houdt je 5 uur vol? (film bij het maken, geen bak in huis op 29-12) | B3 Oliebol of appelflap: wat is erger? (netherlands food 144K) |
 | Do 31 | A21 Mijn 2026 (recap) | K5 Proost op een zero (oud en nieuw) |
 | Vr 1 jan | B4 Begin je opnieuw? 1 kleine gewoonte (5 habits 41K) | B5 Gym: wat eet ik voor de training? (Gym tiktoks 262K) |
 | Za 2 | B6 Wat ik eet op een dag (day of eats 289K) | B7 3 gewoontes die ik nooit oversla (morning habits 197K) |
