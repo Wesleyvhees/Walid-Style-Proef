@@ -198,6 +198,9 @@ def drop_bad_takes(segments, window=30.0):
         ta = norm_text(a["text"])
         if len(ta) < 2:
             continue
+        # 1% #14: de openingsvraag komt bewust terug op het eind (antwoord) → nooit als mislukte take zien
+        if i == 0 and a["text"].strip().endswith("?"):
+            continue
         for b in segments[i + 1:]:
             if b["s"] - a["e"] > window:
                 break

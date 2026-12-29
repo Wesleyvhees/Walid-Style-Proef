@@ -3,6 +3,7 @@
 Elke keer dat Wes feedback geeft, komt hier een regel bij (nieuwste bovenaan). Lees dit vóór elke bewerking.
 Formaat: datum · video · wat Wes zei → wat de regel nu is.
 
+- 2026-12-29 · Zou ik keto weer doen · `prepare` gooide de openingsvraag weg als "mislukte take" (leek op "Zou ik het wederom doen?" op het eind) → `drop_bad_takes` slaat nu de eerste zin over als die een vraag is (1% #14: vraag komt bewust terug). Altijd checken of de hook er nog in zit na `prepare`.
 - 2026-12-27 · Een zeldzaam soort mens · "akkoord verbeter" → 1% #15: QA meet de hele beat door of iets over de ogen valt (echte gezichtspositie + marge). Nog steeds zelf de stills nalopen.
 - 2026-12-27 · weekoverleg · "akkoord verbeter" → 1% #14: open vraag als hook, antwoord in de laatste 3 s; vraag-video mag 20–25 s; geen tip-lijst zonder vraag.
 - 2026-12-24 · 3 dingen tegen trek in zoet v2 · "script klopt niet bij het onderwerp" → elke tip moet over precies het probleem uit de hook gaan (trek in zoet), niet over honger of structuur in het algemeen; eerst in wes-ervaringen zoeken naar zijn eigen aanpak van dat probleem.
