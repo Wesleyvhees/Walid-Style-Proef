@@ -4,7 +4,7 @@ Bron: Inspiratie → Zoekopdrachten (27 dec) + kijkcijfers 23–24 dec (open vra
 | Dag | 07:00 | 20:00 |
 |---|---|---|
 | Ma 28 | A19 Een zeldzaam soort mens (identiteit, wacht op 3 vragen) | A18 v3 Trek in zoet (wacht op akkoord) |
-| Di 29 | B1 Welk ontbijt houdt je het langst vol? (Morning breakfast 176K) | A20 Hoeveel stappen per dag? |
+| Di 29 | A23 (was B1) Welk ontbijt houdt je 5 uur vol? (Morning breakfast 176K) | A20 Hoeveel stappen per dag? |
 | Wo 30 | B2 Keto gedaan: zou ik het weer doen? (Ketogenic diet 92K) | B3 Oliebol of appelflap: wat is erger? (netherlands food 144K) |
 | Do 31 | A21 Mijn 2026 (recap) | K5 Proost op een zero (oud en nieuw) |
 | Vr 1 jan | B4 Begin je opnieuw? 1 kleine gewoonte (5 habits 41K) | B5 Gym: wat eet ik voor de training? (Gym tiktoks 262K) |
@@ -13,3 +13,5 @@ Bron: Inspiratie → Zoekopdrachten (27 dec) + kijkcijfers 23–24 dec (open vra
 
 Weekmix: recept = B8 (+B6) · gym = B5 · identiteit = A19 · oud en nieuw = B3, K5, A21, B4.
 Scripts per 2–3 na de interviewvragen (staan per idee in de planner).
+
+Let op: de idee-codes B2–B8 in de planner bestaan al als oude codes in voorraad.md. Krijgt een idee een script, dan krijgt het een nieuwe A-code (volgende vrije: A24). Altijd eerst `grep -c "^### <code> "` = 0.

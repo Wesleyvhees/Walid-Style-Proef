@@ -91,3 +91,8 @@
 - **Maandag beginnen:** "Niet alleen maandag. … niet alleen ik begin maandag, maar ook ik begin volgende week. Of ik begin later wel. Of ik doe het later."
 - **Wie is zo'n mens:** "Ik ben dat nu! We blijven niet hangen maar genieten van een lekkere dag en pakken weer door."
 - (Wat hij de dag erna deed: niet apart beantwoord.)
+
+## Interview B1 "Welk ontbijt houdt je het langst vol?" (2026-12-29, planner)
+- **Ontbijt nu:** "Baked oats met rijstpudding en fruit. Dit houdt me lang verzadigd, geeft me de goede voedingsstoffen en zorgt ervoor dat ik ook mijn zoete craving heb gevuld."
+- **Vroeger:** "Alles wat los en vast zat, maakt me niet zoveel uit, als het maar veel was."
+- **Hoe lang vol:** "Als ik 's ochtends om 5 uur eet, zit ik sowieso tot een uur of 10 wel vol en daarna kan ik gewoon eten."

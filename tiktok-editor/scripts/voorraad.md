@@ -883,6 +883,25 @@ Dus dom? Voor mij niet.
 Vragen: 1. Hoe lang tel je al, en waarom ben je begonnen? 2. Waar heeft ze volgens jou gelijk in? 3. Blijf je altijd tellen, of is het een hulpmiddel voor nu?
 Bron-clip NIET in onze montage: Wes stitcht in de TikTok-app (Delen → Stitch → 0–5,5 s) en voegt daar onze bewerkte video toe.
 
+### A23 · "Welk ontbijt houdt je 5 uur vol?" · klaar na interview (2026-12-29), wacht op akkoord
+```
+▶ ACTIE: bakje achter je rug,
+  pas bij "Baked oats" voor de lens
+Welk ontbijt houdt je 5 uur vol?
+Vroeger at ik alles
+wat los en vast zat.
+Als het maar veel was.
+Nu eet ik om 5 uur 's ochtends
+en zit ik vol tot 10 uur.
+Goede voeding,
+en mijn trek in zoet is weg.
+Weet je wat het is?
+Baked oats.
+Met rijstpudding en fruit.
+```
+±45 woorden, ±16 s. Hook in beeld: "Welk ontbijt houdt je [5 uur] vol?" (zoekterm Morning breakfast 176K / Breakfasts 156K). Antwoord pas in de laatste 3 s (1% #14): bakje komt pas dan in beeld (pop + zoom). Reloop: "Weet je wat het is?". Teller "5 uur" (05:00 → 10:00) bij "vol tot 10 uur". Loop: "…rijstpudding en fruit." → "Welk ontbijt…".
+Bronnen: Wes letterlijk (planner 2026-12-29). Feit: eiwit + vezels (havermout) verzadigen lang; zijn eigen ervaring 5 → 10 uur.
+
 ## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
 - C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).
 - C2 "Strakke shirts": hield van strakke kleding, tot hij het niet meer aan wou.
