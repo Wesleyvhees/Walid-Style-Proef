@@ -829,7 +829,7 @@ Eiwitrijk eten, lekker wandelen.
 ```
 ±38 woorden, ±12 s. Hook in beeld: "Gisteren te veel [gegeten]?". Reloop: "En het belangrijkste?". Groot: "Niet uithongeren". Bronnen: Wes' tip "ga jezelf niet uithongeren" (24-12) + alle diëten/vasten geprobeerd. Vraag: wat deed jij vroeger de dag na een vreetdag?
 
-### A20 · "Hoeveel stappen per dag heb je nodig?" · voorstel (2026-12-24, zoekbaar, vervolg op Wat verbrandt)
+### A20 · "Hoeveel stappen per dag heb je nodig?" · opgenomen & bewerkt 2026-12-31, 20,7 s (voorstel 2026-12-24, zoekbaar, vervolg op Wat verbrandt)
 ```
 ▶ ACTIE: wandelend, telefoon/horloge met stappen in beeld
 Hoeveel stappen per dag
