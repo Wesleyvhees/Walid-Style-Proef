@@ -283,9 +283,15 @@ def remove_fillers(words, ranges, audio, sr=16000):
         if nxt and base and base == re.sub(r"[^\wéëèï']", "", nxt["w"].lower()) and len(base) > 1 and nxt["s"] - w["e"] < 0.6:
             removed.append((w["s"], nxt["s"] - 0.02, w["w"] + " (dubbel)")); continue
         keep.append(w)
+    # 1% #17 (2027-01-01, buitenopname): wind/regen maakt de pauzes luid → alleen gemompel als het duidelijk boven de ruis zit
+    fr = [rms(t / 20, t / 20 + 0.05) for t in range(int(len(audio) / sr * 20))]
+    floor = float(np.percentile(fr, 15)) if fr else 0
+    windy = speech and floor > 0.12 * speech
     for a_, b_ in zip(keep, keep[1:]):
         g0, g1 = a_["e"] + 0.04, b_["s"] - 0.04
-        if g1 - g0 > 0.18 and speech and rms(g0, g1) > 0.35 * speech:
+        if windy:  # buiten: een niet-verstaan stuk is vaak een echt woord ("Allemaal") → niet knippen
+            continue
+        if g1 - g0 > 0.18 and speech and rms(g0, g1) > 0.35 * speech and rms(g0, g1) > 3 * floor:
             removed.append((g0, g1, "(gemompel)"))
     for s0, e0, _ in removed:
         ranges = _subtract(ranges, [s0 - 0.02, e0 + 0.02])
@@ -479,12 +485,31 @@ def cmd_prepare(a):
         for d in dropped:
             print(f"  - {d['text']}")
     os.remove(norm)
+    verify_cut(a.project, words, a.lang)
     # sneller tempo als standaard (Wes 2026-11-06: "ons tempo moet sneller"); toonhoogte blijft gelijk
     for stale in ("cut_tempo1.mp4", "words_tempo1.json", "cuts_tempo1.json"):  # oude versie van een eerdere prepare
         if os.path.exists(os.path.join(a.project, stale)):
             os.remove(os.path.join(a.project, stale))
     if a.tempo and abs(a.tempo - 1) > 0.001:
         cmd_tempo(argparse.Namespace(project=a.project, factor=a.tempo))
+
+
+def verify_cut(project, words, lang="nl"):
+    """1% #17: de geknipte video opnieuw laten verstaan (Whisper medium) en melden welke woorden zijn verdwenen."""
+    try:
+        heard = [w["w"] for s in transcribe(load_audio(os.path.join(project, "cut.mp4")), lang, model="medium") for w in s["words"]]
+    except Exception as e:
+        print("Controle van de knip mislukt:", e); return
+    A = [x for w in words for x in norm_text(w["w"])]; B = [x for w in heard for x in norm_text(w)]
+    miss = []
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, A, B, autojunk=False).get_opcodes():
+        if op == "delete" or (op == "replace" and (i2 - i1) > (j2 - j1)):
+            miss.append(" ".join(A[i1:i2]))
+    if miss:
+        print("LET OP (1% #17): na het knippen mogelijk weg of aangetast: " + " | ".join(miss[:8])
+              + " → luister na; zo nodig opnieuw met --keep-fillers")
+    else:
+        print("Knip gecontroleerd (Whisper medium): alle woorden nog hoorbaar")
 
 
 # -------------------------------------------------------------------- speedup
