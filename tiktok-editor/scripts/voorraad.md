@@ -921,6 +921,23 @@ Ik eet nu gewoon alles, gezond.
 ±50 woorden, ±17 s. Hook in beeld: "Zou ik [keto] weer doen?" (Ketogenic diet 92K). Antwoord "Nee" pas op het eind (1% #14). Reloop: "Maar het belangrijkste:". In beeld: notities-kaart met + (geen honger, stabiele bloedsuiker) en − (minder kracht, sociaal), teller "7 maanden"; groot woord NEE. Loop: "…gewoon alles, gezond." → "Zou ik keto weer doen?".
 Bronnen: Wes letterlijk (planner 2026-12-29). Geen gezondheidsclaim als feit: "stabiele bloedsuiker" = wat hij merkte. FYP: geen kilo's.
 
+### A25 · "Aankondiging 2027" (grapje) · voorstel, wacht op interview (2027-01-01)
+```
+▶ ACTIE: serieus kijken, nieuwsbericht-houding,
+  pas bij de twist lachen
+Belangrijke mededeling voor 2027.
+Na lang nadenken
+heb ik besloten...
+dat ik niet opnieuw begin.
+Want ik ben nooit gestopt.
+Dus geen goede voornemens.
+Gewoon dinsdag.
+Met een bak baked oats.
+Wie gaat er mee?
+```
+±40 woorden, ±12 s. Hook in beeld: "Belangrijke [mededeling]". Stijl: nep-nieuwslezer (serieus), twist op "nooit gestopt". Reloop: "heb ik besloten...". Open vraag op het eind: "Wie gaat er mee?" (comments). Sluit aan op A19 (zeldzaam soort mens) en A23 (baked oats). FYP: geen kilo's.
+Vragen: 1. Wat was vroeger jouw klassieke goede voornemen, en hoe lang hield je het vol? 2. Wat ga je in 2027 anders of juist hetzelfde doen? 3. Wat is het gekste dat je ooit op 1 januari deed of at?
+
 ## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
 - C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).
 - C2 "Strakke shirts": hield van strakke kleding, tot hij het niet meer aan wou.
