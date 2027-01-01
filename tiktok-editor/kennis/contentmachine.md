@@ -56,3 +56,8 @@ Planner heeft capability `db` + `dictation`. Per idee: antwoordvakjes per vraag 
 
 ### Direct naar Claude (2026-12-29)
 Wes: "ik wil dat ik gewoon in de weekplanner het door kan sturen en dat je het meteen aanpakt". De knoppen "Stuur antwoorden naar Claude" en "Stuur naar Claude" (klopt niet) slaan op in de db én sturen een comment-to-Claude (capability `comments`), die deze chat wakker maakt. Werkwijze bij zo'n wake: `read_comments` → antwoorden verwerken (wes-ervaringen.md letterlijk, script in voorraad.md met unieke code, planner WEEK bijwerken + republish, commit/push) → kort `reply_comment` in de thread ("Script staat erin"). Geen terugkeer naar het gesprek nodig.
+
+### Inspiratie: "Script in reverse" + "So what?" (analyse 2027-01-01, video van een andere maker, Engels, 2:12)
+- Opbouw: belofte-hook (0–8 s: "het meest nuttige scriptprincipe… ga viraal") → clip van een bekende maker als bewijs (Adley: "ontwerp eerst de comments, dan de video") → uitleg in eigen woorden → tweede principe (Tom Boyd: "So what? Wat doet de kijker ermee?") → oproep: opslaan + comments.
+- Beeld: grote titel bovenin ("The Adley Scripting Principle (10/10)"), citaat-clip als kaart, later een wit 'dia'-scherm met rode kernzin die per zin verandert, ondertitels woord voor woord. Elke 10–30 s een beeldwissel.
+- Wat wij overnemen: (1) per script vooraf "welke reactie wil ik in de comments?" en (2) "So what: wat doet de kijker morgen anders?". Past bij 1% #14 (open vraag, antwoord op het eind). Niet overnemen: 2+ minuten praten, Engelstalige belofte-hooks ("ga viraal").
