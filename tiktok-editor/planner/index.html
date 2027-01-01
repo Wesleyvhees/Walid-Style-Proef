@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wes weekplanner</title>
+<meta name="claude:search" content="Een weekplanner voor korte video's: per dag zie je welke scripts er opgenomen worden, met de tekst groot leesbaar, de hook, wat er in beeld komt en opnametips. Je vinkt af wat opgenomen en gepost is. Donker scherm met groene accenten, gemaakt voor de telefoon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0c;--card:#17181a;--line:#2a2b2e;--ink:#f4f4f2;--dim:#9a9b96;--g:#a3b462;--red:#d7263d;--gold:#ffc94a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:640px;margin:0 auto;padding:16px 16px 60px}
+h1{font:italic 900 40px/1.05 "Barlow Condensed",Inter,sans-serif;text-transform:uppercase;margin:4px 0 2px}
+h1 b{color:var(--g)}
+.sub{color:var(--dim);margin:0 0 14px;font-size:15px}
+.days{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;margin:0 -16px;padding-inline:16px}
+.days button{flex:none;scroll-snap-align:start;min-width:84px;min-height:64px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Inter;cursor:pointer;padding:8px 10px;line-height:1.2}
+.days button small{display:block;color:var(--dim);font-weight:400;font-size:13px}
+.days button[aria-pressed=true]{background:var(--g);color:#111;border-color:var(--g)}
+.days button[aria-pressed=true] small{color:#222}
+.days button .dot{display:block;margin:4px auto 0;width:6px;height:6px;border-radius:6px;background:var(--g)}
+.days button[aria-pressed=true] .dot{background:#111}
+.days button.today{outline:2px solid var(--gold);outline-offset:-2px}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.daytitle{font:800 22px Inter;margin:18px 0 4px}
+.empty{color:var(--dim);background:var(--card);border-radius:16px;padding:18px;border:1px dashed var(--line)}
+.doel{border-left:3px solid var(--g);padding:6px 10px;margin:10px 0;font-size:14px;color:var(--dim)}.doel b{color:var(--ink)}
+article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:14px 0}
+article.kerst{border-color:var(--red);box-shadow:inset 4px 0 0 var(--red)}
+.top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start;flex-wrap:wrap}
+.slot{font:800 14px Inter;color:var(--g)}
+article.kerst .slot{color:var(--gold)}
+h2{font:800 21px/1.2 Inter;margin:4px 0 6px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--dim)}
+.tag.ok{color:#111;background:var(--g);border-color:var(--g)}
+.tag.wait{color:#111;background:var(--gold);border-color:var(--gold)}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.script{background:#0f1011;border-radius:14px;padding:14px 16px;font-size:20px;line-height:1.45;font-weight:600}
+.script p{margin:0 0 6px}
+.script .act{font-size:14px;font-weight:600;color:var(--gold);text-transform:uppercase;letter-spacing:.02em}
+details{margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+summary{cursor:pointer;font-weight:600;min-height:40px;display:flex;align-items:center}
+ul{margin:6px 0;padding-left:20px}
+li{margin:3px 0}
+.q{color:var(--gold)}
+.checks{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.checks label{display:flex;align-items:center;gap:8px;background:#0f1011;border:1px solid var(--line);border-radius:12px;padding:8px 12px;min-height:44px;font-size:15px;cursor:pointer}
+.checks input{width:20px;height:20px;accent-color:var(--g)}
+.copy{margin-top:10px;width:100%;min-height:44px;border-radius:12px;border:1px solid var(--g);background:none;color:var(--g);font:600 15px Inter;cursor:pointer}
+.note{color:var(--dim);font-size:14px;margin-top:22px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.fb{margin-top:12px;background:#0f1011;border:1px solid var(--line);border-radius:14px;padding:12px}
+.fb label{display:block;font-weight:700;font-size:15px;margin-bottom:6px;color:var(--gold)}
+.fb textarea{width:100%;min-height:84px;border-radius:10px;border:1px solid var(--line);background:#17181a;color:var(--ink);font:16px/1.4 Inter,sans-serif;padding:10px;resize:vertical}
+.fb button{margin-top:8px;width:100%;min-height:48px;border-radius:12px;border:0;background:var(--gold);color:#111;font:800 16px Inter;cursor:pointer}
+.fb .hint{color:var(--dim);font-size:13px;margin-top:6px}
+.fb .fallback,.qa .fallback{display:none;margin-top:8px;width:100%;min-height:90px;border-radius:10px;border:1px solid var(--line);background:#17181a;color:var(--ink);font:14px/1.4 Inter,sans-serif;padding:8px}
+.qa{margin:8px 0 12px}
+.qa label{display:block;font-weight:600;margin:12px 0 6px;font-size:16px}
+.qrow{display:flex;gap:8px;align-items:stretch}
+.qrow textarea{flex:1;min-height:76px;border-radius:10px;border:1px solid var(--line);background:#0f1011;color:var(--ink);font:16px/1.4 Inter,sans-serif;padding:10px;resize:vertical}
+.mic{display:none;flex:none;width:52px;border-radius:10px;border:1px solid var(--line);background:#1c1d20;color:var(--ink);font-size:22px;cursor:pointer}
+body.hasmic .mic{display:block}
+.mic.on{background:var(--red);border-color:var(--red);color:#fff;animation:puls 1s ease-in-out infinite}
+@keyframes puls{0%,100%{box-shadow:0 0 0 0 rgba(215,38,61,.7)}50%{box-shadow:0 0 0 8px rgba(215,38,61,0)}}
+.qrow textarea.luistert{border:2px solid var(--red);background:#1f1114}
+.livebar{display:none;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;background:var(--red);color:#fff;border-radius:16px;padding:12px 14px;font:700 16px Inter;box-shadow:0 8px 30px rgba(0,0,0,.5);align-items:center;gap:10px}
+.livebar.on{display:flex}
+.livebar .dotr{width:12px;height:12px;border-radius:12px;background:#fff;flex:none;animation:knip 1s infinite}
+@keyframes knip{50%{opacity:.2}}
+.livebar .txt{flex:1;min-width:0}
+.livebar .txt small{display:block;font-weight:400;font-size:14px;opacity:.9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.livebar button{flex:none;min-height:44px;border-radius:10px;border:0;background:#fff;color:var(--red);font:800 15px Inter;padding:0 14px;cursor:pointer}
+@media(prefers-reduced-motion:reduce){.mic.on,.livebar .dotr{animation:none}}
+.sendans{margin-top:12px;width:100%;min-height:52px;border-radius:12px;border:0;background:var(--g);color:#111;font:800 16px Inter;cursor:pointer}
+.sendans:disabled{opacity:.6}
+.state{color:var(--dim);font-size:14px;margin:6px 0 0}
+.state.ok{color:var(--g)}
+</style>
+</head>
+<body>
+<main>
+<h1>Week<b>plan</b></h1>
+<p class="sub" id="weeklabel"></p>
+<nav class="days" id="days" aria-label="Dagen"></nav>
+<section id="out" aria-live="polite"></section>
+<p class="note"><b>Filmtip (1% #16):</b> camera op ooghoogte en iets verder weg, zodat er boven je hoofd ruimte is voor tekst.</p>
+<p class="note">Elke zondag maken we samen het nieuwe weekplan. Antwoorden en "klopt niet" gaan direct naar Claude; het nieuwe script verschijnt vanzelf in de planner.</p>
+</main>
+<div class="livebar" id="live" role="status" aria-live="polite"><span class="dotr"></span><div class="txt">Ik luister... praat maar<small id="livetxt"></small></div><button id="livestop">Stop</button></div>
+
+<script>
+{
+const WEEK = {
+ "label": "Week 28 dec t/m 3 jan · 2 video's per dag (07:00 en 20:00)",
+ "days": [
+  {
+   "date": "2026-12-28",
+   "name": "Ma",
+   "items": [
+    {
+     "id": "A22",
+     "slot": "Extra · stitch",
+     "status": "idee",
+     "title": "Stitch: Is calorieen tellen dom?",
+     "dur": "±15 s",
+     "hook": "Is calorieen tellen DOM?",
+     "script": [
+      "▶ MacroFactor open op je telefoon, naar de lens",
+      "Is calorieen tellen dom?",
+      "Ik deed het jaren niet.",
+      "Luister naar je lichaam.",
+      "Mijn lichaam zei: koekjes,",
+      "chocoladepinda's, zoveel mogelijk.",
+      "En weet je wat tellen mij gaf?",
+      "Overzicht.",
+      "Ik zie wat er in mijn dag past.",
+      "Dus dom? Voor mij niet."
+     ],
+     "beeld": [
+      "Haar clip (0 tot 5,5 s) komt via Stitch in de TikTok-app ervoor",
+      "MacroFactor-scherm 1 s stil en scherp",
+      "Pop op de reloop, antwoord groot op het eind"
+     ],
+     "tips": [
+      "Respectvol: niet tegen haar, maar jouw ervaring",
+      "Stitch: haar video → Delen → Stitch → 0 tot 5,5 s → Uploaden → onze bewerkte video"
+     ],
+     "vragen": [
+      "Hoe lang tel je al, en waarom ben je ermee begonnen?",
+      "Waar heeft ze volgens jou gelijk in?",
+      "Blijf je altijd tellen, of is het een hulpmiddel voor nu?"
+     ],
+     "reactie": "bij mij werkte tellen juist wel / niet",
+     "sowhat": "open MacroFactor en log 1 dag"
+    },
+    {
+     "id": "A19",
+     "slot": "Ochtend · 07:00",
+     "status": "wait",
+     "title": "Een zeldzaam soort mens",
+     "dur": "±17 s",
+     "hook": "Wanneer begin jij OPNIEUW?",
+     "script": [
+      "▶ Kijk recht in de lens, rustig",
+      "Wanneer begin jij opnieuw?",
+      "Ik zei altijd: maandag.",
+      "Of volgende week.",
+      "Of ik doe het later wel.",
+      "Mijn laatste slechte dag?",
+      "Niks voorbereid.",
+      "Geen ontbijt, geen lunch klaar.",
+      "En weet je wat een zeldzaam",
+      "soort mens dan doet?",
+      "Die blijft niet hangen.",
+      "Die pakt morgen gewoon weer door.",
+      "Dat ben ik nu.",
+      "Ben jij dat ook?"
+     ],
+     "beeld": [
+      "maandag · volgende week · later wel verschijnen en worden doorgestreept",
+      "Pop op de reloop, groot woord DOOR"
+     ],
+     "tips": [
+      "Perfect na de kerstdagen: iedereen wil weer beginnen",
+      "Rustig en eerlijk zeggen"
+     ],
+     "vragen": [
+      "Klopt v2 zo? Dan is hij klaar om op te nemen."
+     ],
+     "reactie": "ik zei ook altijd maandag",
+     "sowhat": "na een slechte dag de volgende dag gewoon doorpakken"
+    },
+    {
+     "id": "A18",
+     "slot": "Avond · 20:00",
+     "status": "wait",
+     "title": "3 dingen tegen trek in zoet",
+     "dur": "±15 s",
+     "hook": "Trek in ZOET?",
+     "script": [
+      "▶ 3 vingers omhoog naar de lens",
+      "Trek in zoet na het eten?",
+      "Ik heb het nog steeds.",
+      "1: ga douchen of een rondje lopen.",
+      "De trek zakt vaak vanzelf.",
+      "2: eet je zoet voor het sporten.",
+      "Dan is het brandstof.",
+      "En 3 werkt het best:",
+      "plan het in en hou het bij.",
+      "Wat in je dag past,",
+      "hoef je niet stiekem te pakken.",
+      "Welke ga jij proberen?"
+     ],
+     "beeld": [
+      "Labels: 1. Douchen of lopen · 2. Zoet voor het sporten · 3. Inplannen",
+      "Pop op 'En 3 werkt het best'"
+     ],
+     "tips": [
+      "Neem hem meteen na de kerst-tips op: 2 in 1 sessie",
+      "3 vingers al in seconde 0"
+     ],
+     "vragen": [
+      "Klopt v3 zo? Dan is hij klaar om op te nemen."
+     ],
+     "reactie": "mijn trek in zoet is ...",
+     "sowhat": "plan je zoet in en houd het bij"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "name": "Di",
+   "items": [
+    {
+     "id": "A24",
+     "slot": "Ochtend · 07:00",
+     "status": "ok",
+     "title": "Zou ik keto weer doen?",
+     "dur": "±17 s",
+     "hook": "Zou ik KETO weer doen?",
+     "kerst": false,
+     "script": [
+      "▶ Wijs naar de lens",
+      "Zou ik keto weer doen?",
+      "Ik deed het 7 maanden.",
+      "Bijna geen honger.",
+      "Stabiele bloedsuiker.",
+      "Maar in de gym? Minder kracht.",
+      "En sociaal zat ik er vaak buiten.",
+      "Snel resultaat? Ja.",
+      "Maar het belangrijkste:",
+      "heb je een plan voor als",
+      "je weer koolhydraten eet?",
+      "Dus weer doen? Nee.",
+      "Ik eet nu gewoon alles, gezond."
+     ],
+     "beeld": [
+      "Notities: + geen honger, stabiele bloedsuiker · − minder kracht, sociaal",
+      "Teller 7 maanden",
+      "Groot woord NEE op het eind"
+     ],
+     "tips": [
+      "Zeg 'Nee' kort en stevig, met een glimlach",
+      "Kan meteen vandaag: je hebt niks extra's nodig"
+     ],
+     "reactie": "ik deed ook keto en ...",
+     "sowhat": "eerst een plan voor de koolhydraten, dan pas beginnen"
+    },
+    {
+     "id": "A20",
+     "slot": "Avond · 20:00",
+     "status": "wait",
+     "title": "Hoeveel stappen per dag heb je nodig?",
+     "dur": "±15 s",
+     "hook": "Hoeveel STAPPEN per dag?",
+     "script": [
+      "▶ Wandelend, horloge of telefoon met stappen in beeld",
+      "Hoeveel stappen per dag",
+      "heb je nodig?",
+      "Voor je gezondheid:",
+      "rond de 7.000.",
+      "Daar zit het grootste voordeel.",
+      "Maar ik loop er 15.000 tot 20.000.",
+      "Waarom?",
+      "Elke 1.000 stappen",
+      "is bij mij zo'n 40 extra.",
+      "Zonder sportschool.",
+      "Begin gewoon met 1.000 meer dan nu."
+     ],
+     "beeld": [
+      "Teller met je echte stappen van die dag",
+      "Pop op 'Waarom?'"
+     ],
+     "tips": [
+      "Laat je stappenteller 1 seconde stil en scherp zien"
+     ],
+     "vragen": [
+      "Hoeveel stappen heb je op die dag, en hoe kom je eraan (werk of wandelen)?"
+     ],
+     "reactie": "ik loop er maar 3000!",
+     "sowhat": "morgen 1000 stappen meer dan nu"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "name": "Wo",
+   "items": [
+    {
+     "id": "A23",
+     "slot": "Ochtend · 07:00 (film morgenvroeg bij het maken)",
+     "status": "ok",
+     "title": "Welk ontbijt houdt je 5 uur vol?",
+     "dur": "±16 s",
+     "hook": "Welk ontbijt houdt je 5 UUR vol?",
+     "kerst": false,
+     "script": [
+      "▶ Bakje achter je rug, pas bij 'Baked oats' voor de lens",
+      "Welk ontbijt houdt je 5 uur vol?",
+      "Vroeger at ik alles",
+      "wat los en vast zat.",
+      "Als het maar veel was.",
+      "Nu eet ik om 5 uur 's ochtends",
+      "en zit ik vol tot 10 uur.",
+      "Goede voeding,",
+      "en mijn trek in zoet is weg.",
+      "Weet je wat het is?",
+      "Baked oats.",
+      "Met rijstpudding en fruit."
+     ],
+     "beeld": [
+      "Teller 05:00 → 10:00 bij 'vol tot 10 uur'",
+      "Bakje pas in beeld bij 'Baked oats' (pop + zoom)"
+     ],
+     "tips": [
+      "Film morgenochtend als je je baked oats maakt of pakt: echt bakje, echt moment",
+      "Bakje pas laten zien bij 'Baked oats'",
+      "Daglicht of lamp aan, zodat het eten mooi in beeld komt"
+     ],
+     "reactie": "wat eet jij als ontbijt?",
+     "sowhat": "morgen een ontbijt met eiwit en havermout proberen"
+    },
+    {
+     "id": "B3",
+     "slot": "Avond · 20:00",
+     "status": "idee",
+     "title": "Oliebol of appelflap: wat is erger?",
+     "dur": "±15 s",
+     "hook": "Oliebol of APPELFLAP?",
+     "kerst": true,
+     "script": [
+      "Idee (script volgt na de 3 vragen):",
+      "Open vraag met echte kcal-getallen, antwoord op het eind, en hoe jij er zelf mee omgaat."
+     ],
+     "beeld": [
+      "Zoekterm uit Inspiratie: netherlands food 144K · the christmas 385K"
+     ],
+     "tips": [],
+     "vragen": [
+      "Eet jij oliebollen met oud en nieuw?",
+      "Wat deed je vroeger met de oliebollen?",
+      "Hoe pak je het nu aan (inplannen, bijhouden)?"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "name": "Do",
+   "items": [
+    {
+     "id": "A21",
+     "slot": "Ochtend · 07:00",
+     "status": "wait",
+     "title": "Mijn 2026 (recap)",
+     "dur": "±15 s",
+     "hook": "Mijn 2026",
+     "script": [
+      "▶ Telefoon omhoog, scroll door je eigen video's",
+      "Mijn 2026 in 15 seconden.",
+      "Begonnen met video's.",
+      "Bijna niemand keek.",
+      "Toch bleef ik posten.",
+      "Nu kijken er ruim 1.000 mee.",
+      "En het belangrijkste?",
+      "Ik ben zelf ook blijven gaan.",
+      "Gym, wandelen, mijn eten.",
+      "2027: zelfde plan.",
+      "Ben jij er weer bij?"
+     ],
+     "beeld": [
+      "Flitsen van je eigen video's bij 'Toch bleef ik posten'",
+      "Zoekterm: weightjourney · Wellness journey"
+     ],
+     "tips": [],
+     "vragen": [
+      "Wat was je beste of zwaarste moment van 2026?",
+      "Wanneer begon je met video's en hoe voelde dat?",
+      "Wat is je plan voor 2027?"
+     ],
+     "reactie": "welk moment uit 2026 ...",
+     "sowhat": "kies 1 ding dat je in 2027 volhoudt"
+    },
+    {
+     "id": "K5",
+     "slot": "Avond · 20:00",
+     "kerst": true,
+     "status": "ok",
+     "title": "Proost op een zero (oud en nieuw)",
+     "dur": "±13 s",
+     "hook": "Proost op een ZERO",
+     "script": [
+      "▶ Glas zero omhoog naar de lens",
+      "Proost.",
+      "Op een zero.",
+      "Vroeger dronk ik met kerst",
+      "alles waar alcohol in zat.",
+      "Maakte me niks uit.",
+      "▶ Tik op het glas",
+      "Dit jaar drink ik",
+      "geen alcohol.",
+      "Niet met kerst.",
+      "Niet met oud en nieuw.",
+      "Dat is mijn regel.",
+      "▶ Wijs naar de lens",
+      "Wat is die van jou?"
+     ],
+     "beeld": [
+      "Je eigen glas zero vanaf seconde 0",
+      "GEEN ALCOHOL groot in beeld",
+      "Pop op 'Dit jaar'"
+     ],
+     "tips": [
+      "Past nog beter op oudjaarsavond: 'Niet met oud en nieuw' zit er al in"
+     ],
+     "reactie": "ik drink ook 0.0",
+     "sowhat": "kies vanavond een 0.0 of zero"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "name": "Vr",
+   "items": [
+    {
+     "id": "B4",
+     "slot": "Ochtend · 07:00",
+     "status": "idee",
+     "title": "Goede voornemens? Wacht niet tot maandag",
+     "dur": "±15 s",
+     "hook": "Begin je OPNIEUW?",
+     "kerst": false,
+     "script": [
+      "Idee (script volgt na de 3 vragen):",
+      "Nieuwjaar: niet groots beginnen, 1 kleine gewoonte (cola naar zero, rondje lopen)."
+     ],
+     "beeld": [
+      "Zoekterm uit Inspiratie: 5 habits to change your life 41K · when you choose yourself 130K · Personal growth 270K"
+     ],
+     "tips": [],
+     "vragen": [
+      "Welke goede voornemens had je vroeger, en hoe lang hield je ze vol?",
+      "Wat was jouw allereerste kleine stap?",
+      "Wat is je voornemen voor 2027?"
+     ]
+    },
+    {
+     "id": "B5",
+     "slot": "Avond · 20:00",
+     "status": "idee",
+     "title": "Gymvideo: wat eet ik voor de training?",
+     "dur": "±15 s",
+     "hook": "Wat eet ik voor de GYM?",
+     "kerst": false,
+     "script": [
+      "Idee (script volgt na de 3 vragen):",
+      "In de gym gefilmd, tussen 2 sets: wat je voor de training eet en waarom (zoet voor het sporten)."
+     ],
+     "beeld": [
+      "Zoekterm uit Inspiratie: Gym tiktoks 262K · GymMotivation 252K · Fitness Videos 269K"
+     ],
+     "tips": [],
+     "vragen": [
+      "Wat eet je meestal voor de gym, en hoe lang van tevoren?",
+      "Wat ging er vroeger mis met eten rond de training?",
+      "Train je liever met of zonder eten in je maag?"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "name": "Za",
+   "items": [
+    {
+     "id": "B6",
+     "slot": "Ochtend · 07:00",
+     "status": "idee",
+     "title": "Wat ik eet op een dag",
+     "dur": "20–25 s",
+     "hook": "Wat ik eet op een DAG",
+     "kerst": false,
+     "script": [
+      "Idee (script volgt na de 3 vragen):",
+      "Je vaste dag in snelle shots (ontbijt, bami-bak, diner), mag 20–25 s."
+     ],
+     "beeld": [
+      "Zoekterm uit Inspiratie: day of eats 289K · what you eating 261K · eat healthy with me 55K"
+     ],
+     "tips": [],
+     "vragen": [
+      "Wat eet je op een normale dag, van ontbijt tot avond?",
+      "Wat is je favoriete maaltijd van de dag?",
+      "Wat zeggen mensen als ze zien dat je elke dag hetzelfde eet?"
+     ]
+    },
+    {
+     "id": "B7",
+     "slot": "Avond · 20:00",
+     "status": "idee",
+     "title": "3 gewoontes die ik nooit oversla",
+     "dur": "±15 s",
+     "hook": "3 gewoontes die ik nooit OVERSLA",
+     "kerst": false,
+     "script": [
+      "Idee (script volgt na de 3 vragen):",
+      "3 vaste gewoontes, nummer 3 is de belangrijkste (reloop)."
+     ],
+     "beeld": [
+      "Zoekterm uit Inspiratie: morning habits 197K · habit building and daily routines 224K"
+     ],
+     "tips": [],
+     "vragen": [
+      "Welke 3 dingen doe jij elke dag, wat er ook gebeurt?",
+      "Welke van die 3 was het moeilijkst om vol te houden?",
+      "Welke zou je als eerste aan een beginner geven?"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "name": "Zo",
+   "items": [
+    {
+     "id": "B8",
+     "slot": "Ochtend · 07:00",
+     "status": "idee",
+     "title": "Recept: mijn bami-bak in 15 seconden",
+     "dur": "15–20 s",
+     "hook": "Mijn BAMI in 15 seconden",
+     "kerst": false,
+     "script": [
+      "Idee (script volgt na de 3 vragen):",
+      "Recept van de week: je meal prep laten zien in snelle shots, met de hoeveelheden."
+     ],
+     "beeld": [
+      "Zoekterm uit Inspiratie: Share your go-to healthy meal ideas 97K · Healthy meals 84K · healthy food high protein 32K"
+     ],
+     "tips": [],
+     "vragen": [
+      "Wat gaat er precies in je bami-bak (hoeveelheden)?",
+      "Hoeveel bakken maak je in 1 keer, en hoe lang duurt dat?",
+      "Waarom juist bami?"
+     ]
+    },
+    {
+     "id": "PLAN",
+     "slot": "Samen",
+     "status": "plan",
+     "title": "Weekoverleg",
+     "dur": "±15 min",
+     "hook": "",
+     "script": [
+      "Stuur 2 screenshots uit TikTok Studio:",
+      "1. Inspiratie → Zoekopdrachten",
+      "2. Analyse → Overzicht (7 dagen)"
+     ],
+     "beeld": [],
+     "tips": [
+      "Profiel → ☰ → TikTok Studio"
+     ]
+    }
+   ]
+  }
+ ]
+};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const d0=new Date(),today=`${d0.getFullYear()}-${pad(d0.getMonth()+1)}-${pad(d0.getDate())}`;
+let done={};try{done=JSON.parse(localStorage.getItem('wesplan:done')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('wesplan:done',JSON.stringify(done))}catch(e){}};
+let ans={},sent={};try{ans=JSON.parse(localStorage.getItem('wesplan:ans')||'{}');sent=JSON.parse(localStorage.getItem('wesplan:sent')||'{}')}catch(e){}
+let ansQ={};try{ansQ=JSON.parse(localStorage.getItem('wesplan:ansq')||'{}')}catch(e){}
+const saveAns=()=>{try{localStorage.setItem('wesplan:ans',JSON.stringify(ans));localStorage.setItem('wesplan:sent',JSON.stringify(sent));localStorage.setItem('wesplan:ansq',JSON.stringify(ansQ))}catch(e){}};
+// nieuwe vragen bij een script = oude antwoorden niet in de nieuwe vakjes zetten
+for(const it of WEEK.days.flatMap(d=>d.items)){if(!it.vragen)continue;const q=it.vragen.join('|');if(ansQ[it.id]!==q){if((ansQ[it.id]!==undefined)||((ans[it.id]||[]).length>it.vragen.length)){delete ans[it.id];delete sent[it.id]}ansQ[it.id]=q}}
+saveAns();
+let fbs={};try{fbs=JSON.parse(localStorage.getItem('wesplan:fb')||'{}')}catch(e){}
+let sel=(WEEK.days.find(d=>d.date===today)||WEEK.days.find(d=>d.items.length)||WEEK.days[0]).date;
+const status={idee:['Idee: eerst 3 vragen','wait'],ok:['Klaar om op te nemen','ok'],wait:['Eerst 3 vragen beantwoorden','wait'],plan:['Planning','']};
+$('weeklabel').textContent=WEEK.label;
+function days(){
+  $('days').innerHTML=WEEK.days.map(d=>{const n=+d.date.slice(8);return `<button data-d="${d.date}" aria-pressed="${d.date===sel}" class="${d.date===today?'today':''}">${d.date===today?'Vandaag':d.name} ${n}<small>${d.items.length?d.items.length+' item'+(d.items.length>1?'s':''):'nog leeg'}</small>${d.items.length?'<span class="dot"></span>':''}</button>`}).join('');
+}
+function card(it){
+  const k=it.id, st=status[it.status]||['',''];
+  const ck=(f,l)=>`<label><input type="checkbox" data-k="${k}:${f}" ${done[k+':'+f]?'checked':''}> ${l}</label>`;
+  return `<article class="${it.kerst?'kerst':''}">
+    <div class="top"><span class="slot">${esc(it.slot)}</span>${st[0]?`<span class="tag ${st[1]}">${st[0]}</span>`:''}</div>
+    <h2>${esc(it.title)}</h2>
+    <div class="meta"><span class="tag">${esc(it.dur)}</span>${it.hook?`<span class="tag">Hook: ${esc(it.hook)}</span>`:''}</div>
+    ${(it.reactie||it.sowhat)?`<div class="doel">${it.reactie?`<p><b>Reactie die ik wil:</b> ${esc(it.reactie)}</p>`:''}${it.sowhat?`<p><b>So what:</b> ${esc(it.sowhat)}</p>`:''}</div>`:''}
+    <div class="script">${it.script.map(l=>l.startsWith('▶')?`<p class="act">${esc(l)}</p>`:`<p>${esc(l)}</p>`).join('')}</div>
+    ${it.vragen?`<details open><summary class="q">${it.vragen.length>1?'Eerst deze vragen beantwoorden':'Eerst deze vraag beantwoorden'}</summary><div class="qa">
+      ${it.vragen.map((v,i)=>`<label for="a-${k}-${i}">${i+1}. ${esc(v)}</label><div class="qrow"><textarea id="a-${k}-${i}" data-ans="${k}|${i}" placeholder="Typ of spreek je antwoord in">${esc((ans[k]||[])[i]||'')}</textarea><button class="mic" data-mic="${k}|${i}" aria-label="Inspreken">🎤</button></div>`).join('')}
+      <button class="sendans" data-sendans="${k}">Stuur antwoorden naar Claude</button>
+      <p class="state" id="st-${k}">${sent[k]?'Verstuurd. Zeg in de chat "antwoorden staan erin".':''}</p>
+      <textarea class="fallback" readonly></textarea></div></details>`:''}
+    ${it.beeld.length?`<details><summary>Wat er in beeld komt</summary><ul>${it.beeld.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>`:''}
+    ${it.tips.length?`<details><summary>Opname-tips</summary><ul>${it.tips.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>`:''}
+    ${it.status!=='plan'?`<div class="checks">${ck('rec','Opgenomen')}${ck('tt','TikTok')}${ck('ig','Instagram')}</div>`:`<div class="checks">${ck('rec','Gedaan')}</div>`}
+    ${it.status!=='plan'?`<button class="copy" data-copy="${k}">Kopieer script</button>
+    <div class="fb"><label for="fb-${k}">Klopt er iets niet?</label>
+      <textarea id="fb-${k}" data-fb="${k}" placeholder="Bijvoorbeeld: zin 3 zou ik nooit zo zeggen, ik zeg ...">${esc(fbs[k]||'')}</textarea>
+      <button data-send="${k}">Stuur naar Claude</button>
+      <p class="hint" id="fbst-${k}">Claude krijgt het meteen te zien.</p>
+      <textarea class="fallback" readonly></textarea></div>`:''}
+  </article>`;
+}
+function show(){
+  const d=WEEK.days.find(x=>x.date===sel);
+  const dt=new Date(d.date+'T12:00:00');
+  const title=dt.toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'});
+  $('out').innerHTML=`<p class="daytitle">${esc(title.charAt(0).toUpperCase()+title.slice(1))}</p>`+(d.items.length?d.items.map(card).join(''):'<p class="empty">Nog leeg. Dit vullen we zondag samen in.</p>');
+  days();
+}
+$('days').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=b.dataset.d;show();window.claude?.hot?.snapshot?.(()=>({sel}))});
+$('out').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;done[k]=e.target.checked;save()});
+$('out').addEventListener('click',async e=>{const id=e.target.dataset.copy;if(!id)return;const it=WEEK.days.flatMap(d=>d.items).find(x=>x.id===id);const txt=it.script.filter(l=>!l.startsWith('▶')).join('\n');try{await navigator.clipboard.writeText(txt);e.target.textContent='Gekopieerd'}catch(err){e.target.textContent='Kopieren lukte niet'}setTimeout(()=>e.target.textContent='Kopieer script',1800)});
+$('out').addEventListener('input',e=>{const k=e.target.dataset.fb;if(!k)return;fbs[k]=e.target.value;try{localStorage.setItem('wesplan:fb',JSON.stringify(fbs))}catch(err){}});
+const item=k=>WEEK.days.flatMap(d=>d.items).find(x=>x.id===k);
+let db=null;
+window.claude?.use?.("db").then(d=>{db=d;if(!d)return;
+  d.collection("antwoorden").get().then(q=>{let ch=false;for(const doc of q.docs){const v=doc.data();if(v&&Array.isArray(v.antwoorden)&&Array.isArray(v.vragen)&&v.vragen.join('|')===ansQ[v.id]&&!(ans[v.id]||[]).some(x=>x)){ans[v.id]=v.antwoorden.slice();sent[v.id]=true;ch=true}}
+    if(ch&&!document.activeElement?.dataset?.ans){saveAns();show()}}).catch(()=>{})}).catch(()=>{});
+let cm=null;window.claude?.use?.("comments").then(c=>{cm=c}).catch(()=>{});
+async function naarClaude(btn,msg){if(!cm)return false;try{if(await cm.canSendToClaude()!=='available')return false;
+  const anchor=await cm.anchorFor(btn.closest('article')||btn);await cm.sendToClaude({anchor,text:msg+'\n\n(Verstuurd uit de weekplanner: meteen verwerken.)'});return true}catch(err){return false}}
+async function bezorg(doc,data,msg,btn,label,stEl,okText){
+  btn.disabled=true;btn.textContent='Versturen...';
+  const direct=naarClaude(btn,msg);
+  let opgeslagen=false;if(db){try{await db.doc(doc).set(data);opgeslagen=true}catch(err){}}
+  const dir=await direct;
+  if(dir||opgeslagen){btn.textContent='Verstuurd';stEl.textContent=dir?'Verstuurd naar Claude. Ik ga er meteen mee aan de slag, het antwoord verschijnt hier in de planner.':okText;stEl.classList.add('ok');btn.disabled=false;setTimeout(()=>btn.textContent=label,2500);return true}
+  btn.disabled=false;
+  try{await navigator.clipboard.writeText(msg);btn.textContent='Gekopieerd, plak het in de chat'}catch(err){const f=btn.parentElement.querySelector('.fallback');f.style.display='block';f.value=msg;f.select();btn.textContent='Selecteer en kopieer de tekst hieronder'}
+  setTimeout(()=>btn.textContent=label,3500);return false}
+$('out').addEventListener('click',async e=>{const k=e.target.dataset.send;if(!k)return;const it=item(k);const note=(fbs[k]||'').trim();
+  if(!note){e.target.textContent='Typ eerst wat er niet klopt';setTimeout(()=>e.target.textContent='Stuur naar Claude',1800);return}
+  await bezorg(`feedback/${k}`,{id:k,title:it.title,feedback:note,updated:Date.now()},`Script klopt niet: ${it.title} (${k})\n${note}`,e.target,'Stuur naar Claude',$('fbst-'+k),'Verstuurd. Zeg in de chat "feedback staat erin".')});
+$('out').addEventListener('input',e=>{const a=e.target.dataset.ans;if(!a)return;const [k,i]=a.split('|');(ans[k]=ans[k]||[])[+i]=e.target.value;saveAns()});
+$('out').addEventListener('click',async e=>{const k=e.target.dataset.sendans;if(!k)return;const it=item(k);const a=it.vragen.map((_,i)=>((ans[k]||[])[i]||'').trim());
+  if(!a.some(x=>x)){e.target.textContent='Beantwoord eerst een vraag';setTimeout(()=>e.target.textContent='Stuur antwoorden naar Claude',1800);return}
+  const msg=`Antwoorden: ${it.title} (${k})\n`+it.vragen.map((v,i)=>`${i+1}. ${v}\n${a[i]||'(leeg)'}`).join('\n');
+  const ok=await bezorg(`antwoorden/${k}`,{id:k,title:it.title,vragen:it.vragen,antwoorden:a,updated:Date.now()},msg,e.target,'Stuur antwoorden naar Claude',$('st-'+k),'Verstuurd. Zeg in de chat "antwoorden staan erin".');
+  if(ok){sent[k]=true;saveAns()}});
+// inspreken
+let dict=null,micKey=null,tgt=null,base='',partial='',lastReason='';
+const setAns=(key,v)=>{const [k,i]=key.split('|');(ans[k]=ans[k]||[])[+i]=v;const ta=document.querySelector(`[data-ans="${key}"]`);if(ta){ta.value=v;ta.scrollTop=ta.scrollHeight}saveAns()};
+const join=(a,b)=>(a&&b?a.replace(/\s*$/,' '):a)+(b||'').trim();
+function commitPartial(){if(tgt&&partial){base=join(base,partial);partial='';setAns(tgt,base)}}
+function micUI(on){document.querySelectorAll('.mic').forEach(b=>{const me=on&&b.dataset.mic===micKey;b.classList.toggle('on',me);b.textContent=me?'■':'🎤';b.setAttribute('aria-label',me?'Stop met inspreken':'Inspreken')});
+  document.querySelectorAll('[data-ans]').forEach(t=>t.classList.toggle('luistert',on&&t.dataset.ans===micKey));$('live').classList.toggle('on',on)}
+window.claude?.use?.("dictation").then(d=>{if(!d)return;dict=d;document.body.classList.add('hasmic');
+  d.onPartial(({text})=>{partial=text||'';$('livetxt').textContent=partial;if(tgt)setAns(tgt,join(base,partial))});
+  d.onFinal(({text})=>{if(!tgt||!text)return;base=join(base,text);partial='';$('livetxt').textContent='';setAns(tgt,base)});
+  d.onState(({state,reason})=>{const on=state==='listening';if(reason)lastReason=reason;micUI(on);
+    if(!on){commitPartial();$('livetxt').textContent='';micKey=null;
+      const key=tgt;tgt=null;const v=key?((ans[key.split('|')[0]]||[])[+key.split('|')[1]]||''):'';
+      if(key&&!v.trim()){const st=$('st-'+key.split('|')[0]);if(st){st.classList.remove('ok');st.textContent='Ik hoorde niks'+(lastReason&&lastReason!=='stopped'&&lastReason!=='viewer_stopped'?' ('+lastReason+')':'')+'. Gebruik anders de microfoon op je toetsenbord.'}}}})}).catch(()=>{});
+$('livestop').onclick=()=>{dict?.stop().catch(()=>{})};
+$('out').addEventListener('click',e=>{const m=e.target.closest('[data-mic]');if(!m||!dict)return;
+  if(micKey===m.dataset.mic){dict.stop().catch(()=>{});return}
+  if(micKey){dict.stop().catch(()=>{})}
+  micKey=tgt=m.dataset.mic;partial='';lastReason='';const [k,i]=tgt.split('|');base=((ans[k]||[])[+i]||'');
+  micUI(true);$('livetxt').textContent='';
+  dict.start().catch(err=>{const msg=String(err?.message||err);micUI(false);micKey=tgt=null;
+    const st=$('st-'+k);if(st){st.classList.remove('ok');st.textContent=msg.includes('not_granted')?'Microfoon geweigerd. Gebruik de microfoon op je toetsenbord.':'Inspreken lukt hier niet ('+msg+'). Gebruik de microfoon op je toetsenbord.'}
+    if(msg.includes('not_granted'))document.body.classList.remove('hasmic')})});
+const boot=s=>{if(s&&s.sel&&WEEK.days.some(d=>d.date===s.sel))sel=s.sel;show()};
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
+}
+</script>
+</body>
+</html>

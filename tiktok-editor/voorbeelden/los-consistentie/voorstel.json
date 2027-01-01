@@ -1,0 +1,182 @@
+{
+ "project": "consistentie",
+ "titel": "Consistentie VS Snelheid",
+ "intro": "Tekst klopt. Je twee nieuwe foto's gebruik ik als bewijs van nu (geen voor/na, geen getallen, dus FYP-veilig). Lengte 16,9 s (al 10% sneller). Mijn advies staat aan. Tik op Versturen en zeg 'keuzes klaar'.",
+ "groepen": [
+  {
+   "id": "serie",
+   "titel": "Serie",
+   "keuze": "een",
+   "opties": [
+    {
+     "id": "grip",
+     "code": "S1",
+     "label": "Van nul naar grip dag 21",
+     "uitleg": "Past bij de motivatie-serie (harde zwart-wit look)",
+     "advies": true
+    },
+    {
+     "id": "los",
+     "code": "S4",
+     "label": "Losse video",
+     "uitleg": "Buiten de serie, in kleur",
+     "advies": false
+    }
+   ]
+  },
+  {
+   "id": "lengte",
+   "titel": "Lengte (nu 16,9 s)",
+   "keuze": "een",
+   "opties": [
+    {
+     "id": "knip",
+     "code": "K3",
+     "label": "'Zoals jullie van mij gewend zijn' eruit + 10% sneller",
+     "uitleg": "±14 s; de herhaling 'consistentie verslaat snelheid' blijft de klap",
+     "advies": true
+    },
+    {
+     "id": "s10",
+     "code": "K1",
+     "label": "Alleen 10% sneller",
+     "uitleg": "±15,4 s",
+     "advies": false
+    },
+    {
+     "id": "zo",
+     "code": "K2",
+     "label": "Zo laten",
+     "uitleg": "16,9 s",
+     "advies": false
+    }
+   ]
+  },
+  {
+   "id": "einde",
+   "titel": "Einde",
+   "keuze": "meer",
+   "opties": [
+    {
+     "id": "volg",
+     "code": "E5",
+     "label": "Volgknop aan het eind",
+     "uitleg": "",
+     "advies": true
+    },
+    {
+     "id": "cover",
+     "code": "D1",
+     "label": "Cover maken",
+     "uitleg": "3 titelopties",
+     "advies": true
+    }
+   ]
+  }
+ ],
+ "momenten": [
+  {
+   "id": "m1",
+   "tijd": "0:00",
+   "tot": "0:03",
+   "tekst": "Het moment wanneer je snel van start gaat, en ook weer snel stopt?",
+   "still": "menu/k_1.0.png",
+   "keuze": "meer",
+   "opties": [
+    {
+     "id": "a",
+     "code": "H5",
+     "label": "Hook 'Consistentie [VS] snelheid'",
+     "uitleg": "Jouw titel; 'VS' in het groene blok",
+     "advies": true
+    },
+    {
+     "id": "c",
+     "code": "H5",
+     "label": "Hook 'Snel gestart, [snel gestopt]?'",
+     "uitleg": "Herkenning in plaats van titel",
+     "advies": false
+    },
+    {
+     "id": "b",
+     "code": "T8",
+     "label": "Impact GESTOPT",
+     "uitleg": "Boem",
+     "advies": true
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "tijd": "0:03",
+   "tot": "0:08",
+   "tekst": "Of het moment wanneer je erachter komt dat consistentie snelheid verslaat?",
+   "still": "menu/k_6.8.png",
+   "keuze": "een",
+   "opties": [
+    {
+     "id": "a",
+     "code": "T8",
+     "label": "Impact CONSISTENTIE + 'verslaat snelheid'",
+     "uitleg": "Boem",
+     "advies": true
+    },
+    {
+     "id": "b",
+     "code": "T8",
+     "label": "Impact CONSISTENTIE > SNELHEID",
+     "uitleg": "In een regel",
+     "advies": false
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "tijd": "0:08",
+   "tot": "0:12",
+   "tekst": "Ik blijf erop hameren dat consistentie snelheid verslaat.",
+   "still": "menu/k_11.8.png",
+   "keuze": "een",
+   "opties": [
+    {
+     "id": "a",
+     "code": "B",
+     "label": "Je twee foto's van nu poppen op",
+     "uitleg": "Bewijs zonder woorden, geen getallen",
+     "advies": true
+    },
+    {
+     "id": "b",
+     "code": "-",
+     "label": "Geen foto's",
+     "uitleg": "Zuivere talking head",
+     "advies": false
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "tijd": "0:12",
+   "tot": "0:17",
+   "tekst": "Pak die structuur, bouw die consistentie op, en de rest volgt vanzelf.",
+   "still": "menu/k_16.2.png",
+   "keuze": "meer",
+   "opties": [
+    {
+     "id": "a",
+     "code": "T8",
+     "label": "Impact STRUCTUUR",
+     "uitleg": "Boem",
+     "advies": true
+    },
+    {
+     "id": "b",
+     "code": "T8",
+     "label": "Punchline DE REST VOLGT",
+     "uitleg": "Met 'dag 21' eronder",
+     "advies": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "project": "fitgirl1",
+ "titel": "Never tell a FIT GIRL · aflevering 1",
+ "intro": "Buiten gefilmd: je gezicht staat stil in beeld, de zwarte/witte flits (hand voor de lens) is eruit, de wind tijdens je facepalm zachter. Zelfde stijl als de gymbro-serie. Lengte 9,5 s. Mijn advies staat aan. Tik op Versturen en zeg 'keuzes klaar'.",
+ "groepen": [
+  {"id": "einde", "titel": "Einde", "keuze": "meer", "opties": [
+   {"id": "volg", "code": "E5", "label": "Volgknop kort aan het eind", "uitleg": "Loopt door in 'Never tell a fit girl'", "advies": true},
+   {"id": "cover", "code": "D1", "label": "Cover maken", "uitleg": "3 titelopties", "advies": true}
+  ]}
+ ],
+ "momenten": [
+  {"id": "m1", "tijd": "0:00", "tot": "0:02", "tekst": "Never tell a fit girl:", "still": "menu/k_1.0.png", "keuze": "een", "opties": [
+   {"id": "a", "code": "H5", "label": "Hook 'Never tell a [FIT GIRL]' + 'Aflevering 1'", "uitleg": "Zelfde opening als de gymbro-serie", "advies": true},
+   {"id": "b", "code": "H5", "label": "Hook 'Zeg nooit tegen een [FIT GIRL]'", "uitleg": "Nederlands", "advies": false}
+  ]},
+  {"id": "m2", "tijd": "0:02", "tot": "0:05", "tekst": "Jij hebt makkelijk praten, want jij bent gewoon fit.", "still": "menu/k_3.5.png", "keuze": "een", "opties": [
+   {"id": "a", "code": "T", "label": "Quote-sticker 'Jij bent gewoon fit'", "uitleg": "De verboden zin bovenin", "advies": true},
+   {"id": "b", "code": "-", "label": "Alleen ondertitels", "uitleg": "Rustiger", "advies": false}
+  ]},
+  {"id": "m3", "tijd": "0:05", "tot": "0:06", "tekst": "[facepalm]", "still": "menu/k_5.4.png", "keuze": "een", "opties": [
+   {"id": "a", "code": "B", "label": "Bevriezen + '* facepalm *'", "uitleg": "Zwart-wit, rode cirkel, foutpiepje", "advies": true},
+   {"id": "b", "code": "-", "label": "Gewoon laten lopen", "uitleg": "Zonder bevriezen", "advies": false}
+  ]},
+  {"id": "m4", "tijd": "0:06", "tot": "0:09", "tekst": "Wat jij ziet is het resultaat van jaren hard werken.", "still": "menu/k_8.2.png", "keuze": "meer", "opties": [
+   {"id": "a", "code": "T", "label": "Stempel FEIT", "uitleg": "Op 'wat jij ziet'", "advies": true},
+   {"id": "b", "code": "B", "label": "Groot woord JAREN WERK", "uitleg": "Met 'niet gewoon fit' eronder", "advies": true}
+  ]}
+ ]
+}

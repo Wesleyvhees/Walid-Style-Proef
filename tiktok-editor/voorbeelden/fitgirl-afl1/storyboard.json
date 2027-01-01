@@ -1,0 +1,76 @@
+{
+ "title": "Never tell a FIT GIRL afl 1",
+ "template": "gymbro",
+ "video": "cut.mp4",
+ "captions": {
+  "highlight": [
+   "fit",
+   "girl",
+   "makkelijk",
+   "resultaat",
+   "jaren",
+   "hard",
+   "werken"
+  ],
+  "maxChars": 15,
+  "marker": true
+ },
+ "beats": [
+  {
+   "type": "hook",
+   "start": 0.0,
+   "end": 2.1,
+   "text": "Never tell a [FIT GIRL]",
+   "sub": "Aflevering 1",
+   "size": 92,
+   "sfx": "whoosh"
+  },
+  {
+   "type": "pop",
+   "look": "sticker",
+   "start": 2.18,
+   "end": 4.95,
+   "text": "Jij bent gewoon fit",
+   "y": 330,
+   "size": 70,
+   "sfx": "pop",
+   "note": "De verboden zin"
+  },
+  {
+   "type": "freeze",
+   "start": 5.1,
+   "end": 5.68,
+   "caption": "* facepalm *",
+   "sfx": "error",
+   "note": "Reactie"
+  },
+  {
+   "type": "pop",
+   "look": "stamp",
+   "start": 6.35,
+   "end": 7.4,
+   "text": "FEIT",
+   "color": "#34C759",
+   "y": 330,
+   "sfx": "boom"
+  },
+  {
+   "type": "kinetic",
+   "start": 7.45,
+   "end": 9.0,
+   "text": "Jaren werk",
+   "sub": "niet gewoon fit",
+   "size": 195,
+   "y": 560,
+   "sfx": "boom"
+  },
+  {
+   "type": "volgstempel",
+   "start": 9.02,
+   "end": 9.46,
+   "y": 330,
+   "x": 450,
+   "width": 560
+  }
+ ]
+}
