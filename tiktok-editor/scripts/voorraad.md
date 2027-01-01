@@ -937,7 +937,7 @@ Jij ook?
 ±35 woorden, ±11 s. Hook in beeld: "Belangrijke [mededeling]". Groot woord op het eind: "Jij ook?" (open vraag, comments). Cover: "Jij ook?".
 Vragen: 1. Wat was vroeger jouw klassieke goede voornemen, en hoe lang hield je het vol? 2. Wat ga je in 2027 anders of juist hetzelfde doen? 3. Wat is het gekste dat je ooit op 1 januari deed of at?
 
-### A26 · "Opgeblazen na de feestdagen?" · voorstel, wacht op interview (2027-01-02)
+### A26 · "Opgeblazen na de feestdagen?" · opgenomen & bewerkt 2027-01-01, 19,5 s
 ```
 ▶ ACTIE: hand op je buik, twijfelend kijken
 Voel jij je opgeblazen na de feestdagen?

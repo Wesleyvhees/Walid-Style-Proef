@@ -3,6 +3,7 @@
 Elke keer dat Wes feedback geeft, komt hier een regel bij (nieuwste bovenaan). Lees dit vóór elke bewerking.
 Formaat: datum · video · wat Wes zei → wat de regel nu is.
 
+- 2027-01-01 · Opgeblazen na de feestdagen · eerste woord na een pauze ("Doe") werd afgeknipt én niet getranscribeerd, dus verify_cut zag het niet → bij elke zin die in de tekst raar begint ("je daar niet…") het ruwe geluid met woordtijden nalezen en herstellen met `--hold van-tot`.
 - 2027-01-01 · Belangrijke mededeling 2027 · (1) `prepare` knipte "Allemaal" en het begin van "Terwijl" weg als gemompel (buiten, wind) → bij buitenopnames altijd met Whisper medium de knip nalezen; zo nodig `--keep-fillers`. (2) QA zette een label "boven je hoofd" dat later in de beat over het oog viel (hoofd beweegt bij wandelen) → label bij een voorwerp (blikje) handmatig plaatsen op een moment dat het voorwerp in beeld is, `qa:false`, en controleren met stills.
 - 2026-12-29 · Zou ik keto weer doen · `prepare` gooide de openingsvraag weg als "mislukte take" (leek op "Zou ik het wederom doen?" op het eind) → `drop_bad_takes` slaat nu de eerste zin over als die een vraag is (1% #14: vraag komt bewust terug). Altijd checken of de hook er nog in zit na `prepare`.
 - 2026-12-27 · Een zeldzaam soort mens · "akkoord verbeter" → 1% #15: QA meet de hele beat door of iets over de ogen valt (echte gezichtspositie + marge). Nog steeds zelf de stills nalopen.
