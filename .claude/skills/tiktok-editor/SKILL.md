@@ -111,6 +111,7 @@ Vóór het renderen elk beeld langs: past het bij Wes' visie als gewichtsconsule
 - **Reloop (1% #11)**: elk script 1 curiosity reloop op 40–60% (ontbrekend stuk / escalatie / methode / eigen draai), in de montage een pop of zoom-punch op die zin; zie `kennis/contentmachine.md`.
 - **Kort en zoekbaar (1% #12)**: standaard 10–15 s (±30–45 woorden), één punt; seconde 0–1 = herkenbaar probleem/getal + beweging/voorwerp, geen serienaam; onderwerp uit Inspiratie; max 3–4 effectmomenten. QA en voorraadcheck waarschuwen.
 - **Open vraag als hook (1% #14, kijkcijfers 23–24 dec)**: elk script opent met een open vraag ("Wat verbrandt het meest?") en het antwoord komt pas in de laatste 3 s. Een vraag-video mag 20–25 s (±75 woorden); geen "X tips" zonder vraag. QA en voorraadcheck waarschuwen.
+- **Reactie + So what (1% #18)**: bij elk nieuw script in voorraad.md en in de planner de regels "Reactie die ik wil:" en "So what:" invullen (eerst het einde ontwerpen, dan de video). voorraadcheck waarschuwt als ze ontbreken.
 - **Max 2 grote woorden per video** (1% #1): `pop` impact/big, `kinetic` en tekst-`flyin` tellen mee; QA meldt het als het er
   meer zijn. De rest van het tempo komt uit Wes' acties, snelle knippen en bewijs; boem-geluid alleen bij die 2.
 
