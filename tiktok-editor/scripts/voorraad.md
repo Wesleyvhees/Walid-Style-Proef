@@ -937,6 +937,24 @@ Jij ook?
 ±35 woorden, ±11 s. Hook in beeld: "Belangrijke [mededeling]". Groot woord op het eind: "Jij ook?" (open vraag, comments). Cover: "Jij ook?".
 Vragen: 1. Wat was vroeger jouw klassieke goede voornemen, en hoe lang hield je het vol? 2. Wat ga je in 2027 anders of juist hetzelfde doen? 3. Wat is het gekste dat je ooit op 1 januari deed of at?
 
+### A26 · "Opgeblazen na de feestdagen?" · voorstel, wacht op interview (2027-01-02)
+```
+▶ ACTIE: hand op je buik, twijfelend kijken
+Voel jij je opgeblazen na de feestdagen?
+Dat is vooral vocht.
+Zout, alcohol en veel koolhydraten
+houden water vast.
+Dus drink juist meer water.
+Eet gewoon, minder zout.
+Veel groente.
+En ga lopen.
+Hoe lang duurt het?
+Bij mij een paar dagen.
+```
+±45 woorden, ±16 s. Hook in beeld: "Opgeblazen na de [feestdagen]?" (geen kilo/afvallen: FYP-safe; het woord "vocht" pas in de video). Antwoord "een paar dagen" op het eind (1% #14). Reloop: "Hoe lang duurt het?".
+Feiten: glycogeen bindt ±3 g water per g; zout en alcohol → vochtvasthouden; genoeg water, kalium (groente, aardappel, banaan), bewegen en slaap helpen; geen detoxthee/plaspillen. Normaal weg binnen 2–5 dagen.
+Vragen: 1. Hoe voel jij je nu na de feestdagen, en wat zie je op de weegschaal of in de spiegel? 2. Wat doe jij zelf de dagen erna? 3. Hoe snel was het bij jou weer weg?
+
 ## C. Ideeën uit het diep-interview (2026-12-15) — nog niet uitgeschreven
 - C1 "De foto voor de deur": na de vakantie de eerste foto, toen wist hij het. Voor-en-na naast foto van nu (Wes: mag).
 - C2 "Strakke shirts": hield van strakke kleding, tot hij het niet meer aan wou.
