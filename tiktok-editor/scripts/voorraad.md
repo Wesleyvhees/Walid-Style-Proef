@@ -879,6 +879,7 @@ Overzicht.
 Ik zie wat er in mijn dag past.
 Dus dom? Voor mij niet.
 ```
+Reactie die ik wil: "bij mij werkte tellen juist wel / niet". So what: open MacroFactor en log 1 dag.
 ±45 woorden, ±15 s. Hook in beeld: "Is calorieen tellen [dom]?". Antwoord op het eind: "Voor mij niet" (1% #14). Reloop: "En weet je wat tellen mij gaf?". Bewijs: MacroFactor-scherm 1 s stil. Bronnen: Wes 2026-12-10 ("Suikerpinda's, chocoladepinda's, koekjes, snoepjes. Zoveel mogelijk en zo zoet mogelijk") + kerst-interview ("Ik hou alles bij… overzicht").
 Vragen: 1. Hoe lang tel je al, en waarom ben je begonnen? 2. Waar heeft ze volgens jou gelijk in? 3. Blijf je altijd tellen, of is het een hulpmiddel voor nu?
 Bron-clip NIET in onze montage: Wes stitcht in de TikTok-app (Delen → Stitch → 0–5,5 s) en voegt daar onze bewerkte video toe.
@@ -934,6 +935,7 @@ Getraind.
 En ik weet nog wat ik gisteren heb gedaan.
 Jij ook?
 ```
+Reactie die ik wil: "mijn nacht was ... / haha ik lig nog in bed". So what: morgen vroeg op en een rondje lopen.
 ±35 woorden, ±11 s. Hook in beeld: "Belangrijke [mededeling]". Groot woord op het eind: "Jij ook?" (open vraag, comments). Cover: "Jij ook?".
 Vragen: 1. Wat was vroeger jouw klassieke goede voornemen, en hoe lang hield je het vol? 2. Wat ga je in 2027 anders of juist hetzelfde doen? 3. Wat is het gekste dat je ooit op 1 januari deed of at?
 
@@ -951,6 +953,7 @@ En ga lopen.
 Hoe lang duurt het?
 Bij mij een paar dagen.
 ```
+Reactie die ik wil: "hoe lang duurt het bij jou?". So what: vandaag extra water en groente, minder zout.
 ±45 woorden, ±16 s. Hook in beeld: "Opgeblazen na de [feestdagen]?" (geen kilo/afvallen: FYP-safe; het woord "vocht" pas in de video). Antwoord "een paar dagen" op het eind (1% #14). Reloop: "Hoe lang duurt het?".
 Feiten: glycogeen bindt ±3 g water per g; zout en alcohol → vochtvasthouden; genoeg water, kalium (groente, aardappel, banaan), bewegen en slaap helpen; geen detoxthee/plaspillen. Normaal weg binnen 2–5 dagen.
 Vragen: 1. Hoe voel jij je nu na de feestdagen, en wat zie je op de weegschaal of in de spiegel? 2. Wat doe jij zelf de dagen erna? 3. Hoe snel was het bij jou weer weg?

@@ -1007,6 +1007,10 @@ def cmd_voorraadcheck(a):
         print(f"  ⚠ eerste zin '{lines[0].strip() if lines else ''}' is geen open vraag (1% #14): antwoord pas in de laatste 3 s")
     if len(script) > (75 if vraag else 45):
         print(f"  ⚠ script {len(script)} woorden ≈ {len(script) / 3.2:.0f} s: standaard 10–15 s (±45 woorden), vraag-video max 25 s (±75 woorden) (1% #12/#14)")
+    # 1% #18 (2027-01-01, analyse "script in reverse"): elk script vooraf een gewenste reactie en een "so what"
+    meta = md[md.index(blok[0]):]; meta = meta[: (re.search(r"^#{2,3} ", meta[3:], re.M) or re.search(r"\Z", meta)).start() + 3]
+    if not re.search(r"Reactie die ik wil:", meta): print("  ⚠ geen 'Reactie die ik wil:' bij dit script (1% #18): welke comment wil je uitlokken?")
+    if not re.search(r"So what:", meta): print("  ⚠ geen 'So what:' bij dit script (1% #18): wat doet de kijker morgen anders?")
     extra = 0.0
     for op, i1, i2, j1, j2 in sm.get_opcodes():
         if op == "equal":

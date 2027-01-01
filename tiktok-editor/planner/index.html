@@ -26,6 +26,7 @@ h1 b{color:var(--g)}
 button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .daytitle{font:800 22px Inter;margin:18px 0 4px}
 .empty{color:var(--dim);background:var(--card);border-radius:16px;padding:18px;border:1px dashed var(--line)}
+.doel{border-left:3px solid var(--g);padding:6px 10px;margin:10px 0;font-size:14px;color:var(--dim)}.doel b{color:var(--ink)}
 article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:14px 0}
 article.kerst{border-color:var(--red);box-shadow:inset 4px 0 0 var(--red)}
 .top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start;flex-wrap:wrap}
@@ -131,7 +132,9 @@ const WEEK = {
       "Hoe lang tel je al, en waarom ben je ermee begonnen?",
       "Waar heeft ze volgens jou gelijk in?",
       "Blijf je altijd tellen, of is het een hulpmiddel voor nu?"
-     ]
+     ],
+     "reactie": "bij mij werkte tellen juist wel / niet",
+     "sowhat": "open MacroFactor en log 1 dag"
     },
     {
      "id": "A19",
@@ -166,7 +169,9 @@ const WEEK = {
      ],
      "vragen": [
       "Klopt v2 zo? Dan is hij klaar om op te nemen."
-     ]
+     ],
+     "reactie": "ik zei ook altijd maandag",
+     "sowhat": "na een slechte dag de volgende dag gewoon doorpakken"
     },
     {
      "id": "A18",
@@ -199,7 +204,9 @@ const WEEK = {
      ],
      "vragen": [
       "Klopt v3 zo? Dan is hij klaar om op te nemen."
-     ]
+     ],
+     "reactie": "mijn trek in zoet is ...",
+     "sowhat": "plan je zoet in en houd het bij"
     }
    ]
   },
@@ -238,7 +245,9 @@ const WEEK = {
      "tips": [
       "Zeg 'Nee' kort en stevig, met een glimlach",
       "Kan meteen vandaag: je hebt niks extra's nodig"
-     ]
+     ],
+     "reactie": "ik deed ook keto en ...",
+     "sowhat": "eerst een plan voor de koolhydraten, dan pas beginnen"
     },
     {
      "id": "A20",
@@ -270,7 +279,9 @@ const WEEK = {
      ],
      "vragen": [
       "Hoeveel stappen heb je op die dag, en hoe kom je eraan (werk of wandelen)?"
-     ]
+     ],
+     "reactie": "ik loop er maar 3000!",
+     "sowhat": "morgen 1000 stappen meer dan nu"
     }
    ]
   },
@@ -308,7 +319,9 @@ const WEEK = {
       "Film morgenochtend als je je baked oats maakt of pakt: echt bakje, echt moment",
       "Bakje pas laten zien bij 'Baked oats'",
       "Daglicht of lamp aan, zodat het eten mooi in beeld komt"
-     ]
+     ],
+     "reactie": "wat eet jij als ontbijt?",
+     "sowhat": "morgen een ontbijt met eiwit en havermout proberen"
     },
     {
      "id": "B3",
@@ -367,7 +380,9 @@ const WEEK = {
       "Wat was je beste of zwaarste moment van 2026?",
       "Wanneer begon je met video's en hoe voelde dat?",
       "Wat is je plan voor 2027?"
-     ]
+     ],
+     "reactie": "welk moment uit 2026 ...",
+     "sowhat": "kies 1 ding dat je in 2027 volhoudt"
     },
     {
      "id": "K5",
@@ -400,7 +415,9 @@ const WEEK = {
      ],
      "tips": [
       "Past nog beter op oudjaarsavond: 'Niet met oud en nieuw' zit er al in"
-     ]
+     ],
+     "reactie": "ik drink ook 0.0",
+     "sowhat": "kies vanavond een 0.0 of zero"
     }
    ]
   },
@@ -577,6 +594,7 @@ function card(it){
     <div class="top"><span class="slot">${esc(it.slot)}</span>${st[0]?`<span class="tag ${st[1]}">${st[0]}</span>`:''}</div>
     <h2>${esc(it.title)}</h2>
     <div class="meta"><span class="tag">${esc(it.dur)}</span>${it.hook?`<span class="tag">Hook: ${esc(it.hook)}</span>`:''}</div>
+    ${(it.reactie||it.sowhat)?`<div class="doel">${it.reactie?`<p><b>Reactie die ik wil:</b> ${esc(it.reactie)}</p>`:''}${it.sowhat?`<p><b>So what:</b> ${esc(it.sowhat)}</p>`:''}</div>`:''}
     <div class="script">${it.script.map(l=>l.startsWith('▶')?`<p class="act">${esc(l)}</p>`:`<p>${esc(l)}</p>`).join('')}</div>
     ${it.vragen?`<details open><summary class="q">${it.vragen.length>1?'Eerst deze vragen beantwoorden':'Eerst deze vraag beantwoorden'}</summary><div class="qa">
       ${it.vragen.map((v,i)=>`<label for="a-${k}-${i}">${i+1}. ${esc(v)}</label><div class="qrow"><textarea id="a-${k}-${i}" data-ans="${k}|${i}" placeholder="Typ of spreek je antwoord in">${esc((ans[k]||[])[i]||'')}</textarea><button class="mic" data-mic="${k}|${i}" aria-label="Inspreken">🎤</button></div>`).join('')}
