@@ -884,7 +884,7 @@ Reactie die ik wil: "bij mij werkte tellen juist wel / niet". So what: open Macr
 Vragen: 1. Hoe lang tel je al, en waarom ben je begonnen? 2. Waar heeft ze volgens jou gelijk in? 3. Blijf je altijd tellen, of is het een hulpmiddel voor nu?
 Bron-clip NIET in onze montage: Wes stitcht in de TikTok-app (Delen → Stitch → 0–5,5 s) en voegt daar onze bewerkte video toe.
 
-### A23 · "Welk ontbijt houdt je 5 uur vol?" · klaar na interview (2026-12-29), wacht op akkoord
+### A23 · "Welk ontbijt houdt je 5 uur vol?" · gemaakt 2027-01-02 als stille receptvideo (12 clips, lijstje + BAKED OATS), 23,6 s
 ```
 ▶ ACTIE: bakje achter je rug,
   pas bij "Baked oats" voor de lens
